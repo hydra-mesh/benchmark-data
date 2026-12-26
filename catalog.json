@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "datasets": [
+    {
+      "id": "fleurs-smoke",
+      "version": "1.0.0",
+      "manifest": "data/fleurs-smoke/1.0.0/manifest.json"
+    }
+  ]
+}
