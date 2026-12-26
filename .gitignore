@@ -33,3 +33,8 @@ __pycache__/
 /data/mls-nl*/1.0.0/*.wav
 /data/ami-*/1.0.0/*.wav
 /data/ami-*/1.0.0/*.txt
+
+/data/dnd-living-room/1.0.0/*.wav
+/data/tabletop-living-room/1.0.0/*.wav
+/data/tabletop-living-room/1.0.0/*.txt
+/living-room.html

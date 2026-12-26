@@ -357,6 +357,10 @@ export async function render(
     return (await import("./mls.js")).mls(cases, s["mls-nl"], o, archive);
   if (["ami-array", "ami-headsets", "ami-meetings"].includes(id))
     return (await import("./meetings.js")).meetings(cases, s.ami, o);
+  if (id === "living-room-ir")
+    return (await import("./impulses.js")).impulses(cases, o);
+  if (id === "dnd-living-room" || id === "tabletop-living-room")
+    return (await import("./lounge.js")).lounge(id, cases, parent);
   if (id === "libri-readers") return libri(s[id], cases, o);
   if (id === "fleurs-balanced") {
     const groups = await parent(

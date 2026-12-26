@@ -23,6 +23,7 @@ export const isAudio = (task) => [
     "audio-fusion",
     "environmental-audio",
     "background-audio",
+    "impulse-response",
 ].includes(task);
 function metadata(m, e, used) {
     check(m.schemaVersion === 1 &&
@@ -62,6 +63,7 @@ function metadata(m, e, used) {
         const rate = m.task === "environmental-audio" ? 44100 : 16000;
         check((rate === 44100 ||
             m.task === "background-audio" ||
+            m.task === "impulse-response" ||
             c.language === "nl" ||
             c.language === "en") &&
             c.inputs.length === (m.task === "audio-fusion" ? 2 : 1), "Invalid audio case: " + label);

@@ -10,3 +10,5 @@ export { addNoise, renderTable, diceRoll, seats, microphones, tabletop, schedule
 export type { TableSource, Position, Variant } from "./table.js";
 /** Iterate over prepared recordings without retaining previously decoded cases. */
 export declare function iterateSpeech(id: string, options?: Options): AsyncGenerator<import("./core.js").SpeechCase, void, unknown>;
+export { livingRoomDevices, captureProfiles, livingRoomBlocks, simulateLivingRoom, } from "./living-room.js";
+export type { Device, RoomInput, Capture, ResponseBank, } from "./living-room.js";

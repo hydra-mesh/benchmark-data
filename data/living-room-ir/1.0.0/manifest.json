@@ -1,0 +1,524 @@
+{
+  "schemaVersion": 1,
+  "id": "living-room-ir",
+  "version": "1.0.0",
+  "task": "impulse-response",
+  "external": false,
+  "simulation": true,
+  "source": "https://ndownloader.figshare.com/files/17458448",
+  "revision": "10.11583/DTU.9746324.v1",
+  "archiveSha256": "6fdf95e90d633e3776b3581cb89c08a32b7d441b377f24885bcf12eee046d033",
+  "license": "CC-BY-4.0",
+  "attribution": "Axel Ahrens and Kasper Duemose Lund, A room acoustics model and simulated impulse responses of a living room. DTU (2019). https://doi.org/10.11583/DTU.9746324.v1",
+  "sourceChannels": 64,
+  "sourceSampleRateHz": 48000,
+  "sourceBits": 24,
+  "durationSeconds": 0.8,
+  "transformation": "Sum AVIL loudspeaker feeds as a mono proxy. Decimate by 3 with a centered 193-tap Hann-windowed sinc at 7400 Hz and preserve DC transfer gain. PCM16 without per-response normalization.",
+  "cases": [
+    {
+      "id": "IR01",
+      "split": "smoke",
+      "origins": [
+        "dtu-IR01"
+      ],
+      "radiusM": 1.4,
+      "azimuthDeg": -90,
+      "peakSample": 65,
+      "sourceSha256": "a65bbea0c0a4c9c1c116d0dc2a9066fb041005a08b9640777dd0a31e518f1557",
+      "inputs": [
+        {
+          "path": "IR01.wav",
+          "sha256": "655ac5f8d9602cec49503ad7b4d1941947a3d874518bdc6db8e7d0bd7c959fe6",
+          "bytes": 25644,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 12800,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "IR02",
+      "split": "smoke",
+      "origins": [
+        "dtu-IR02"
+      ],
+      "radiusM": 1.4,
+      "azimuthDeg": -60,
+      "peakSample": 65,
+      "sourceSha256": "ea7444c84ffbaca82a142ab36ca254bde2a520bfd49af20e0788445283eeea22",
+      "inputs": [
+        {
+          "path": "IR02.wav",
+          "sha256": "166b2716097becbe12c6ebb26255b45852d228b50afd15dde9f89af48905beb4",
+          "bytes": 25644,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 12800,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "IR03",
+      "split": "smoke",
+      "origins": [
+        "dtu-IR03"
+      ],
+      "radiusM": 1.4,
+      "azimuthDeg": -30,
+      "peakSample": 65,
+      "sourceSha256": "61b6589291f7216954df6843ee29bd6dcebd9d342470ec12b30b469db1ccb756",
+      "inputs": [
+        {
+          "path": "IR03.wav",
+          "sha256": "6948d2412f7bdd61a0b1d05d74957ee9bf09a690868afe7a703af02b6ced6172",
+          "bytes": 25644,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 12800,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "IR04",
+      "split": "smoke",
+      "origins": [
+        "dtu-IR04"
+      ],
+      "radiusM": 1.4,
+      "azimuthDeg": 0,
+      "peakSample": 65,
+      "sourceSha256": "1780c456759e46fd19db852c70c18a40d35ff6ac5971a1e89afbf3b2ff73f9e5",
+      "inputs": [
+        {
+          "path": "IR04.wav",
+          "sha256": "a2cb53980d6f6377609c281597b0e66a97ef493b6cd34cedd13dddf4cac80399",
+          "bytes": 25644,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 12800,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "IR05",
+      "split": "smoke",
+      "origins": [
+        "dtu-IR05"
+      ],
+      "radiusM": 1.4,
+      "azimuthDeg": 30,
+      "peakSample": 65,
+      "sourceSha256": "c8acc18f63137254c7450b526393eb13ea1aece19be577f6d52e2b97323e7c6c",
+      "inputs": [
+        {
+          "path": "IR05.wav",
+          "sha256": "f4b9346fe14e9387a318abf1337590ad631e681acd3348ae8a08a5b8f51902b3",
+          "bytes": 25644,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 12800,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "IR06",
+      "split": "smoke",
+      "origins": [
+        "dtu-IR06"
+      ],
+      "radiusM": 1.4,
+      "azimuthDeg": 60,
+      "peakSample": 65,
+      "sourceSha256": "b7bcf533f3a9e2c05a079339e950641a2b80bafb1a8ba413a9f03e0210fe3200",
+      "inputs": [
+        {
+          "path": "IR06.wav",
+          "sha256": "f62943dc5aa967b1af65805dcac286ea403db832a663588c6e49a05e1ea7a75f",
+          "bytes": 25644,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 12800,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "IR07",
+      "split": "smoke",
+      "origins": [
+        "dtu-IR07"
+      ],
+      "radiusM": 1.4,
+      "azimuthDeg": 90,
+      "peakSample": 65,
+      "sourceSha256": "5496a4be97517df1955f9c96d209efbd4400f7a58857284c7446f1e1a0be5566",
+      "inputs": [
+        {
+          "path": "IR07.wav",
+          "sha256": "87ab422f3a3c18359cfe956e29f24627e0532ac66e151a99c71fbc3de1d0852e",
+          "bytes": 25644,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 12800,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "IR08",
+      "split": "smoke",
+      "origins": [
+        "dtu-IR08"
+      ],
+      "radiusM": 2.4,
+      "azimuthDeg": -90,
+      "peakSample": 112,
+      "sourceSha256": "ddba60088a80ccaf172ad49b53cb96c6c9e217a4b3dcbe62e4843c7f2e997de1",
+      "inputs": [
+        {
+          "path": "IR08.wav",
+          "sha256": "95cf412ac5c3224ecda136a60ed658316b22ab6d1899e9869b01c13f06693e7f",
+          "bytes": 25644,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 12800,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "IR09",
+      "split": "smoke",
+      "origins": [
+        "dtu-IR09"
+      ],
+      "radiusM": 2.4,
+      "azimuthDeg": -60,
+      "peakSample": 112,
+      "sourceSha256": "424382e02d307b238f7584fe2d717d555aed2b14f8749b076b39415e6bd0b7de",
+      "inputs": [
+        {
+          "path": "IR09.wav",
+          "sha256": "b3dec8e0e3fdb1bd9dbf11b972a73cb3d99fab2d204673e792921218951f946e",
+          "bytes": 25644,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 12800,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "IR10",
+      "split": "smoke",
+      "origins": [
+        "dtu-IR10"
+      ],
+      "radiusM": 2.4,
+      "azimuthDeg": -30,
+      "peakSample": 112,
+      "sourceSha256": "1c7659e2dad70f5b9cb8c8623598496656b1e6aa9922e474d22837d159bbfabe",
+      "inputs": [
+        {
+          "path": "IR10.wav",
+          "sha256": "8d0b02885f9da63702f3cf5864a5dbfb7b2b90bd94be713902ff4ccd5adad5b7",
+          "bytes": 25644,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 12800,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "IR11",
+      "split": "smoke",
+      "origins": [
+        "dtu-IR11"
+      ],
+      "radiusM": 2.4,
+      "azimuthDeg": 0,
+      "peakSample": 112,
+      "sourceSha256": "fda218782d03d071df8dcd71375ee55ad6deffb2bb821732aa4d6b6be5a22bda",
+      "inputs": [
+        {
+          "path": "IR11.wav",
+          "sha256": "17c5316738d685897527f8b7e0138322de98bd3a6bf74b251819e4b2c2c37851",
+          "bytes": 25644,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 12800,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "IR12",
+      "split": "smoke",
+      "origins": [
+        "dtu-IR12"
+      ],
+      "radiusM": 2.4,
+      "azimuthDeg": 30,
+      "peakSample": 112,
+      "sourceSha256": "ad92abebfc6945f64ea47b5b2929cb99a779d3522dfa3d04898de400234220b8",
+      "inputs": [
+        {
+          "path": "IR12.wav",
+          "sha256": "77070fca2f183b6b62b25abcda7b379c68a34f3117be666ce9113c794c61ba77",
+          "bytes": 25644,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 12800,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "IR13",
+      "split": "smoke",
+      "origins": [
+        "dtu-IR13"
+      ],
+      "radiusM": 2.4,
+      "azimuthDeg": 60,
+      "peakSample": 112,
+      "sourceSha256": "0d3969b8dc537c36d0df9f38836ddd8ead4dd1f6383b7dbafa4f2155b6f60517",
+      "inputs": [
+        {
+          "path": "IR13.wav",
+          "sha256": "ab1a2b44cc2180c77af0b6a4e607b7590b992101b247c6c08ab21d3766a079c6",
+          "bytes": 25644,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 12800,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "IR14",
+      "split": "smoke",
+      "origins": [
+        "dtu-IR14"
+      ],
+      "radiusM": 2.4,
+      "azimuthDeg": 90,
+      "peakSample": 112,
+      "sourceSha256": "11287db08ef03e5f55fa87d94f1626b7a5fa9c57a043d0440feb57429335e7b1",
+      "inputs": [
+        {
+          "path": "IR14.wav",
+          "sha256": "afa5578522392b100dbc2a89e9cc776c92a589dd97d70cce36a875b2cdb22b6f",
+          "bytes": 25644,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 12800,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "IR15",
+      "split": "smoke",
+      "origins": [
+        "dtu-IR15"
+      ],
+      "radiusM": 3.4,
+      "azimuthDeg": -90,
+      "peakSample": 159,
+      "sourceSha256": "443804d91ada28cdfae05b927b15ba77805499e50453d8ae219f77eadfeb33e9",
+      "inputs": [
+        {
+          "path": "IR15.wav",
+          "sha256": "c6e0e19845ad29769795d955a5155bdf9f33bbb47e3aaad87a54f26b5b37184d",
+          "bytes": 25644,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 12800,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "IR16",
+      "split": "smoke",
+      "origins": [
+        "dtu-IR16"
+      ],
+      "radiusM": 3.4,
+      "azimuthDeg": -60,
+      "peakSample": 158,
+      "sourceSha256": "e4972997d9b6954139554a5521c2c3a8816600981e775c76c98f06bf6488d353",
+      "inputs": [
+        {
+          "path": "IR16.wav",
+          "sha256": "1891d1ff4eba805f08e7e747b394542c5501ed178084cdea99a8efe8f7b6f3da",
+          "bytes": 25644,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 12800,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "IR17",
+      "split": "smoke",
+      "origins": [
+        "dtu-IR17"
+      ],
+      "radiusM": 3.4,
+      "azimuthDeg": -30,
+      "peakSample": 158,
+      "sourceSha256": "a3b0284c7b080a62eadb243d2687d9d28e848e03770a54cdc01a5da22b16bc90",
+      "inputs": [
+        {
+          "path": "IR17.wav",
+          "sha256": "4518acdf0277b3431eb8e3d406f6217063eaa2ab6d7552084fc7edda1cbe4e43",
+          "bytes": 25644,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 12800,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "IR18",
+      "split": "smoke",
+      "origins": [
+        "dtu-IR18"
+      ],
+      "radiusM": 3.4,
+      "azimuthDeg": 0,
+      "peakSample": 159,
+      "sourceSha256": "c387fdb3a4542587c014f4a2ca33e45a97983ddf4fe65a83f1829c403bb88a75",
+      "inputs": [
+        {
+          "path": "IR18.wav",
+          "sha256": "5c6f87ae6210297f337574f68a1a667a606c81176017406ef005c62cccc779cc",
+          "bytes": 25644,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 12800,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "IR19",
+      "split": "smoke",
+      "origins": [
+        "dtu-IR19"
+      ],
+      "radiusM": 3.4,
+      "azimuthDeg": 30,
+      "peakSample": 158,
+      "sourceSha256": "e9e7cc4640c2b0b7583e94cba0ed0bfd18bd4ffb911420b7cdcd0508226229f3",
+      "inputs": [
+        {
+          "path": "IR19.wav",
+          "sha256": "829f4184e87ea182645daa28b4d9e9144940f58076c9570c153766eed2620c31",
+          "bytes": 25644,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 12800,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "IR20",
+      "split": "smoke",
+      "origins": [
+        "dtu-IR20"
+      ],
+      "radiusM": 3.4,
+      "azimuthDeg": 60,
+      "peakSample": 158,
+      "sourceSha256": "0d4ea20646638c97ed95dfa6e58b6669d85be0f52449db1b7d8c5361d07eb364",
+      "inputs": [
+        {
+          "path": "IR20.wav",
+          "sha256": "db6fc49cbf9a6cbe5322b16517e7ae8d94c647c8fddf5cd8a730097d925a8dc3",
+          "bytes": 25644,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 12800,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "IR21",
+      "split": "smoke",
+      "origins": [
+        "dtu-IR21"
+      ],
+      "radiusM": 3.4,
+      "azimuthDeg": 90,
+      "peakSample": 159,
+      "sourceSha256": "f61e3816ce51be13d9603ac16f0ae279f9fb9d168a5e5e681cb03d1bc0a7dc5b",
+      "inputs": [
+        {
+          "path": "IR21.wav",
+          "sha256": "3d068d62547b773be660114efdc226f47c2e36bccbf3599519acdff2f5fd1b99",
+          "bytes": 25644,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 12800,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": null
+    }
+  ]
+}

@@ -28,3 +28,5 @@ export { addNoise, renderTable, diceRoll, seats, microphones, tabletop, schedule
 export type { TableSource, Position, Variant } from "./table.js";
 /** Verified, read-only path to a full MP3. The cached path need not have an extension. */
 export declare function recordingPath(caseId: string, options?: Options): Promise<string>;
+export { livingRoomDevices, captureProfiles, livingRoomBlocks, simulateLivingRoom, } from "./living-room.js";
+export type { Device, RoomInput, Capture, ResponseBank, } from "./living-room.js";

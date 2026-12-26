@@ -91,6 +91,7 @@ export const isAudio = (task: string) =>
     "audio-fusion",
     "environmental-audio",
     "background-audio",
+    "impulse-response",
   ].includes(task);
 
 function metadata(m: Manifest, e: Entry, used: Map<string, Split>) {
@@ -148,6 +149,7 @@ function metadata(m: Manifest, e: Entry, used: Map<string, Split>) {
     check(
       (rate === 44100 ||
         m.task === "background-audio" ||
+        m.task === "impulse-response" ||
         c.language === "nl" ||
         c.language === "en") &&
         c.inputs.length === (m.task === "audio-fusion" ? 2 : 1),

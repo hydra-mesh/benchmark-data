@@ -1,0 +1,621 @@
+{
+  "schemaVersion": 1,
+  "id": "dnd-living-room",
+  "version": "1.0.0",
+  "task": "audio-fusion",
+  "simulation": true,
+  "external": true,
+  "source": "dnd-live@1.0.0 + living-room-ir@1.0.0",
+  "revision": "1.0.0",
+  "license": "Original CC BY 2.5 / CC0 per case, IRs CC BY 4.0",
+  "attribution": "UAB Anime, cyberninja20xx, Team Klockwerk Orange via Internet Archive Axel Ahrens and Kasper Duemose Lund, A room acoustics model and simulated impulse responses of a living room. DTU (2019). https://doi.org/10.11583/DTU.9746324.v1",
+  "profiles": {
+    "laptop": {
+      "highPassHz": 95,
+      "lowPassHz": 7200,
+      "gain": 1
+    },
+    "phone": {
+      "highPassHz": 180,
+      "lowPassHz": 5200,
+      "gain": 1.3
+    },
+    "flat": {
+      "highPassHz": 0,
+      "lowPassHz": 8000,
+      "gain": 1
+    }
+  },
+  "responseManifestSha256": "155527485a4205c6f644410ebb3cd4d27b9e535cc015d970d901c0ab9112caf4",
+  "transformation": "Convolve one central mono replay with four simulated DTU responses, then apply illustrative device filters. Original room sound retained.",
+  "cases": [
+    {
+      "id": "keep2-01-near",
+      "scene": "keep2-01",
+      "language": "en",
+      "split": "tuning",
+      "origins": [
+        "UABAnimeKeepontheShadowfell-part2"
+      ],
+      "recordingId": "UABAnimeKeepontheShadowfell-part2",
+      "sourceCase": "keep2-01",
+      "attribution": "UAB Anime",
+      "license": "https://creativecommons.org/licenses/by/2.5/ + CC BY 4.0 (IR)",
+      "inputs": [
+        {
+          "path": "keep2-01-near-0.wav",
+          "sha256": "85f314bac8fbf19f76d24555cd46bcc1c695e5328dcca7fe23badb5b304e23ae",
+          "bytes": 3865642,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 1932799,
+          "channels": 1,
+          "bits": 16,
+          "channel": "laptop-left",
+          "profile": "laptop",
+          "response": "IR01"
+        },
+        {
+          "path": "keep2-01-near-1.wav",
+          "sha256": "fb2b2f0c4a4f1a0a179ce81716ca99555b1606aed8980193962d7148bb9c04cf",
+          "bytes": 3865642,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 1932799,
+          "channels": 1,
+          "bits": 16,
+          "channel": "phone-right",
+          "profile": "phone",
+          "response": "IR07"
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "keep2-01-back",
+      "scene": "keep2-01",
+      "language": "en",
+      "split": "tuning",
+      "origins": [
+        "UABAnimeKeepontheShadowfell-part2"
+      ],
+      "recordingId": "UABAnimeKeepontheShadowfell-part2",
+      "sourceCase": "keep2-01",
+      "attribution": "UAB Anime",
+      "license": "https://creativecommons.org/licenses/by/2.5/ + CC BY 4.0 (IR)",
+      "inputs": [
+        {
+          "path": "keep2-01-back-0.wav",
+          "sha256": "d090dabc3fc8ad06f87cf5b62b852741e4d5ca36e0341158bdd135709e1f4e12",
+          "bytes": 3865642,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 1932799,
+          "channels": 1,
+          "bits": 16,
+          "channel": "laptop-back",
+          "profile": "laptop",
+          "response": "IR10"
+        },
+        {
+          "path": "keep2-01-back-1.wav",
+          "sha256": "d61a2a2f99d37883fc9547472a83193a6ec4d9736daa550daab405cb8ec310b0",
+          "bytes": 3865642,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 1932799,
+          "channels": 1,
+          "bits": 16,
+          "channel": "phone-back",
+          "profile": "phone",
+          "response": "IR19"
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "keep3-01-near",
+      "scene": "keep3-01",
+      "language": "en",
+      "split": "tuning",
+      "origins": [
+        "UABAnimeKeepontheShadowfell-part3"
+      ],
+      "recordingId": "UABAnimeKeepontheShadowfell-part3",
+      "sourceCase": "keep3-01",
+      "attribution": "UAB Anime",
+      "license": "https://creativecommons.org/licenses/by/2.5/ + CC BY 4.0 (IR)",
+      "inputs": [
+        {
+          "path": "keep3-01-near-0.wav",
+          "sha256": "f5dd8209276faf59aea11197bd3d30f0b82a9b6571ca175c17593ba7e6ff1e72",
+          "bytes": 3865642,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 1932799,
+          "channels": 1,
+          "bits": 16,
+          "channel": "laptop-left",
+          "profile": "laptop",
+          "response": "IR01"
+        },
+        {
+          "path": "keep3-01-near-1.wav",
+          "sha256": "8df3359d4fa830791a147e136287a049361cbef6fc5ecd7a9fe0dc26012fb888",
+          "bytes": 3865642,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 1932799,
+          "channels": 1,
+          "bits": 16,
+          "channel": "phone-right",
+          "profile": "phone",
+          "response": "IR07"
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "keep3-01-back",
+      "scene": "keep3-01",
+      "language": "en",
+      "split": "tuning",
+      "origins": [
+        "UABAnimeKeepontheShadowfell-part3"
+      ],
+      "recordingId": "UABAnimeKeepontheShadowfell-part3",
+      "sourceCase": "keep3-01",
+      "attribution": "UAB Anime",
+      "license": "https://creativecommons.org/licenses/by/2.5/ + CC BY 4.0 (IR)",
+      "inputs": [
+        {
+          "path": "keep3-01-back-0.wav",
+          "sha256": "b783a34abae4fc84f52c480ff9a87a82ea49c3d6925009a206c04db9f05304dd",
+          "bytes": 3865642,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 1932799,
+          "channels": 1,
+          "bits": 16,
+          "channel": "laptop-back",
+          "profile": "laptop",
+          "response": "IR10"
+        },
+        {
+          "path": "keep3-01-back-1.wav",
+          "sha256": "c0caac5c977a0c386950be7321a491d35082b1badafcae2809a375453a59ace6",
+          "bytes": 3865642,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 1932799,
+          "channels": 1,
+          "bits": 16,
+          "channel": "phone-back",
+          "profile": "phone",
+          "response": "IR19"
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "keep4-01-near",
+      "scene": "keep4-01",
+      "language": "en",
+      "split": "tuning",
+      "origins": [
+        "UABAnimeKeepontheShadowfell-part4"
+      ],
+      "recordingId": "UABAnimeKeepontheShadowfell-part4",
+      "sourceCase": "keep4-01",
+      "attribution": "UAB Anime",
+      "license": "https://creativecommons.org/licenses/by/2.5/ + CC BY 4.0 (IR)",
+      "inputs": [
+        {
+          "path": "keep4-01-near-0.wav",
+          "sha256": "14951dc49a88c4bb6409f17b9cfeffda1748aad805a0dcc587311a02f7fa2faa",
+          "bytes": 3865642,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 1932799,
+          "channels": 1,
+          "bits": 16,
+          "channel": "laptop-left",
+          "profile": "laptop",
+          "response": "IR01"
+        },
+        {
+          "path": "keep4-01-near-1.wav",
+          "sha256": "c05a6e34446f3ec3c47dd12386613e5e0eaa0ee3618de3d6c90f1697d43d760b",
+          "bytes": 3865642,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 1932799,
+          "channels": 1,
+          "bits": 16,
+          "channel": "phone-right",
+          "profile": "phone",
+          "response": "IR07"
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "keep4-01-back",
+      "scene": "keep4-01",
+      "language": "en",
+      "split": "tuning",
+      "origins": [
+        "UABAnimeKeepontheShadowfell-part4"
+      ],
+      "recordingId": "UABAnimeKeepontheShadowfell-part4",
+      "sourceCase": "keep4-01",
+      "attribution": "UAB Anime",
+      "license": "https://creativecommons.org/licenses/by/2.5/ + CC BY 4.0 (IR)",
+      "inputs": [
+        {
+          "path": "keep4-01-back-0.wav",
+          "sha256": "edc5021874364d2151c6e507ec186c926e84bacf63930138053cf69a8efe62ca",
+          "bytes": 3865642,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 1932799,
+          "channels": 1,
+          "bits": 16,
+          "channel": "laptop-back",
+          "profile": "laptop",
+          "response": "IR10"
+        },
+        {
+          "path": "keep4-01-back-1.wav",
+          "sha256": "758cd924b31288f473045d9ce6ac5006fcd88dc519b968bafbb9372a675706d3",
+          "bytes": 3865642,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 1932799,
+          "channels": 1,
+          "bits": 16,
+          "channel": "phone-back",
+          "profile": "phone",
+          "response": "IR19"
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "keep5-01-near",
+      "scene": "keep5-01",
+      "language": "en",
+      "split": "tuning",
+      "origins": [
+        "UABAnimeKeepontheShadowfell-part5"
+      ],
+      "recordingId": "UABAnimeKeepontheShadowfell-part5",
+      "sourceCase": "keep5-01",
+      "attribution": "UAB Anime",
+      "license": "https://creativecommons.org/licenses/by/2.5/ + CC BY 4.0 (IR)",
+      "inputs": [
+        {
+          "path": "keep5-01-near-0.wav",
+          "sha256": "2ce5606c2781bfb7581bac1a5dbf0205e87527af7ef56f9204ad30ef66e656b4",
+          "bytes": 3865642,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 1932799,
+          "channels": 1,
+          "bits": 16,
+          "channel": "laptop-left",
+          "profile": "laptop",
+          "response": "IR01"
+        },
+        {
+          "path": "keep5-01-near-1.wav",
+          "sha256": "e8debce7360dd050556d0f1a302ec70ae6416e6aa4290b5cd79aa1beaca4b4c5",
+          "bytes": 3865642,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 1932799,
+          "channels": 1,
+          "bits": 16,
+          "channel": "phone-right",
+          "profile": "phone",
+          "response": "IR07"
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "keep5-01-back",
+      "scene": "keep5-01",
+      "language": "en",
+      "split": "tuning",
+      "origins": [
+        "UABAnimeKeepontheShadowfell-part5"
+      ],
+      "recordingId": "UABAnimeKeepontheShadowfell-part5",
+      "sourceCase": "keep5-01",
+      "attribution": "UAB Anime",
+      "license": "https://creativecommons.org/licenses/by/2.5/ + CC BY 4.0 (IR)",
+      "inputs": [
+        {
+          "path": "keep5-01-back-0.wav",
+          "sha256": "b17119efe4c53bbcbe691e42690e6ba627c10079116d92f4bf5daa67758c51b2",
+          "bytes": 3865642,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 1932799,
+          "channels": 1,
+          "bits": 16,
+          "channel": "laptop-back",
+          "profile": "laptop",
+          "response": "IR10"
+        },
+        {
+          "path": "keep5-01-back-1.wav",
+          "sha256": "7d8bb8d3f459a5f008767197aaf9457db6a34dd4ba8743b364101a074f4b5e6e",
+          "bytes": 3865642,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 1932799,
+          "channels": 1,
+          "bits": 16,
+          "channel": "phone-back",
+          "profile": "phone",
+          "response": "IR19"
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "keep6-01-near",
+      "scene": "keep6-01",
+      "language": "en",
+      "split": "tuning",
+      "origins": [
+        "UABAnimeKeepontheShadowfell-part6"
+      ],
+      "recordingId": "UABAnimeKeepontheShadowfell-part6",
+      "sourceCase": "keep6-01",
+      "attribution": "UAB Anime",
+      "license": "https://creativecommons.org/licenses/by/2.5/ + CC BY 4.0 (IR)",
+      "inputs": [
+        {
+          "path": "keep6-01-near-0.wav",
+          "sha256": "a497ef93f8b27ac18152b88a029d815613d929f8b218820826c8318f760f3b4e",
+          "bytes": 3865642,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 1932799,
+          "channels": 1,
+          "bits": 16,
+          "channel": "laptop-left",
+          "profile": "laptop",
+          "response": "IR01"
+        },
+        {
+          "path": "keep6-01-near-1.wav",
+          "sha256": "b66fa0e7ff19b65f723177ae59078a99b19a3a92a1ef467ab6bd0f04f5942b7c",
+          "bytes": 3865642,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 1932799,
+          "channels": 1,
+          "bits": 16,
+          "channel": "phone-right",
+          "profile": "phone",
+          "response": "IR07"
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "keep6-01-back",
+      "scene": "keep6-01",
+      "language": "en",
+      "split": "tuning",
+      "origins": [
+        "UABAnimeKeepontheShadowfell-part6"
+      ],
+      "recordingId": "UABAnimeKeepontheShadowfell-part6",
+      "sourceCase": "keep6-01",
+      "attribution": "UAB Anime",
+      "license": "https://creativecommons.org/licenses/by/2.5/ + CC BY 4.0 (IR)",
+      "inputs": [
+        {
+          "path": "keep6-01-back-0.wav",
+          "sha256": "c8f6eaf781ea67fccb5222c3c566b8ae8aaa25dc3a848532c0820979a197200e",
+          "bytes": 3865642,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 1932799,
+          "channels": 1,
+          "bits": 16,
+          "channel": "laptop-back",
+          "profile": "laptop",
+          "response": "IR10"
+        },
+        {
+          "path": "keep6-01-back-1.wav",
+          "sha256": "da401e352fe5e736dbac9b9954c548164d61d4e7fd9a99dea36a6afc6f79d4de",
+          "bytes": 3865642,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 1932799,
+          "channels": 1,
+          "bits": 16,
+          "channel": "phone-back",
+          "profile": "phone",
+          "response": "IR19"
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "monday-01-near",
+      "scene": "monday-01",
+      "language": "en",
+      "split": "tuning",
+      "origins": [
+        "cyberninja20xxMondaynightD_D"
+      ],
+      "recordingId": "cyberninja20xxMondaynightD_D",
+      "sourceCase": "monday-01",
+      "attribution": "cyberninja20xx",
+      "license": "https://creativecommons.org/licenses/by/2.5/ + CC BY 4.0 (IR)",
+      "inputs": [
+        {
+          "path": "monday-01-near-0.wav",
+          "sha256": "ede21a2d252590f35a25f529bf316fbb42deb31d2e29861f9d292d268e943279",
+          "bytes": 3865642,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 1932799,
+          "channels": 1,
+          "bits": 16,
+          "channel": "laptop-left",
+          "profile": "laptop",
+          "response": "IR01"
+        },
+        {
+          "path": "monday-01-near-1.wav",
+          "sha256": "c1d34e2f04b3da9c2f85686fed3c370e268fe1de54c2dd7b45218622b9470d2c",
+          "bytes": 3865642,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 1932799,
+          "channels": 1,
+          "bits": 16,
+          "channel": "phone-right",
+          "profile": "phone",
+          "response": "IR07"
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "monday-01-back",
+      "scene": "monday-01",
+      "language": "en",
+      "split": "tuning",
+      "origins": [
+        "cyberninja20xxMondaynightD_D"
+      ],
+      "recordingId": "cyberninja20xxMondaynightD_D",
+      "sourceCase": "monday-01",
+      "attribution": "cyberninja20xx",
+      "license": "https://creativecommons.org/licenses/by/2.5/ + CC BY 4.0 (IR)",
+      "inputs": [
+        {
+          "path": "monday-01-back-0.wav",
+          "sha256": "8aea3a6b1c642f5fefd1e1b9de2d3c8f24ba231baa742b1c92f22a490f2b96b9",
+          "bytes": 3865642,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 1932799,
+          "channels": 1,
+          "bits": 16,
+          "channel": "laptop-back",
+          "profile": "laptop",
+          "response": "IR10"
+        },
+        {
+          "path": "monday-01-back-1.wav",
+          "sha256": "762f19725f2545c0ac1234eba296a7e1e1dded9c1f45c455a0a21256cff0077a",
+          "bytes": 3865642,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 1932799,
+          "channels": 1,
+          "bits": 16,
+          "channel": "phone-back",
+          "profile": "phone",
+          "response": "IR19"
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "tko-01-near",
+      "scene": "tko-01",
+      "language": "en",
+      "split": "tuning",
+      "origins": [
+        "tkodnd3"
+      ],
+      "recordingId": "tkodnd3",
+      "sourceCase": "tko-01",
+      "attribution": "Team Klockwerk Orange",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/ + CC BY 4.0 (IR)",
+      "inputs": [
+        {
+          "path": "tko-01-near-0.wav",
+          "sha256": "420a8a59a10569c2270b4c31287aaa68e518f98229ed3d5206312c47137f6a60",
+          "bytes": 3865642,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 1932799,
+          "channels": 1,
+          "bits": 16,
+          "channel": "laptop-left",
+          "profile": "laptop",
+          "response": "IR01"
+        },
+        {
+          "path": "tko-01-near-1.wav",
+          "sha256": "ec6422030344c06c45e73ca79838716386b587d87062fc32096b2b2d74bb3c6b",
+          "bytes": 3865642,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 1932799,
+          "channels": 1,
+          "bits": 16,
+          "channel": "phone-right",
+          "profile": "phone",
+          "response": "IR07"
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "tko-01-back",
+      "scene": "tko-01",
+      "language": "en",
+      "split": "tuning",
+      "origins": [
+        "tkodnd3"
+      ],
+      "recordingId": "tkodnd3",
+      "sourceCase": "tko-01",
+      "attribution": "Team Klockwerk Orange",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/ + CC BY 4.0 (IR)",
+      "inputs": [
+        {
+          "path": "tko-01-back-0.wav",
+          "sha256": "848fff6eb1e43c3595e7c3c666199d692fc72bdb210808c6ec043f4e64abf6d3",
+          "bytes": 3865642,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 1932799,
+          "channels": 1,
+          "bits": 16,
+          "channel": "laptop-back",
+          "profile": "laptop",
+          "response": "IR10"
+        },
+        {
+          "path": "tko-01-back-1.wav",
+          "sha256": "5e4ad9171861a4525e6ee0666961d5036d03bb26db92751f1e001a9ce4594066",
+          "bytes": 3865642,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "samples": 1932799,
+          "channels": 1,
+          "bits": 16,
+          "channel": "phone-back",
+          "profile": "phone",
+          "response": "IR19"
+        }
+      ],
+      "reference": null
+    }
+  ]
+}

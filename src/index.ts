@@ -230,3 +230,16 @@ export async function recordingPath(caseId: string, options: Options = {}) {
   const { originalPath } = await import("./recipes.js");
   return originalPath(c, options);
 }
+
+export {
+  livingRoomDevices,
+  captureProfiles,
+  livingRoomBlocks,
+  simulateLivingRoom,
+} from "./living-room.js";
+export type {
+  Device,
+  RoomInput,
+  Capture,
+  ResponseBank,
+} from "./living-room.js";

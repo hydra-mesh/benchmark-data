@@ -104,3 +104,16 @@ export async function* iterateSpeech(id: string, options: Options = {}) {
     yield speech(await load(record, [c], read, options.signal))[0];
   }
 }
+
+export {
+  livingRoomDevices,
+  captureProfiles,
+  livingRoomBlocks,
+  simulateLivingRoom,
+} from "./living-room.js";
+export type {
+  Device,
+  RoomInput,
+  Capture,
+  ResponseBank,
+} from "./living-room.js";

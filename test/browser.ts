@@ -10,11 +10,16 @@ const allowed = new Set([
   "dist/core.js",
   "dist/fixtures.js",
   "dist/table.js",
+  "dist/living-room.js",
 ]);
 for (const item of await validateCollection()) {
   allowed.add(item.manifest);
   const manifest = JSON.parse(await readFile(item.manifest, "utf8"));
-  if (item.id === "fleurs-smoke" || item.id === "room-pair") {
+  if (
+    item.id === "fleurs-smoke" ||
+    item.id === "room-pair" ||
+    item.id === "living-room-ir"
+  ) {
     for (const c of manifest.cases)
       for (const f of [...c.inputs, c.reference].filter(Boolean))
         allowed.add(item.manifest.replace("manifest.json", f.path));
@@ -47,8 +52,11 @@ try {
   await page.goto("https://test.invalid/");
   const result = await page.evaluate(async () => {
     const entry = "/dist/browser.js";
-    const { iterateSpeech, loadDataset }: typeof import("../dist/browser.js") =
-      await import(entry);
+    const {
+      iterateSpeech,
+      loadDataset,
+      simulateLivingRoom,
+    }: typeof import("../dist/browser.js") = await import(entry);
     const { value: clip } = await iterateSpeech("fleurs-smoke", {
       language: "nl",
       limit: 1,
@@ -57,15 +65,26 @@ try {
     let count = 0;
     for await (const frame of clip.frames()) count += frame.pcm.length;
     const room = await loadDataset("room-pair", { root: "/" });
-    return [clip.id, count, clip.reference, room.cases[0].tracks.length];
+    const bank = await loadDataset("living-room-ir");
+    const captures = simulateLivingRoom([{ track: clip }], bank);
+    return [
+      captures.length,
+      captures[0].pcm.length,
+      clip.id,
+      count,
+      clip.reference,
+      room.cases[0].tracks.length,
+    ];
   });
   assert.deepEqual(result, [
+    4,
+    116479,
     "nl-10042455874761876908",
     103680,
     await readFile("data/fleurs-smoke/1.0.0/10042455874761876908.txt", "utf8"),
     2,
   ]);
-  assert.equal(requests.filter((p) => p.endsWith(".wav")).length, 3);
+  assert.equal(requests.filter((p) => p.endsWith(".wav")).length, 24);
   console.log("Browser import, filtering, replay and two microphones passed");
 } finally {
   await browser.close();

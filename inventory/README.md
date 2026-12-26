@@ -1,5 +1,22 @@
 # Inventaris Hydra Mesh
 
+## Woonkamerakoestiek
+
+Voor de [woonkamerproef](../README.md#een-woonkamer-met-vier-toestellen) is
+[DTU v1](https://doi.org/10.11583/DTU.9746324.v1) gebruikt. De vroege
+reflecties uit [het ODEON-model](https://ndownloader.figshare.com/files/17458403)
+geven voor de drie afstanden circa 4,08, 7,00 en 9,91 ms tot het directe geluid.
+De pieken van de afgeleide mono-impulsen liggen binnen één sample van de
+verwachte looptijd. De proef gebruikt alle 21 gesimuleerde responsen als
+keuzemogelijkheden. Hergebruikte audio en de afgeleide paren blijven bij elkaar.
+
+Ook onderzocht zijn de [MIT-veldmetingen](https://mcdermottlab.mit.edu/Reverb/IR_Survey.html)
+met één vaste afstand van 1,5 m en [voiceHome](https://doi.org/10.5281/zenodo.1314195)
+met een microfoonarray in woningen. MIT biedt hier geen afstandsreeks binnen
+dezelfde woonkamer. De Zenodo-downloadpagina’s voor de [woonkamer van Oldenburg](https://doi.org/10.5281/zenodo.5747753)
+en [BRUDEX](https://doi.org/10.5281/zenodo.7986447) gaven HTTP 403 vanuit de
+testomgeving. Deze metingen zijn niet in de proef verwerkt.
+
 ## Gesprekken met meerdere microfoons en Nederlandse voorleesdata
 
 | Bron | Onderzocht | Besluit |
