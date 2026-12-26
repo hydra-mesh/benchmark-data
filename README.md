@@ -97,7 +97,7 @@ De browsermodule bevat geen Node-imports. De download- en schrijf-API voor brona
 [Brondigests](sources.json) · [Gebruik en herkomst](#contract-en-herkomst)
 
 Elke rij zonder versienummer heeft versie `1.0.0`. De omvang telt de uitgepakte invoer en referenties in bytes.
-Er zijn 63 gevallen in Git en 383 lokaal voor te bereiden. Een venster, de losse delen en de
+Er zijn 63 gevallen in Git en 3509 lokaal voor te bereiden. Een venster, de losse delen en de
 volumevariant tellen afzonderlijk. Dit zijn geen onafhankelijke steekproeven.
 
 | Dataset | Gevallen | Bytes | Beschikbaarheid en inhoud |
@@ -133,6 +133,85 @@ volumevariant tellen afzonderlijk. Dit zijn geen onafhankelijke steekproeven.
 | [dnd-live](data/dnd-live/1.0.0/manifest.json) |70|268803080|Download · echte speelsessies, korte fragmenten |
 | [dnd-long](data/dnd-long/1.0.0/manifest.json) |5|288000220|Download · echte speelsessies, duurtest |
 | [crd3-sessions](data/crd3-sessions/1.0.0/manifest.json) |159|43703458|Download · gespreksbeurten met sprekerlabels |
+| [ami-array](data/ami-array/1.0.0/manifest.json) |24|9690665|Download · echte tafelopnamen met twee arraykanalen |
+| [ami-headsets](data/ami-headsets/1.0.0/manifest.json) |24|9690665|Download · dezelfde momenten via twee headsets |
+| [ami-meetings](data/ami-meetings/1.0.0/manifest.json) |3|217215920|Download · volledige tweesporenopnamen |
+| [mls-nl](data/mls-nl/1.0.0/manifest.json) |1152|551834686|Download · Nederlandse voorleesfragmenten, zes lezers |
+| [mls-nl-4626](data/mls-nl-4626/1.0.0/manifest.json) |973|468524879|Download · vervolg, boek 4626 |
+| [mls-nl-3991](data/mls-nl-3991/1.0.0/manifest.json) |950|450490106|Download · vervolg, boek 3991 |
+
+## Echte microfoons en Nederlandse spraak
+
+```ts
+import { loadDataset, loadSpeech } from '@hydra-mesh/benchmark-data'
+
+const [nl] = await loadSpeech('mls-nl', { caseId: '3798_4727_000006' })
+console.log(nl.pcm.length, nl.reference)
+
+for (const id of ['ami-array', 'ami-headsets']) {
+  const { cases: [clip] } = await loadDataset(id, { caseId: 'ES2004a-01' })
+  console.log(clip.metadata.inputs.map(f => f.channel), clip.reference)
+  const [first, second] = clip.tracks
+  console.log(first.startSample, second.startSample)
+}
+```
+
+### AMI Meeting Corpus
+
+In drie Engelstalige ontwerpvergaderingen speelden vier deelnemers per groep
+een rol in een productteam. Hun echte gesprekken zijn gelijktijdig opgenomen
+via tafelmicrofoons en headsets. De drie volledige opnamen in `ami-meetings`
+duren samen 56 minuten en 34 seconden. Het zijn geen D&D-sessies.
+
+* Dezelfde case-ID in `ami-array` en `ami-headsets` selecteert hetzelfde interval.
+  Vergelijk per moment beide sporen en het resultaat van audio-fusion.
+  De 24 momenten zijn uitsneden van de drie langere opnamen. Alle varianten blijven
+  in evaluation. De [import](src/meetings.ts) behoudt PCM16 op 16 kHz zonder
+  niveaucorrectie. `sourceStartSample` ligt op de oorspronkelijke tijdas. Binnen
+  een uitsnede starten beide kanalen op nul.
+* `inputs[].channel` geeft de bronvolgorde. Array1-01 en Array1-05 behoren tot
+  één microfoonarray. De headsetkanalen 0–3 horen bij A–D binnen die vergadering.
+  Bij solospraak is de tweede headset van een andere deelnemer. De kanalen zijn
+  numeriek gesorteerd. In ES2004a-02 heeft de headset van de andere deelnemer
+  meer energie over het hele fragment. Bewaar dit verschil bij tests.
+* Bij de 16 gevallen met `condition: "solo"` geeft `speaker` de spreker aan.
+  De referentie komt uit de handmatige woordannotaties, zonder leestekenelementen,
+  met één spatie tussen tokens. `wordSamples` geeft per token [begin, einde]
+  relatief aan de uitsnede. De tijdaanduidingen volgen de nauwkeurigheid van de
+  annotaties. Bij acht gevallen met `condition: "overlap"` geeft `wordActivity`
+  per woord [spreker, begin, einde]. Overlap en volledige vergaderingen hebben
+  geen lineaire tekstreferentie. Bereken daarvoor geen WER.
+* [AMI Consortium, Carletta et al.](https://groups.inf.ed.ac.uk/ami/corpus/),
+  [CC BY 4.0](https://groups.inf.ed.ac.uk/ami/corpus/license.shtml). De [annotaties 1.6.2](https://groups.inf.ed.ac.uk/ami/AMICorpusAnnotations/ami_public_manual_1.6.2.zip)
+  en WAV-bronnen zijn op SHA-256 vastgelegd. De eerste aanvraag van een solofragment
+  haalt de annotaties en de twee volledige bronkanalen op. Bronkanalen worden hergebruikt.
+
+### Nederlandse MLS-testset
+
+Samen bevatten de drie MLS-manifesten alle 3.075 fragmenten uit de officiële
+Nederlandstalige testpartitie, circa 12 uur en 46 minuten. De twee grootste boeken
+hebben eigen manifesten. Weeg bij vergelijkingen ook per lezer, omdat twee lezers
+veel meer fragmenten hebben. Het materiaal omvat oudere spelling en voorgelezen
+literatuur. De bronteksten komen uit de uitlijning van audioboeken en kunnen
+afwijken van de uitspraak. Ze zijn geen handmatig gecontroleerde spontane spraak.
+
+`speaker` en `book` zijn oorspronkelijke nummers. `bookAudio`, `fromSeconds` en
+`toSeconds` verwijzen naar de positie in het audioboek. De referentie is het
+tekstveld van transcripts.txt. De [decoder](src/mls.ts) controleert de uitgepakte
+FLAC op SHA-256 en de PCM-samples tegen de ingebouwde FLAC-checksum. Alle gevallen
+behoren tot evaluation. De eerste aanvraag in het voorbeeld kost circa 11 MB.
+
+[Multilingual LibriSpeech, Pratap et al. (2020), Facebook en LibriVox](https://www.openslr.org/94/),
+[CC BY 4.0](https://huggingface.co/datasets/facebook/multilingual_librispeech/blob/2e83e61823b4c47dcbcb1980bb88601274127609/data/mls_dutch/LICENSE).
+De volledige Nederlandse testset vraagt circa 765 MB download en 1,47 GB aan WAV
+en referenties. Bereid voor langdurige runs de datasets één keer voor zodat de
+iterator geen archief per fragment hoeft te openen.
+
+```sh
+HYDRA_CASE=3798_4727_000006 npm run data -- mls-nl 1.0.0
+HYDRA_CASE=ES2004a-01 npm run data -- ami-array 1.0.0
+HYDRA_CASE=ES2004a-01 npm run data -- ami-headsets 1.0.0
+```
 
 ## Echte D&D-sessies
 

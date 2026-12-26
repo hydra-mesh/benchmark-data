@@ -1,6 +1,7 @@
 export type Split = "smoke" | "tuning" | "evaluation";
 export type Language = "nl" | "en";
 export interface FileInfo {
+  channel?: string;
   path: string;
   sha256: string;
   bytes: number;

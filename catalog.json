@@ -155,6 +155,36 @@
       "id": "dnd-originals",
       "version": "1.0.0",
       "manifest": "data/dnd-originals/1.0.0/manifest.json"
+    },
+    {
+      "id": "ami-array",
+      "version": "1.0.0",
+      "manifest": "data/ami-array/1.0.0/manifest.json"
+    },
+    {
+      "id": "ami-headsets",
+      "version": "1.0.0",
+      "manifest": "data/ami-headsets/1.0.0/manifest.json"
+    },
+    {
+      "id": "ami-meetings",
+      "version": "1.0.0",
+      "manifest": "data/ami-meetings/1.0.0/manifest.json"
+    },
+    {
+      "id": "mls-nl",
+      "version": "1.0.0",
+      "manifest": "data/mls-nl/1.0.0/manifest.json"
+    },
+    {
+      "id": "mls-nl-4626",
+      "version": "1.0.0",
+      "manifest": "data/mls-nl-4626/1.0.0/manifest.json"
+    },
+    {
+      "id": "mls-nl-3991",
+      "version": "1.0.0",
+      "manifest": "data/mls-nl-3991/1.0.0/manifest.json"
     }
   ]
 }

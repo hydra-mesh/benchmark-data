@@ -28,3 +28,8 @@ __pycache__/
 /data/crd3-sessions/1.0.0/*.jsonl
 /data/dnd-long/1.0.0/*.wav
 /data/dnd-originals/1.0.0/*.mp3
+
+/data/mls-nl*/1.0.0/*.txt
+/data/mls-nl*/1.0.0/*.wav
+/data/ami-*/1.0.0/*.wav
+/data/ami-*/1.0.0/*.txt

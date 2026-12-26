@@ -220,6 +220,10 @@ export async function render(id, cases, o, parent, version) {
             reference: c.reference ? await read(dir + c.reference.path) : undefined,
         })));
     }
+    if (["mls-nl", "mls-nl-4626", "mls-nl-3991"].includes(id))
+        return (await import("./mls.js")).mls(cases, s["mls-nl"], o, archive);
+    if (["ami-array", "ami-headsets", "ami-meetings"].includes(id))
+        return (await import("./meetings.js")).meetings(cases, s.ami, o);
     if (id === "libri-readers")
         return libri(s[id], cases, o);
     if (id === "fleurs-balanced") {

@@ -46,6 +46,7 @@
   },
   "dependencies": {
     "@wasm-audio-decoders/flac": "0.2.12",
+    "fflate": "0.8.2",
     "mpg123-decoder": "1.0.3",
     "tar-stream": "3.3.0"
   },

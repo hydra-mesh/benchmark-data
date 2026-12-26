@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "ami-meetings",
+  "version": "1.0.0",
+  "external": true,
+  "license": "CC-BY-4.0",
+  "task": "audio-fusion",
+  "simulation": false,
+  "source": "https://groups.inf.ed.ac.uk/ami/",
+  "revision": "AMI public manual annotations 1.6.2 and WAV SHA-256 in sources.json",
+  "attribution": "AMI Consortium, AMI Meeting Corpus, Carletta et al. CC BY 4.0.",
+  "licenseUrl": "https://groups.inf.ed.ac.uk/ami/corpus/license.shtml",
+  "annotationSource": "https://groups.inf.ed.ac.uk/ami/AMICorpusAnnotations/ami_public_manual_1.6.2.zip",
+  "transformation": "Sample-aligned PCM excerpt, no level adjustment. Solo references use annotated lexical tokens separated by spaces. No punctuation tags.",
+  "speakerChannels": {
+    "A": 0,
+    "B": 1,
+    "C": 2,
+    "D": 3
+  },
+  "cases": [
+    {"id":"ES2004a","language":"en","split":"evaluation","origins":["ami-ES2004a"],"recordingId":"ES2004a","sourceStartSample":0,"inputs":[{"path":"ES2004a-0.wav","sha256":"6936edac5d0904fc5c4ab175546c5cc5366601fdc1b1e5183a6ea2c10f05d150","bytes":33579394,"sampleRateHz":16000,"startSample":0,"samples":16789675,"channels":1,"bits":16,"channel":"Array1-01"},{"path":"ES2004a-1.wav","sha256":"c6f0eafaedd3632da4cb3f14788ee83a8efae2b456f70eefa8e98b2b6992102a","bytes":33579394,"sampleRateHz":16000,"startSample":0,"samples":16789675,"channels":1,"bits":16,"channel":"Array1-05"}],"reference":null,"condition":"full"},
+    {"id":"IS1009a","language":"en","split":"evaluation","origins":["ami-IS1009a"],"recordingId":"IS1009a","sourceStartSample":0,"inputs":[{"path":"IS1009a-0.wav","sha256":"47e39f1797e0d8333aed2c79c4f14f870f185d5ce40acaa366f70ef8bce28327","bytes":26847958,"sampleRateHz":16000,"startSample":0,"samples":13423957,"channels":1,"bits":16,"channel":"Array1-01"},{"path":"IS1009a-1.wav","sha256":"9429837484146db10bdebcdd227bcfd6adc4326eba8785b9c728ea1f0d34e580","bytes":26847958,"sampleRateHz":16000,"startSample":0,"samples":13423957,"channels":1,"bits":16,"channel":"Array1-05"}],"reference":null,"condition":"full"},
+    {"id":"TS3003a","language":"en","split":"evaluation","origins":["ami-TS3003a"],"recordingId":"TS3003a","sourceStartSample":0,"inputs":[{"path":"TS3003a-0.wav","sha256":"7830ae5b477dfd8754d9ce4b3cdc09a0a63e55280bbeb4fde345705ded188f6c","bytes":48180608,"sampleRateHz":16000,"startSample":0,"samples":24090282,"channels":1,"bits":16,"channel":"Array1-01"},{"path":"TS3003a-1.wav","sha256":"495658969a971f4171800c28cad0dff24e1492d3a3d152f53611dc9bb70fd1ed","bytes":48180608,"sampleRateHz":16000,"startSample":0,"samples":24090282,"channels":1,"bits":16,"channel":"Array1-05"}],"reference":null,"condition":"full"}
+  ]
+}

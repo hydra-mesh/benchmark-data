@@ -1,5 +1,21 @@
 # Inventaris Hydra Mesh
 
+## Gesprekken met meerdere microfoons en Nederlandse voorleesdata
+
+| Bron | Onderzocht | Besluit |
+|---|---|---|
+| [AMI Meeting Corpus](https://groups.inf.ed.ac.uk/ami/corpus/) | ES2004a, IS1009a en TS3003a, elk met twee arraykanalen, vier headsets en annotaties 1.6.2 | Download op aanvraag onder [CC BY 4.0](https://groups.inf.ed.ac.uk/ami/corpus/license.shtml). Alle drie de gesprekken en twee uitvoeringen van 24 momenten staan in de [catalogus](../README.md#ami-meeting-corpus). |
+| [Multilingual LibriSpeech Nederlands](https://huggingface.co/datasets/facebook/multilingual_librispeech/tree/2e83e61823b4c47dcbcb1980bb88601274127609/data/mls_dutch/test) | Alle elf testarchieven, segments.txt, transcripts.txt en bronlicentie | Alle 3.075 opnamen en referenties zijn lokaal reproduceerbaar onder CC BY 4.0. Training en ontwikkeling vallen buiten deze selectie. |
+| [Vlaamse Common Voice-port](https://huggingface.co/datasets/fibleep/flemish-mozilla-common-voice) | Hercontrole van de licentievermelding op de datasetkaart | De afwijkende vermeldingen blijven bestaan. Er zijn geen aanvullende Vlaamse gevallen uit deze port gepubliceerd. |
+
+De [bronhashes](../sources.json) horen bij de paden in de manifesten.
+De AMI-selectie gebruikt de spreker-kanaaltoewijzing in corpusResources/meetings.xml
+en de tijden in words/*.words.xml. De sprekerlabels A–D gelden alleen binnen een
+gesprek. De fysieke opnamen lenen zich voor tests van overspraak, energieverschillen
+en overlappende spraak. De opstelling meet geen klokdrift tussen aparte telefoons.
+De Nederlandstalige voorleesdata zijn geen vervanging voor spontane Vlaamse
+gesprekken met Engelse speltermen.
+
 ## Opnamen en transcripties van speelsessies
 
 De [zeven volledige MP3’s](../data/dnd-originals/1.0.0/manifest.json) zijn gecontroleerd tegen de archiefmetadata en per bestand op SHA-256 vastgelegd. Alle 75 bereiken zijn ook tegen de volledige bronbestanden gecontroleerd. De duur komt uit ffprobe.

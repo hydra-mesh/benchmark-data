@@ -22,6 +22,8 @@ interface Selection {
   groups?: Record<string, string[]>;
 }
 interface Sources {
+  ami: Record<string, string>;
+  "mls-nl": Record<string, string>;
   "dnd-live": Record<
     string,
     import("./files.js").ByteRange & { url: string; sha: string }
@@ -351,6 +353,10 @@ export async function render(
       })),
     );
   }
+  if (["mls-nl", "mls-nl-4626", "mls-nl-3991"].includes(id))
+    return (await import("./mls.js")).mls(cases, s["mls-nl"], o, archive);
+  if (["ami-array", "ami-headsets", "ami-meetings"].includes(id))
+    return (await import("./meetings.js")).meetings(cases, s.ami, o);
   if (id === "libri-readers") return libri(s[id], cases, o);
   if (id === "fleurs-balanced") {
     const groups = await parent(
