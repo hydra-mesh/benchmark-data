@@ -1,0 +1,65 @@
+import { chromium } from "playwright-core";
+import { readFile } from "node:fs/promises";
+import assert from "node:assert/strict";
+import { validateCollection } from "@hydra-mesh/benchmark-data";
+
+// Exercise the browser entry as native ESM with a virtual, offline HTTPS origin.
+const allowed = new Set(["catalog.json", "dist/browser.js", "dist/core.js"]);
+for (const item of await validateCollection()) {
+  allowed.add(item.manifest);
+  const manifest = JSON.parse(await readFile(item.manifest, "utf8"));
+  if (item.id === "fleurs-smoke" || item.id === "room-pair") {
+    for (const c of manifest.cases)
+      for (const f of [...c.inputs, c.reference].filter(Boolean))
+        allowed.add(item.manifest.replace("manifest.json", f.path));
+  }
+}
+const browser = await chromium.launch({
+  executablePath: process.env.CHROMIUM ?? "/usr/bin/chromium",
+});
+try {
+  const page = await browser.newPage();
+  const requests: string[] = [];
+  await page.route("**/*", async (route) => {
+    const url = new URL(route.request().url());
+    const path = url.pathname.slice(1);
+    if (url.origin !== "https://test.invalid") return route.abort();
+    if (!path)
+      return route.fulfill({
+        contentType: "text/html",
+        body: "<!doctype html>",
+      });
+    if (!allowed.has(path)) return route.abort();
+    requests.push(path);
+    await route.fulfill({
+      path,
+      contentType: path.endsWith(".js")
+        ? "text/javascript"
+        : "application/octet-stream",
+    });
+  });
+  await page.goto("https://test.invalid/");
+  const result = await page.evaluate(async () => {
+    const entry = "/dist/browser.js";
+    const { loadSpeech, loadDataset }: typeof import("../dist/browser.js") =
+      await import(entry);
+    const [clip] = await loadSpeech("fleurs-smoke", {
+      language: "nl",
+      limit: 1,
+    });
+    let count = 0;
+    for await (const frame of clip.frames()) count += frame.pcm.length;
+    const room = await loadDataset("room-pair", { root: "/" });
+    return [clip.id, count, clip.reference, room.cases[0].tracks.length];
+  });
+  assert.deepEqual(result, [
+    "nl-10042455874761876908",
+    103680,
+    await readFile("data/fleurs-smoke/1.0.0/10042455874761876908.txt", "utf8"),
+    2,
+  ]);
+  assert.equal(requests.filter((p) => p.endsWith(".wav")).length, 3);
+  console.log("Browser import, filtering, replay and two microphones passed");
+} finally {
+  await browser.close();
+}

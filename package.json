@@ -1,0 +1,55 @@
+{
+  "name": "@hydra-mesh/benchmark-data",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "Versioned Hydra benchmark inputs for tests in Node and browsers",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "exports": {
+    ".": {
+      "browser": {
+        "types": "./dist/browser.d.ts",
+        "default": "./dist/browser.js"
+      },
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./browser": {
+      "types": "./dist/browser.d.ts",
+      "import": "./dist/browser.js"
+    }
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "catalog.json",
+    "sources.json",
+    "schemas",
+    "data/*/*/manifest.json",
+    "data/{fleurs-smoke,fleurs-dutch,room-pair,clock-pair,placement,peer-frames,device-arrays,nl-facts,silence}/1.0.0/*"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && tsc -p test && node --test test/*.test.ts",
+    "validate": "node dist/cli.js validate",
+    "data": "node dist/cli.js prepare",
+    "rebuild": "node dist/cli.js rebuild",
+    "test:browser": "node test/browser.ts"
+  },
+  "dependencies": {
+    "@wasm-audio-decoders/flac": "0.2.12",
+    "tar-stream": "3.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "@types/tar-stream": "3.1.5",
+    "ajv": "8.20.0",
+    "playwright-core": "1.66.1",
+    "prettier": "3.10.3",
+    "typescript": "5.9.3"
+  }
+}

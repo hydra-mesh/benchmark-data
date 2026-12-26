@@ -1,4 +1,3 @@
-__pycache__/
 /data/fleurs-paired/1.0.0/*
 !/data/fleurs-paired/1.0.0/manifest.json
 /data/libri-readers/1.0.0/*
@@ -13,3 +12,8 @@ __pycache__/
 !/data/fleurs-balanced/1.0.0/manifest.json
 /data/brand-actions/1.0.0/*
 !/data/brand-actions/1.0.0/manifest.json
+
+node_modules/
+*.tgz
+
+__pycache__/

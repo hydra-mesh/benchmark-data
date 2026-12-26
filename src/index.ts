@@ -1,0 +1,164 @@
+import { check, inspect, load, select, speech, verify } from "./core.js";
+import type { Options, RecordInfo, Case, FileInfo } from "./core.js";
+import { cacheRoot, existing, packageRoot, reader, store } from "./files.js";
+export type {
+  AudioFrame,
+  Case,
+  Dataset,
+  Entry,
+  FileInfo,
+  FrameOptions,
+  Language,
+  LoadedCase,
+  Manifest,
+  Options,
+  SpeechCase,
+  Split,
+  Track,
+} from "./core.js";
+export { frames, decode } from "./core.js";
+
+const files = (c: Case) =>
+  c.reference ? [...c.inputs, c.reference] : c.inputs;
+const cached = (f: FileInfo) => "files/" + f.sha256;
+
+type Mode = "load" | "prepare" | "rebuild" | "validate";
+async function resolveCases(
+  records: RecordInfo[],
+  r: RecordInfo,
+  cases: Case[],
+  o: Options,
+  mode: Mode,
+) {
+  const { manifest: m, prefix } = r;
+  const root = o.root ?? packageRoot;
+  const localOnly = m.id === "nl-scenes" || m.id === "brand-actions";
+  const paths = new Map<string, Uint8Array>();
+  const needed: Case[] = [];
+  for (const c of cases) {
+    let absent = false;
+    for (const f of files(c)) {
+      const path = prefix + f.path;
+      let b = await existing(root, path, o.signal);
+      if (b) await verify(f, b);
+      else if (mode === "validate" || (!m.external && mode === "load"))
+        throw Error("Missing file: " + path);
+      else if (mode !== "rebuild" && !localOnly) {
+        b = await existing(cacheRoot(o), cached(f), o.signal);
+        if (b) await verify(f, b);
+      }
+      if (b) paths.set(path, b);
+      else absent = true;
+    }
+    if (absent || mode === "rebuild") needed.push(c);
+  }
+  if (needed.length) {
+    check(m.version === "1.0.0", "No recipe for " + m.version);
+    const { render } = await import("./recipes.js");
+    const rows = await render(m.id, needed, o, async (id, ids) => {
+      const parent = records.find(
+        (p) => p.entry.id === id && p.entry.version === m.version,
+      );
+      check(parent, "Missing parent dataset: " + id);
+      const members = ids.map((key) => {
+        const c = parent.manifest.cases.find((c) => c.id === key);
+        check(c, "Missing parent " + key);
+        return c;
+      });
+      const data = await resolveCases(
+        records,
+        parent,
+        members,
+        o,
+        mode === "load" ? "load" : "prepare",
+      );
+      return data.cases.map((c) => ({
+        inputs: c.inputs.map((b) => Buffer.from(b)),
+        reference: c.reference === null ? undefined : Buffer.from(c.reference),
+      }));
+    });
+    check(rows.length === needed.length, "Unexpected generated case count");
+    for (const [i, c] of needed.entries()) {
+      const row = rows[i];
+      check(
+        row.inputs.length === c.inputs.length &&
+          !!row.reference === !!c.reference,
+        "Unexpected outputs: " + c.id,
+      );
+      const output = row.reference
+        ? [...row.inputs, row.reference]
+        : row.inputs;
+      for (const [j, f] of files(c).entries()) {
+        const b = output[j];
+        await verify(f, b);
+        paths.set(prefix + f.path, b);
+        if (mode === "load" && !localOnly)
+          await store(cacheRoot(o), cached(f), f, b);
+      }
+    }
+  }
+  const data = await load(r, cases, async (p) => paths.get(p)!, o.signal);
+  if (mode === "prepare" || mode === "rebuild") {
+    for (const c of cases)
+      for (const f of files(c)) {
+        const path = prefix + f.path;
+        if (!(await existing(root, path, o.signal)))
+          await store(root, path, f, paths.get(path)!);
+      }
+  }
+  return data;
+}
+async function records(o: Options) {
+  return inspect(reader(o.root ?? packageRoot, o.signal));
+}
+export async function listDatasets(options: Options = {}) {
+  return (await records(options)).map((r) => r.entry);
+}
+async function get(id: string, o: Options, mode: Mode, speechOnly = false) {
+  const all = await records(o);
+  const { record, cases } = select(all, id, o);
+  if (speechOnly)
+    check(
+      record.manifest.task === "speech-transcription",
+      "Expected a speech-transcription dataset",
+    );
+  return resolveCases(all, record, cases, o, mode);
+}
+/** Read verified inputs, fetching missing external data into a user cache on demand. */
+export async function loadDataset(id: string, options: Options = {}) {
+  return get(id, options, "load");
+}
+/** Return mono speech with literal references and replayable frames. */
+export async function loadSpeech(
+  idOrOptions: string | Options = "fleurs-smoke",
+  options: Options = {},
+) {
+  const id = typeof idOrOptions === "string" ? idOrOptions : "fleurs-smoke";
+  const o = typeof idOrOptions === "string" ? options : idOrOptions;
+  return speech(await get(id, o, "load", true));
+}
+/** Materialize selected files beside their manifest in a checkout. */
+export async function prepareDataset(
+  id: string,
+  options: Options & { rebuild?: boolean } = {},
+) {
+  return get(id, options, options.rebuild ? "rebuild" : "prepare");
+}
+/** Require all selected files locally. No cache or downloads. */
+export async function validateDataset(id: string, options: Options = {}) {
+  return get(id, options, "validate");
+}
+export async function validateCollection(
+  options: Pick<Options, "root" | "signal"> = {},
+) {
+  const all = await records(options);
+  for (const r of all)
+    if (!r.manifest.external)
+      await resolveCases(all, r, r.manifest.cases, options, "validate");
+  return all.map(({ entry, manifest, manifestSha256 }) => ({
+    ...entry,
+    manifestSha256,
+    count: manifest.cases.length,
+    external: !!manifest.external,
+  }));
+}

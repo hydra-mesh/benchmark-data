@@ -15,28 +15,33 @@ jobs:
   offline:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           persist-credentials: false
-      - run: python3 -S dataset.py
-      - run: python3 -S -m unittest -v
-  schemas:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v6
         with:
-          persist-credentials: false
-      - run: python3 -m venv .venv && .venv/bin/pip install jsonschema==4.26.0
-      - run: .venv/bin/python -m unittest -v
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run validate
+      - run: CHROMIUM="$(command -v google-chrome)" npm run test:browser
+      - run: |
+          git diff --exit-code -- dist
+          test -z "$(git ls-files --others --exclude-standard dist)"
   external:
     if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           persist-credentials: false
-      - if: inputs.dataset == 'libri-readers'
-        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - run: npm ci
       - env:
           DATASET: ${{ inputs.dataset }}
-        run: python3 prepare.py "$DATASET" 1.0.0
+        run: |
+          npm run rebuild -- "$DATASET" 1.0.0 --non-commercial
+          npm run validate -- "$DATASET" 1.0.0

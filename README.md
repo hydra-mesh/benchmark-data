@@ -1,21 +1,94 @@
-# benchmark-data
+# @hydra-mesh/benchmark-data
 
-Versioned benchmark inputs. From a pinned checkout with Python 3.10+ run
+Laad gecontroleerde testgegevens vanuit TypeScript. Gebruik de package als
+ontwikkelafhankelijkheid in een Hydra-library. De [integratierunner](https://github.com/hydra-mesh/integration-tests)
+beheert modellen, snelheidsmetingen en scores.
 
-    python3 dataset.py fleurs-smoke 1.0.0
+## Een opname testen
 
-Use the checkout as local catalog root. Paths in each manifest resolve beside it.
-Pin the commit, version and printed manifest SHA-256. No runtime dependency.
-Scores and runners belong in [integration-tests](https://github.com/hydra-mesh/integration-tests).
+Installeer met Git en Node.js 24. Het pakket bevat de gebouwde ES-modules en TypeScript-declaraties.
 
-Eight real test recordings (4 Dutch and 4 US English) from
-[Google FLEURS](https://huggingface.co/datasets/google/fleurs/tree/70bb2e84b976b7e960aa89f1c648e09c59f894dd),
-Conneau et al. (2022), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-Selection from [transcription](https://github.com/hydra-mesh/transcription/blob/a891f583470084638c1050cd9057136f9eeac2f9/fixtures.py).
-Previously benchmarked, reserved for smoke checks. Literal UTF-8 raw transcription
-(TSV column 3, not the normalized column 4 used in the original demo).
-Float32 converted to mono 16 kHz PCM16 by rounding ×32768 and saturating,
-without gain changes, trimming or resampling. No speaker identities supplied.
+```sh
+npm install -D git+https://github.com/hydra-mesh/benchmark-data.git
+```
+
+```ts
+import { loadSpeech } from '@hydra-mesh/benchmark-data'
+
+const [clip] = await loadSpeech({ language: 'nl', limit: 1 })
+console.log(clip.id, clip.pcm.length / clip.sampleRateHz, clip.reference)
+```
+
+Zonder argumenten geeft `loadSpeech()` acht echte FLEURS-opnamen terug, vier per taal.
+De mono PCM staat in een `Float32Array` op 16 kHz. De referentie is de letterlijke
+UTF-8-tekst of `null`. De korte set zit in de package en werkt offline.
+
+### Streaming naar transcription
+
+Het [streamingcontract van transcription](https://github.com/hydra-mesh/transcription/blob/210523beb063ac708adeb491ec1c7e2ee0f71ce7/research/streaming/contract.ts)
+beschrijft een geconfigureerde `StreamingRecognizer`. Op deze revisie is er nog geen
+runtime-export. Onderstaand voorbeeld gebruikt een reeds beschikbare `recognizer`.
+
+```ts
+const resume = { epoch: clip.id, nextSample: 0, nextSequence: 0 }
+const input = clip.frames({ epoch: resume.epoch, fromSample: resume.nextSample })
+for await (const event of recognizer.transcribe(input, { resume })) {
+  if (event.kind === 'interrupted') throw new Error(event.reason)
+  console.log(event.segments)
+}
+```
+
+Elke aanroep van `frames()` maakt een nieuwe asynchrone iterator. Hij levert per verzoek
+320 samples (20 ms), met een eventueel korter laatste frame. De consument bepaalt het tempo.
+Gebruik `frameSamples`, `signal` en `fromSample` voor andere blokgroottes, annulering en hervatten.
+
+### Externe en andere datasets
+
+```ts
+import { loadDataset, loadSpeech, decode } from '@hydra-mesh/benchmark-data'
+
+const [windowNL] = await loadSpeech('fleurs-paired', { caseId: 'nl1' })
+const { cases: [room] } = await loadDataset('room-pair')
+const [left, right] = room.tracks
+const { cases: [question] } = await loadDataset('nl-facts')
+console.log(windowNL.reference, left.startSample, right.startSample)
+console.log(decode(question.inputs[0]), question.reference)
+```
+
+* `listDatasets()` geeft id, versie en manifestpad. `loadDataset(id, options)` geeft
+  het volledige manifest, `manifestSha256` en de geselecteerde `cases`. Elk geval heeft
+  invoerbytes, geordende audiotracks, de referentie en de oorspronkelijke metadata.
+  `frames(track)` werkt ook voor een afzonderlijk 16 kHz-microfoonspoor.
+* Selecteer met `version` (standaard `1.0.0`), `language`, `split`, `caseId` en `limit`.
+  Een lege selectie geeft een fout. Geef `manifestSha256` mee om de pin af te dwingen.
+* Node leest uit de package of een vertrouwde checkout in `root`. Ontbrekende externe
+  invoer wordt op aanvraag opgehaald en gecontroleerd. De cache bevat bronarchieven en
+  afgeleide bestanden op SHA-256 onder `~/.cache/hydra-mesh/benchmark-data`. Kies een andere
+  map met `cacheDir`, blokkeer netwerk met `offline: true` of annuleer met `signal`.
+  De eerste aanvraag voor nl1 haalt circa 159 MB op. Andere Nederlandse gevallen kunnen
+  hetzelfde archief hergebruiken. LibriSpeech gebruikt een dynamisch geladen WASM-decoder.
+* Gebruik `sourceDir` voor de eigen bronnen van nl-scenes en brand-actions. De API voert
+  geen aangeleverde scripts uit en bewaart deze afleidingen buiten de gedeelde cache.
+  Alleen voor toegestaan niet-commercieel gebruik kun je ESC-50 ophalen met `nonCommercial: true`.
+* `prepareDataset(id, { root })` schrijft de geselecteerde bestanden naast het manifest voor
+  de integratierunner of een lokale testserver. `validateDataset(id, { root })` vereist de
+  lokale bestanden. `validateCollection()` controleert alle metadata en de ingebedde data.
+
+### Browser
+
+Serveer in de testomgeving `catalog.json`, de manifesten en de benodigde bestanden onder
+één URL met dezelfde mappenstructuur. Gebruik HTTPS of localhost. Bereid externe bestanden
+in de Node-testopstelling voor met `prepareDataset` en serveer alleen toegestane bestanden.
+De browser haalt de geselecteerde bestanden op en controleert ze met Web Crypto.
+
+```ts
+import { loadSpeech } from '@hydra-mesh/benchmark-data/browser'
+
+const [clip] = await loadSpeech({ root: '/fixtures/', language: 'en', limit: 1 })
+```
+
+Bij direct gebruik van `dist/browser.js` naast de collectie is `root` optioneel.
+De browsermodule bevat geen Node-imports. De download- en schrijf-API voor bronarchieven draait in Node.
 
 ## Collectie v1
 
@@ -48,29 +121,29 @@ volumevariant tellen afzonderlijk. Dit zijn geen onafhankelijke steekproeven.
 
 ## Voorbereiden
 
-Voer opdrachten uit in de root. Gebruik een vertrouwde, vastgepinde checkout.
-`python3 dataset.py` controleert alle metadata en de ingebedde bestanden offline.
-`python3 dataset.py ID 1.0.0` vereist ook alle bestanden van de gekozen set.
-`python3 prepare.py ID 1.0.0` bouwt één set opnieuw en controleert alle bytes.
-Gebruik curl en voor LibriSpeech ook ffmpeg. De geselecteerde FLEURS-testarchieven
-zijn samen 449 MB, dev is 75 MB en dev-clean is 338 MB. Alleen benodigde partities
-worden tijdelijk opgehaald. Archieven worden sequentieel gelezen. Alleen geselecteerde
-bestanden worden naast het manifest klaargezet. De testarchieven zijn gedeeld door beide talen.
+Gebruik in de repositoryroot `npm ci` en `npm test`. De TypeScript-CLI werkt ook
+met de meegeleverde build. Gebruik `npm run validate` voor offline controle van de
+collectie en `npm run validate -- fleurs-smoke 1.0.0` voor één dataset.
+Met `npm run data` zet je bestanden klaar. Gebruik `npm run rebuild` om het recept
+opnieuw uit te voeren tegen de vastgelegde hashes. Stel desgewenst HYDRA_DATA_CACHE in.
+De twee FLEURS-testarchieven beslaan samen 449 MB, dev 75 MB en dev-clean 338 MB.
+De lezer verwerkt de benodigde archieven sequentieel en bewaart alleen de geselecteerde
+uitgepakte bestanden naast het manifest.
 
 ```sh
-python3 prepare.py fleurs-paired 1.0.0
-python3 prepare.py fleurs-balanced 1.0.0
-python3 prepare.py libri-readers 1.0.0
-python3 prepare.py crd3-sizing 1.0.0
+npm run data -- fleurs-paired 1.0.0
+npm run data -- fleurs-balanced 1.0.0
+npm run data -- libri-readers 1.0.0
+npm run data -- crd3-sizing 1.0.0
 ```
 
-Alleen bij toegestaan niet-commercieel gebruik geldt `python3 prepare.py esc-room 1.0.0`.
+Alleen bij toegestaan niet-commercieel gebruik geldt `npm run data -- esc-room 1.0.0 --non-commercial`.
 Gebruik voor de volgende bronnen alleen eigen toegestane checkouts op de SHA van het manifest.
 De import leest tekst als gegevens en controleert eerst de bronhash.
 
 ```sh
-python3 prepare.py nl-scenes 1.0.0 ../distributed-llm/lab
-python3 prepare.py brand-actions 1.0.0 ../brand/scripts
+npm run data -- nl-scenes 1.0.0 ../distributed-llm/lab
+npm run data -- brand-actions 1.0.0 ../brand/scripts
 ```
 
 Deze lokale bestanden zijn uitgesloten van Git. Deel geen voorbereide map zonder de
@@ -80,18 +153,10 @@ bronvoorwaarden te controleren. Er is geen overkoepelende licentie voor derdenma
 
 Gebruik als datasetroot de checkout met [catalog.json](catalog.json).
 Een verwijzing bestaat uit de volledige Git-SHA, id, versie en SHA-256 van het
-ongewijzigde manifest inclusief afsluitende newline. De validator drukt de laatste
-drie waarden en het pad af. Voor de eerste gepubliceerde proef werkt bijvoorbeeld
-
-```sh
-git clone https://github.com/hydra-mesh/benchmark-data.git
-cd benchmark-data
-git checkout --detach 7cda989cf66093f63bf5edc0386a76bc1dc09055
-python3 dataset.py fleurs-smoke 1.0.0
-```
-
-De manifesthash is `fdfdfe1bbe45c0cb96ce50efa3b6b3d5ddb5c20995e22d074d5f924b314826b0`.
-De eerste commit bevat alleen de korte set. Gebruik voor alle andere sets een latere vastgepinde commit.
+ongewijzigde manifest inclusief afsluitende newline. Pin de gewenste revisie met
+`git+https://github.com/hydra-mesh/benchmark-data.git#<volledige-SHA>` en commit het lockbestand.
+Controleer de data in een checkout van die revisie met `npm run validate -- fleurs-smoke 1.0.0`.
+De manifesthash van fleurs-smoke is `fdfdfe1bbe45c0cb96ce50efa3b6b3d5ddb5c20995e22d074d5f924b314826b0`.
 Pin ook de runner. De versie van de software is geen datasetversie.
 
 ### Contract v1
@@ -120,6 +185,10 @@ Beperk tuning tot ontwikkeling en reserveer nieuwe, gescheiden bronnen voor eval
   De tabel geeft een geslachtslabel, geen stabiele spreker-ID.
 * [FLEURS](https://huggingface.co/datasets/google/fleurs/tree/70bb2e84b976b7e960aa89f1c648e09c59f894dd)
   van Conneau et al. (2022), Google, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+  De [smokeselectie](https://github.com/hydra-mesh/transcription/blob/a891f583470084638c1050cd9057136f9eeac2f9/fixtures.py)
+  gebruikt TSV-kolom 3. De eerdere demo gebruikte genormaliseerde kolom 4.
+  Voor PCM16 wordt float32 met 32768 vermenigvuldigd, naar het dichtstbijzijnde gehele
+  getal afgerond en begrensd. Timing en gain blijven behouden.
   De exacte partitie en onbewerkte WAV-hash staan bij de losse opname.
   Bronpaden zijn data/locale/partition.tsv en data/locale/audio/partition.tar.gz.
   Groepen zijn aaneengesloten zonder tussenruimte, in de volgorde van origins.
@@ -182,10 +251,11 @@ Zie de [inventaris](inventory/README.md) voor de overige onderzoeksvarianten.
 1. Kies een nieuwe id of versie en maak data/id/version/manifest.json. Laat gepubliceerde
    versies intact. Leg taak, bron, revisie, toestemming, credits, afleidingen en splits vast.
 2. Voeg de verwijzing toe aan catalog.json. Gebruik kleine gecontroleerde bestanden of
-   external met een eigen recept in prepare.py en digests in sources.json. Negeer lokale
+   external met een eigen recept in [src/recipes.ts](src/recipes.ts) en digests in sources.json. Negeer lokale
    payloads in Git. Voeg taakregels, negatieve tests en documentatie toe.
-3. Controleer eerst `python3 dataset.py` en `python3 -m unittest -v`.
-   Installeer jsonschema 4.26.0 voor de extra schematest. Herhaal de voorbereiding op
+3. Werk voor ingebedde data de lijst files in package.json bij. Voer `npm test`,
+   `npm run validate` en `npm run test:browser` uit met CHROMIUM ingesteld op je browser.
+   Commit ook de gegenereerde dist-bestanden. Herhaal de voorbereiding op
    een schone checkout. De workflow Collection heeft ook een handmatige externe controle.
 4. Gebruik de root alleen in ontwikkel- of integratietests. Geef de integratie-agent de SHA,
    id, versie, split en manifesthash. De runner beheert scores, meetprotocollen en modellen.
