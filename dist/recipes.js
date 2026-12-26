@@ -1,3 +1,5 @@
+import { readRoom, scene, dice, noiseIds, speechIds } from "./session.js";
+import { storageBytes, allocations, dictionaries, dictionaryURL, } from "./fixtures.js";
 import { createReadStream } from "node:fs";
 import { readFile } from "node:fs/promises";
 import { basename } from "node:path";
@@ -163,10 +165,61 @@ async function scenes(spec, o) {
     }
     return out;
 }
-export async function render(id, cases, o, parent) {
+export async function render(id, cases, o, parent, version) {
     const s = JSON.parse(decode(await reader(packageRoot)("sources.json")));
     if (id === "fleurs-smoke" || id === "fleurs-dutch" || id === "fleurs-paired")
         return fleurs(s[id], cases, o);
+    if (id === "words-nl" || id === "words-en") {
+        const lang = id === "words-nl" ? "nl" : "en";
+        const source = await download(dictionaryURL(lang), dictionaries[lang].sha256, o);
+        return [{ inputs: [await readFile(source)] }];
+    }
+    if (id === "storage-boundary")
+        return cases.map((c) => {
+            const n = c.inputs[0].bytes;
+            return {
+                inputs: [storageBytes(n)],
+                reference: Buffer.from(c.requiresRandomAccess || n > 262144 ? "opfs" : "indexeddb"),
+            };
+        });
+    if (id === "worker-shares")
+        return cases.map((c) => {
+            const { total, weights, expected } = allocations[Number(c.id.split("-")[1])];
+            return {
+                inputs: [Buffer.from(JSON.stringify({ total, weights }))],
+                reference: Buffer.from(JSON.stringify(expected)),
+            };
+        });
+    if (id === "fleurs-room") {
+        const beds = await parent("tabletop-noise", noiseIds);
+        const result = [];
+        for (const c of cases) {
+            const rows = await parent("fleurs-smoke", c.origins
+                .filter((n) => n.startsWith("fleurs-"))
+                .map((n) => n.replace("fleurs-", c.language + "-")));
+            result.push(readRoom(rows, beds.map((b) => b.inputs[0]), c.id.endsWith("-busy")));
+        }
+        return result;
+    }
+    if (id === "tabletop-room" || id === "tabletop-variants") {
+        const rows = await parent("tabletop-lines", speechIds);
+        const beds = await parent("tabletop-noise", noiseIds);
+        return cases.map((c) => scene(c.id, rows.map((r) => r.inputs[0]), beds.map((r) => r.inputs[0])));
+    }
+    if (id === "tabletop-noise" ||
+        id === "tabletop-lines" ||
+        id === "tabletop-notes" ||
+        (id === "brand-actions" && version === "1.1.0")) {
+        // These are the frozen source masters. Replaying a room never fetches voices.
+        const read = reader(packageRoot, o.signal);
+        const dir = "data/" + id + "/" + version + "/";
+        return Promise.all(cases.map(async (c) => ({
+            inputs: c.id === "dice"
+                ? [dice()]
+                : await Promise.all(c.inputs.map((f) => read(dir + f.path))),
+            reference: c.reference ? await read(dir + c.reference.path) : undefined,
+        })));
+    }
     if (id === "libri-readers")
         return libri(s[id], cases, o);
     if (id === "fleurs-balanced") {

@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "storage-boundary",
+  "version": "1.0.0",
+  "task": "storage-routing",
+  "source": "https://github.com/hydra-mesh/file-storage/blob/6da11205cb9fb8e6610021cd69c2dfe92e610313/src/library/contract.ts",
+  "revision": "6da11205cb9fb8e6610021cd69c2dfe92e610313",
+  "synthetic": true,
+  "license": "Original numerical fixtures. No upstream code included.",
+  "cases": [
+    {
+      "id": "bytes-262143",
+      "split": "smoke",
+      "origins": [
+        "storage-1729"
+      ],
+      "inputs": [
+        {
+          "path": "262143.bin",
+          "bytes": 262143,
+          "sha256": "2924e53c3e8f1d9010c672963969711caac74bca3e489c016bfb1946e552d0a0"
+        }
+      ],
+      "reference": {
+        "path": "indexeddb.txt",
+        "bytes": 9,
+        "sha256": "601c6a66407c8307925ff7514f6245fc75f3e61993c203e8b7dbb66735bf47e1"
+      },
+      "thresholdBytes": 262144,
+      "requiresRandomAccess": false
+    },
+    {
+      "id": "bytes-262144",
+      "split": "smoke",
+      "origins": [
+        "storage-1729"
+      ],
+      "inputs": [
+        {
+          "path": "262144.bin",
+          "bytes": 262144,
+          "sha256": "1b052698f7f311063cf7b1c6df3247d3b1b0fc6a26dfd20c586dfa8fa7c0b055"
+        }
+      ],
+      "reference": {
+        "path": "indexeddb.txt",
+        "bytes": 9,
+        "sha256": "601c6a66407c8307925ff7514f6245fc75f3e61993c203e8b7dbb66735bf47e1"
+      },
+      "thresholdBytes": 262144,
+      "requiresRandomAccess": false
+    },
+    {
+      "id": "bytes-262145",
+      "split": "smoke",
+      "origins": [
+        "storage-1729"
+      ],
+      "inputs": [
+        {
+          "path": "262145.bin",
+          "bytes": 262145,
+          "sha256": "f3ae09d2b404ed735e19705ed2980a2c31ac2198914f67e43bd542a9e682f291"
+        }
+      ],
+      "reference": {
+        "path": "opfs.txt",
+        "bytes": 4,
+        "sha256": "33988513bf9edb3af0fc284b5dc54d628893b43342557953ee6af5f8ef2d6b6c"
+      },
+      "thresholdBytes": 262144,
+      "requiresRandomAccess": false
+    },
+    {
+      "id": "bytes-262144-random",
+      "split": "smoke",
+      "origins": [
+        "storage-1729"
+      ],
+      "inputs": [
+        {
+          "path": "262144.bin",
+          "bytes": 262144,
+          "sha256": "1b052698f7f311063cf7b1c6df3247d3b1b0fc6a26dfd20c586dfa8fa7c0b055"
+        }
+      ],
+      "reference": {
+        "path": "opfs.txt",
+        "bytes": 4,
+        "sha256": "33988513bf9edb3af0fc284b5dc54d628893b43342557953ee6af5f8ef2d6b6c"
+      },
+      "thresholdBytes": 262144,
+      "requiresRandomAccess": true
+    }
+  ]
+}

@@ -67,7 +67,7 @@ console.log(decode(question.inputs[0]), question.reference)
   map met `cacheDir`, blokkeer netwerk met `offline: true` of annuleer met `signal`.
   De eerste aanvraag voor nl1 haalt circa 159 MB op. Andere Nederlandse gevallen kunnen
   hetzelfde archief hergebruiken. LibriSpeech gebruikt een dynamisch geladen WASM-decoder.
-* Gebruik `sourceDir` voor de eigen bronnen van nl-scenes en brand-actions. De API voert
+* Gebruik `sourceDir` voor de eigen bronnen van nl-scenes en brand-actions 1.0.0. De API voert
   geen aangeleverde scripts uit en bewaart deze afleidingen buiten de gedeelde cache.
   Alleen voor toegestaan niet-commercieel gebruik kun je ESC-50 ophalen met `nonCommercial: true`.
 * `prepareDataset(id, { root })` schrijft de geselecteerde bestanden naast het manifest voor
@@ -96,8 +96,8 @@ De browsermodule bevat geen Node-imports. De download- en schrijf-API voor brona
 [Catalogusschema](schemas/catalog.schema.json) · [Manifestschema](schemas/manifest.schema.json) ·
 [Brondigests](sources.json) · [Gebruik en herkomst](#contract-en-herkomst)
 
-Elke rij heeft versie `1.0.0`. De omvang telt de uitgepakte invoer en referenties in bytes.
-Er zijn 36 gevallen in Git en 131 lokaal voor te bereiden. Een venster, de losse delen en de
+Elke rij zonder versienummer heeft versie `1.0.0`. De omvang telt de uitgepakte invoer en referenties in bytes.
+Er zijn 63 gevallen in Git en 142 lokaal voor te bereiden. Een venster, de losse delen en de
 volumevariant tellen afzonderlijk. Dit zijn geen onafhankelijke steekproeven.
 
 | Dataset | Gevallen | Bytes | Beschikbaarheid en inhoud |
@@ -118,6 +118,83 @@ volumevariant tellen afzonderlijk. Dit zijn geen onafhankelijke steekproeven.
 | [peer-frames](data/peer-frames/1.0.0/manifest.json) |9|359053|Git · binaire transportinvoer |
 | [device-arrays](data/device-arrays/1.0.0/manifest.json) |3|425984|Git · matrices en nulvector |
 | [brand-actions](data/brand-actions/1.0.0/manifest.json) |3|215|Eigen bron · DOM-regressiereeksen |
+| [words-nl](data/words-nl/1.0.0/manifest.json) |1|5104598|Download · OpenTaal |
+| [words-en](data/words-en/1.0.0/manifest.json) |1|3618488|Download · CMUdict |
+| [storage-boundary](data/storage-boundary/1.0.0/manifest.json) |4|786445|Git · opslag rond 256 KiB |
+| [worker-shares](data/worker-shares/1.0.0/manifest.json) |4|169|Git · werkverdeling |
+| [brand-actions 1.1.0](data/brand-actions/1.1.0/manifest.json) |3|215|Git · MIT-versie van dezelfde regressies |
+| [tabletop-lines](data/tabletop-lines/1.0.0/manifest.json) |4|193769|Git · spelzinnen uit losse woorden |
+| [tabletop-noise](data/tabletop-noise/1.0.0/manifest.json) |3|544132|Git · hond, ventilator en dobbelstenen |
+| [tabletop-room](data/tabletop-room/1.0.0/manifest.json) |1|640144|Git · twee microfoons met alle geluiden |
+| [tabletop-variants](data/tabletop-variants/1.0.0/manifest.json) |5|3200496|Offline generatie · controlecondities |
+| [tabletop-notes](data/tabletop-notes/1.0.0/manifest.json) |8|1340|Git · spelfeiten uit tekst |
+| [fleurs-room](data/fleurs-room/1.0.0/manifest.json) |4|9258318|Offline generatie · langere NL- en EN-fragmenten |
+
+## Een speeltafel testen
+
+```ts
+import { loadDataset, loadSpeech, loadWords, addNoise } from '@hydra-mesh/benchmark-data'
+
+const { cases: [game] } = await loadDataset('tabletop-room')
+const [laptop, phone] = game.tracks
+console.log(game.reference, laptop.startSample, phone.startSample)
+
+const [line] = await loadSpeech('tabletop-lines', { caseId: 'advantage' })
+const { cases: [fan] } = await loadDataset('tabletop-noise', { caseId: 'fan' })
+const noisy = addNoise(line, fan.tracks[0], 10)
+const woorden = await loadWords('nl')
+```
+
+De tien seconden van `tabletop-room` bevatten “Mijn beurt. Attack roll. Ik rol met
+advantage. Achttien.” De woorden zijn afzonderlijk door mensen ingesproken.
+De montage simuleert taalwissels. Stoelen A en B zijn posities en zeggen niets over de
+identiteit van de stem. De laptop hoort A sterker, de telefoon B. Beide sporen starten
+op sample nul. De [simulator](src/table.ts) berekent looptijd bij 343 m/s, afstandsverlies
+en zes eerste reflecties in een ruimte van 5 × 4 × 2,7 m. Filters en begrenzing benaderen
+verschillen tussen apparaten. Het zijn geen gemeten microfoonprofielen.
+
+Vergelijk `busy` met `quiet`, `dice`, `fan`, `dog` en `overlap` uit `tabletop-variants`.
+De laatste heeft gelijktijdige spraak en geen WER-referentie. Voor langere proeven biedt
+`fleurs-room` per taal dezelfde vier voorgelezen fragmenten met en zonder geluid.
+Deze hergebruiken ontwikkeldata. Voor een onafhankelijke evaluatie ontbreken nog spontane
+meertalige gesprekken, met toestemming gelijktijdig opgenomen op echte apparaten.
+
+Met `renderTable([{ pcm: line.pcm, position: seats.A, startSample: 0 }], 160000)`
+uit dezelfde package maak je twee sporen van tien seconden uit eigen 16 kHz-mono.
+`addNoise` herhaalt de achtergrond, meet de signaal-ruisverhouding in dB over de
+hele clip en schaalt de mix bij pieken boven het bereik. De invoer blijft intact.
+Node genereert automatisch. Voor browser en integratierunner gebruik je vooraf
+
+```sh
+npm run data -- tabletop-variants 1.0.0
+npm run data -- fleurs-room 1.0.0
+npm run data -- words-nl 1.0.0
+npm run data -- words-en 1.0.0
+```
+
+### Bronrechten en woordenlijsten
+
+Iedere bron houdt haar eigen voorwaarden, ook voor tests. Publiceer bewerkingen
+alleen met de benodigde toestemming, naamsvermelding en licentietekst.
+
+* [Woordopnamen en bronlinks per woord](data/tabletop-lines/1.0.0/manifest.json)
+  van GerardM en Dvortygirl via Wikimedia Commons. Geknipt, voorzien van fades,
+  op niveau gebracht en gemonteerd. De montage en daarvan afgeleide tafelmixen
+  vallen onder [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+* [Achtergronden](data/tabletop-noise/1.0.0/manifest.json) bevatten een echte
+  [ventilator](https://commons.wikimedia.org/wiki/File:Table_ventilator.ogg)
+  van stephan (publiek domein), [geblaf](https://freesound.org/people/nfrae/sounds/100032/)
+  van nfrae via [ESC-10](https://github.com/karolpiczak/ESC-50/blob/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/LICENSE)
+  van Karol J. Piczak ([CC BY 3.0](https://creativecommons.org/licenses/by/3.0/))
+  en drie gesimuleerde dobbelstenen. De ruimtemixen met FLEURS behouden ook de
+  bronvermelding van Google FLEURS, Conneau et al. (2022), CC BY 4.0.
+* `loadWords('nl')` leest de volledige vastgelegde lijst van [OpenTaal](licenses/OpenTaal.txt)
+  (413.937 vormen, CC BY 3.0). `loadWords('en')` groepeert 135.166 uitspraken van
+  [Carnegie Mellon University](licenses/CMUdict.txt) tot 126.052 trefwoorden.
+  `loadDataset('words-en')` levert het originele uitspraakbestand. Deze lijsten
+  bevatten geen definities en dekken geen van beide talen volledig.
+* Gebruik `loadDataset('brand-actions', { version: '1.1.0' })` voor de ingebedde
+  [MIT-versie](licenses/brand.txt). De standaardversie blijft 1.0.0.
 
 ## Voorbereiden
 
@@ -234,6 +311,8 @@ Beperk tuning tot ontwikkeling en reserveer nieuwe, gescheiden bronnen voor eval
   `network-frames` levert per geval één blok met typebyte, big-endian uint32 nummer 1,
   gevolgd door (31 × offset + 17) modulo 256. Type 4 heeft op offset 5 een vaste
   float64-tijd 0 en 640 bytes synthetische inhoud. Types 1, 3 en 6 zijn echo, bulk en mixed.
+* `storage-routing` koppelt binaire invoer en de OPFS-beschikbaarheid in het manifest aan een opslagnaam.
+* `workload-allocation` koppelt JSON met total en weights aan een JSON-lijst met aantallen per worker.
 * `ui-actions` bevat per bestand een JSON-lijst van [operatie, slot, id, bits, vertraging]
   voor het DOM-model uit brand. Geen schermafbeeldingen of apparaatlogs.
 

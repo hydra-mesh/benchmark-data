@@ -7,7 +7,7 @@ on:
       dataset:
         type: choice
         description: Rebuild one source (ESC requires noncommercial use)
-        options: [fleurs-paired, fleurs-balanced, fleurs-smoke, fleurs-dutch, libri-readers, crd3-sizing, esc-room]
+        options: [fleurs-paired, fleurs-balanced, fleurs-smoke, fleurs-dutch, libri-readers, crd3-sizing, esc-room, words-nl, words-en, tabletop-variants, fleurs-room]
         required: true
 permissions:
   contents: read

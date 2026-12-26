@@ -1,3 +1,4 @@
+import { words } from "./fixtures.js";
 import { check, inspect, load, select, speech, verify } from "./core.js";
 import type { Options, RecordInfo, Case, FileInfo } from "./core.js";
 import { cacheRoot, existing, packageRoot, reader, store } from "./files.js";
@@ -53,30 +54,41 @@ async function resolveCases(
     if (absent || mode === "rebuild") needed.push(c);
   }
   if (needed.length) {
-    check(m.version === "1.0.0", "No recipe for " + m.version);
+    check(
+      m.version === "1.0.0" ||
+        (m.id === "brand-actions" && m.version === "1.1.0"),
+      "No recipe for " + m.version,
+    );
     const { render } = await import("./recipes.js");
-    const rows = await render(m.id, needed, o, async (id, ids) => {
-      const parent = records.find(
-        (p) => p.entry.id === id && p.entry.version === m.version,
-      );
-      check(parent, "Missing parent dataset: " + id);
-      const members = ids.map((key) => {
-        const c = parent.manifest.cases.find((c) => c.id === key);
-        check(c, "Missing parent " + key);
-        return c;
-      });
-      const data = await resolveCases(
-        records,
-        parent,
-        members,
-        o,
-        mode === "load" ? "load" : "prepare",
-      );
-      return data.cases.map((c) => ({
-        inputs: c.inputs.map((b) => Buffer.from(b)),
-        reference: c.reference === null ? undefined : Buffer.from(c.reference),
-      }));
-    });
+    const rows = await render(
+      m.id,
+      needed,
+      o,
+      async (id, ids) => {
+        const parent = records.find(
+          (p) => p.entry.id === id && p.entry.version === m.version,
+        );
+        check(parent, "Missing parent dataset: " + id);
+        const members = ids.map((key) => {
+          const c = parent.manifest.cases.find((c) => c.id === key);
+          check(c, "Missing parent " + key);
+          return c;
+        });
+        const data = await resolveCases(
+          records,
+          parent,
+          members,
+          o,
+          mode === "load" ? "load" : "prepare",
+        );
+        return data.cases.map((c) => ({
+          inputs: c.inputs.map((b) => Buffer.from(b)),
+          reference:
+            c.reference === null ? undefined : Buffer.from(c.reference),
+        }));
+      },
+      m.version,
+    );
     check(rows.length === needed.length, "Unexpected generated case count");
     for (const [i, c] of needed.entries()) {
       const row = rows[i];
@@ -162,3 +174,28 @@ export async function validateCollection(
     external: !!manifest.external,
   }));
 }
+
+/** Complete pinned headword list. CMUdict variants share one headword. */
+export async function loadWords(
+  language: "nl" | "en",
+  options: Options = {},
+): Promise<string[]> {
+  const {
+    cases: [c],
+  } = await loadDataset("words-" + language, options);
+  const list = words(language, c.inputs[0]);
+  check(list.length === c.metadata.wordCount, "Word count mismatch");
+  return list;
+}
+
+export {
+  addNoise,
+  renderTable,
+  diceRoll,
+  seats,
+  microphones,
+  tabletop,
+  schedule,
+  variants,
+} from "./table.js";
+export type { TableSource, Position, Variant } from "./table.js";

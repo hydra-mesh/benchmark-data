@@ -4,7 +4,13 @@ import assert from "node:assert/strict";
 import { validateCollection } from "@hydra-mesh/benchmark-data";
 
 // Exercise the browser entry as native ESM with a virtual, offline HTTPS origin.
-const allowed = new Set(["catalog.json", "dist/browser.js", "dist/core.js"]);
+const allowed = new Set([
+  "catalog.json",
+  "dist/browser.js",
+  "dist/core.js",
+  "dist/fixtures.js",
+  "dist/table.js",
+]);
 for (const item of await validateCollection()) {
   allowed.add(item.manifest);
   const manifest = JSON.parse(await readFile(item.manifest, "utf8"));

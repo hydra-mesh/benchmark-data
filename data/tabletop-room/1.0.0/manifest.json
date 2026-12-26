@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "tabletop-room",
+  "version": "1.0.0",
+  "task": "audio-fusion",
+  "source": "tabletop-lines@1.0.0 + tabletop-noise@1.0.0",
+  "revision": "1.0.0",
+  "license": "CC-BY-SA-3.0",
+  "attribution": "GerardM (NL), Dvortygirl (EN), Wikimedia Commons. Individual file credits in cases. Edited and assembled, CC BY-SA 3.0. Room simulation. Background sources and credit in tabletop-noise. Dog from ESC-10 by Karol J. Piczak, nfrae. Fan by stephan.",
+  "simulation": true,
+  "external": false,
+  "dimensionsM": [
+    5,
+    4,
+    2.7
+  ],
+  "seats": {
+    "A": [
+      1.1,
+      1.3,
+      1.2
+    ],
+    "B": [
+      3.9,
+      2.4,
+      1.2
+    ],
+    "C": [
+      2.6,
+      3.2,
+      1.25
+    ]
+  },
+  "microphones": [
+    {
+      "id": "laptop",
+      "position": [
+        1.5,
+        1.5,
+        0.82
+      ],
+      "highPassHz": 95,
+      "lowPassHz": 7200
+    },
+    {
+      "id": "phone",
+      "position": [
+        3.5,
+        2.3,
+        0.85
+      ],
+      "highPassHz": 180,
+      "lowPassHz": 5200
+    }
+  ],
+  "cases": [
+    {
+      "id": "busy",
+      "split": "smoke",
+      "origins": [
+        "Nl-mijn.ogg",
+        "Nl-beurt.ogg",
+        "En-us-attack.ogg",
+        "En-us-roll.ogg",
+        "Nl-ik.ogg",
+        "Nl-rol.ogg",
+        "Nl-met.ogg",
+        "En-us-advantage.ogg",
+        "Nl-achttien.ogg",
+        "tabletop-noise-dice",
+        "tabletop-noise-fan",
+        "tabletop-noise-dog"
+      ],
+      "inputs": [
+        {
+          "path": "busy-0.wav",
+          "bytes": 320044,
+          "sha256": "b454bbf031c8ac7fbece65c93390b0133fa455b4b64fec7e3c08caa787822abb",
+          "samples": 160000,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "bits": 16,
+          "channels": 1
+        },
+        {
+          "path": "busy-1.wav",
+          "bytes": 320044,
+          "sha256": "a82a5ae2c32d973d80ca350ffa004167db606d4c621e5ebf80b9a7c936b2bcd0",
+          "samples": 160000,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "bits": 16,
+          "channels": 1
+        }
+      ],
+      "reference": {
+        "path": "reference.txt",
+        "bytes": 56,
+        "sha256": "6588176c0ad61df3559607233196ca7a496c25cfa7d2c9f710e2e07c48129a6d"
+      },
+      "language": "nl",
+      "timeline": [
+        {
+          "id": "turn",
+          "seat": "A",
+          "startSample": 8000,
+          "samples": 23440
+        },
+        {
+          "id": "attack",
+          "seat": "B",
+          "startSample": 36800,
+          "samples": 17977
+        },
+        {
+          "id": "advantage",
+          "seat": "A",
+          "startSample": 62400,
+          "samples": 37520
+        },
+        {
+          "id": "result",
+          "seat": "A",
+          "startSample": 121600,
+          "samples": 17833
+        }
+      ],
+      "effects": [
+        "dice",
+        "fan",
+        "dog"
+      ]
+    }
+  ]
+}

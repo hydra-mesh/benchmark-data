@@ -1,0 +1,420 @@
+{
+  "schemaVersion": 1,
+  "id": "tabletop-variants",
+  "version": "1.0.0",
+  "task": "audio-fusion",
+  "source": "tabletop-lines@1.0.0 + tabletop-noise@1.0.0",
+  "revision": "1.0.0",
+  "license": "CC-BY-SA-3.0",
+  "attribution": "GerardM (NL), Dvortygirl (EN), Wikimedia Commons. Individual file credits in cases. Edited and assembled, CC BY-SA 3.0. Room simulation. Background sources and credit in tabletop-noise. Dog from ESC-10 by Karol J. Piczak, nfrae. Fan by stephan.",
+  "simulation": true,
+  "external": true,
+  "dimensionsM": [
+    5,
+    4,
+    2.7
+  ],
+  "seats": {
+    "A": [
+      1.1,
+      1.3,
+      1.2
+    ],
+    "B": [
+      3.9,
+      2.4,
+      1.2
+    ],
+    "C": [
+      2.6,
+      3.2,
+      1.25
+    ]
+  },
+  "microphones": [
+    {
+      "id": "laptop",
+      "position": [
+        1.5,
+        1.5,
+        0.82
+      ],
+      "highPassHz": 95,
+      "lowPassHz": 7200
+    },
+    {
+      "id": "phone",
+      "position": [
+        3.5,
+        2.3,
+        0.85
+      ],
+      "highPassHz": 180,
+      "lowPassHz": 5200
+    }
+  ],
+  "cases": [
+    {
+      "id": "quiet",
+      "split": "smoke",
+      "origins": [
+        "Nl-mijn.ogg",
+        "Nl-beurt.ogg",
+        "En-us-attack.ogg",
+        "En-us-roll.ogg",
+        "Nl-ik.ogg",
+        "Nl-rol.ogg",
+        "Nl-met.ogg",
+        "En-us-advantage.ogg",
+        "Nl-achttien.ogg"
+      ],
+      "inputs": [
+        {
+          "path": "quiet-0.wav",
+          "bytes": 320044,
+          "sha256": "1a55b6150091d7e12517fa4f4d4c61430dd7134a2cbca49cd46c83fa05bedd4f",
+          "samples": 160000,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "bits": 16,
+          "channels": 1
+        },
+        {
+          "path": "quiet-1.wav",
+          "bytes": 320044,
+          "sha256": "d3a8a9b752ffec7705118bdb70bc314f3e5422b55d2c3724c31f271f2d5e7529",
+          "samples": 160000,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "bits": 16,
+          "channels": 1
+        }
+      ],
+      "reference": {
+        "path": "reference.txt",
+        "bytes": 56,
+        "sha256": "6588176c0ad61df3559607233196ca7a496c25cfa7d2c9f710e2e07c48129a6d"
+      },
+      "language": "nl",
+      "timeline": [
+        {
+          "id": "turn",
+          "seat": "A",
+          "startSample": 8000,
+          "samples": 23440
+        },
+        {
+          "id": "attack",
+          "seat": "B",
+          "startSample": 36800,
+          "samples": 17977
+        },
+        {
+          "id": "advantage",
+          "seat": "A",
+          "startSample": 62400,
+          "samples": 37520
+        },
+        {
+          "id": "result",
+          "seat": "A",
+          "startSample": 121600,
+          "samples": 17833
+        }
+      ],
+      "effects": []
+    },
+    {
+      "id": "dice",
+      "split": "smoke",
+      "origins": [
+        "Nl-mijn.ogg",
+        "Nl-beurt.ogg",
+        "En-us-attack.ogg",
+        "En-us-roll.ogg",
+        "Nl-ik.ogg",
+        "Nl-rol.ogg",
+        "Nl-met.ogg",
+        "En-us-advantage.ogg",
+        "Nl-achttien.ogg",
+        "tabletop-noise-dice"
+      ],
+      "inputs": [
+        {
+          "path": "dice-0.wav",
+          "bytes": 320044,
+          "sha256": "0a616ba694c36d3be60d5886939348636c9bb77b171b602e778be1d30c25cf54",
+          "samples": 160000,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "bits": 16,
+          "channels": 1
+        },
+        {
+          "path": "dice-1.wav",
+          "bytes": 320044,
+          "sha256": "10c76b1516238f75d0d415103717bf46de9701d95bc4fe0268c5d01fbe827ecf",
+          "samples": 160000,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "bits": 16,
+          "channels": 1
+        }
+      ],
+      "reference": {
+        "path": "reference.txt",
+        "bytes": 56,
+        "sha256": "6588176c0ad61df3559607233196ca7a496c25cfa7d2c9f710e2e07c48129a6d"
+      },
+      "language": "nl",
+      "timeline": [
+        {
+          "id": "turn",
+          "seat": "A",
+          "startSample": 8000,
+          "samples": 23440
+        },
+        {
+          "id": "attack",
+          "seat": "B",
+          "startSample": 36800,
+          "samples": 17977
+        },
+        {
+          "id": "advantage",
+          "seat": "A",
+          "startSample": 62400,
+          "samples": 37520
+        },
+        {
+          "id": "result",
+          "seat": "A",
+          "startSample": 121600,
+          "samples": 17833
+        }
+      ],
+      "effects": [
+        "dice"
+      ]
+    },
+    {
+      "id": "fan",
+      "split": "smoke",
+      "origins": [
+        "Nl-mijn.ogg",
+        "Nl-beurt.ogg",
+        "En-us-attack.ogg",
+        "En-us-roll.ogg",
+        "Nl-ik.ogg",
+        "Nl-rol.ogg",
+        "Nl-met.ogg",
+        "En-us-advantage.ogg",
+        "Nl-achttien.ogg",
+        "tabletop-noise-fan"
+      ],
+      "inputs": [
+        {
+          "path": "fan-0.wav",
+          "bytes": 320044,
+          "sha256": "49f38f97132df0b6d777d1ffdb4ff98e36e82922bfe1b4face365af7476bb397",
+          "samples": 160000,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "bits": 16,
+          "channels": 1
+        },
+        {
+          "path": "fan-1.wav",
+          "bytes": 320044,
+          "sha256": "e054a7af2f658e3f5a94acadf86f8636eab248328837d3ffda6c5ab4946abb3f",
+          "samples": 160000,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "bits": 16,
+          "channels": 1
+        }
+      ],
+      "reference": {
+        "path": "reference.txt",
+        "bytes": 56,
+        "sha256": "6588176c0ad61df3559607233196ca7a496c25cfa7d2c9f710e2e07c48129a6d"
+      },
+      "language": "nl",
+      "timeline": [
+        {
+          "id": "turn",
+          "seat": "A",
+          "startSample": 8000,
+          "samples": 23440
+        },
+        {
+          "id": "attack",
+          "seat": "B",
+          "startSample": 36800,
+          "samples": 17977
+        },
+        {
+          "id": "advantage",
+          "seat": "A",
+          "startSample": 62400,
+          "samples": 37520
+        },
+        {
+          "id": "result",
+          "seat": "A",
+          "startSample": 121600,
+          "samples": 17833
+        }
+      ],
+      "effects": [
+        "fan"
+      ]
+    },
+    {
+      "id": "dog",
+      "split": "smoke",
+      "origins": [
+        "Nl-mijn.ogg",
+        "Nl-beurt.ogg",
+        "En-us-attack.ogg",
+        "En-us-roll.ogg",
+        "Nl-ik.ogg",
+        "Nl-rol.ogg",
+        "Nl-met.ogg",
+        "En-us-advantage.ogg",
+        "Nl-achttien.ogg",
+        "tabletop-noise-dog"
+      ],
+      "inputs": [
+        {
+          "path": "dog-0.wav",
+          "bytes": 320044,
+          "sha256": "75f006a870101f7737270487df32e392060d486e5a40c9ed2a8afad85d62dc8f",
+          "samples": 160000,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "bits": 16,
+          "channels": 1
+        },
+        {
+          "path": "dog-1.wav",
+          "bytes": 320044,
+          "sha256": "8d9e8c38705b4fa690ef88d451d99bb4ae29064e74c0fe21f6b9486de3406eee",
+          "samples": 160000,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "bits": 16,
+          "channels": 1
+        }
+      ],
+      "reference": {
+        "path": "reference.txt",
+        "bytes": 56,
+        "sha256": "6588176c0ad61df3559607233196ca7a496c25cfa7d2c9f710e2e07c48129a6d"
+      },
+      "language": "nl",
+      "timeline": [
+        {
+          "id": "turn",
+          "seat": "A",
+          "startSample": 8000,
+          "samples": 23440
+        },
+        {
+          "id": "attack",
+          "seat": "B",
+          "startSample": 36800,
+          "samples": 17977
+        },
+        {
+          "id": "advantage",
+          "seat": "A",
+          "startSample": 62400,
+          "samples": 37520
+        },
+        {
+          "id": "result",
+          "seat": "A",
+          "startSample": 121600,
+          "samples": 17833
+        }
+      ],
+      "effects": [
+        "dog"
+      ]
+    },
+    {
+      "id": "overlap",
+      "split": "smoke",
+      "origins": [
+        "Nl-mijn.ogg",
+        "Nl-beurt.ogg",
+        "En-us-attack.ogg",
+        "En-us-roll.ogg",
+        "Nl-ik.ogg",
+        "Nl-rol.ogg",
+        "Nl-met.ogg",
+        "En-us-advantage.ogg",
+        "Nl-achttien.ogg",
+        "tabletop-noise-dice",
+        "tabletop-noise-fan",
+        "tabletop-noise-dog"
+      ],
+      "inputs": [
+        {
+          "path": "overlap-0.wav",
+          "bytes": 320044,
+          "sha256": "70366177204ae05ea215671648c1cb6dc097a345597094c9b6437ad8691d8e69",
+          "samples": 160000,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "bits": 16,
+          "channels": 1
+        },
+        {
+          "path": "overlap-1.wav",
+          "bytes": 320044,
+          "sha256": "a891677bfe29e0d20de046e68208f6a1ed9426b89a9e3d7d3dd0e67966a1f1ce",
+          "samples": 160000,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "bits": 16,
+          "channels": 1
+        }
+      ],
+      "reference": null,
+      "language": "nl",
+      "timeline": [
+        {
+          "id": "turn",
+          "seat": "A",
+          "startSample": 8000,
+          "samples": 23440
+        },
+        {
+          "id": "attack",
+          "seat": "B",
+          "startSample": 36800,
+          "samples": 17977
+        },
+        {
+          "id": "advantage",
+          "seat": "A",
+          "startSample": 44800,
+          "samples": 37520
+        },
+        {
+          "id": "result",
+          "seat": "A",
+          "startSample": 121600,
+          "samples": 17833
+        }
+      ],
+      "effects": [
+        "dice",
+        "fan",
+        "dog"
+      ]
+    }
+  ]
+}

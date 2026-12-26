@@ -80,6 +80,61 @@
       "id": "clock-pair",
       "version": "1.0.0",
       "manifest": "data/clock-pair/1.0.0/manifest.json"
+    },
+    {
+      "id": "words-nl",
+      "version": "1.0.0",
+      "manifest": "data/words-nl/1.0.0/manifest.json"
+    },
+    {
+      "id": "words-en",
+      "version": "1.0.0",
+      "manifest": "data/words-en/1.0.0/manifest.json"
+    },
+    {
+      "id": "storage-boundary",
+      "version": "1.0.0",
+      "manifest": "data/storage-boundary/1.0.0/manifest.json"
+    },
+    {
+      "id": "worker-shares",
+      "version": "1.0.0",
+      "manifest": "data/worker-shares/1.0.0/manifest.json"
+    },
+    {
+      "id": "brand-actions",
+      "version": "1.1.0",
+      "manifest": "data/brand-actions/1.1.0/manifest.json"
+    },
+    {
+      "id": "tabletop-lines",
+      "version": "1.0.0",
+      "manifest": "data/tabletop-lines/1.0.0/manifest.json"
+    },
+    {
+      "id": "tabletop-noise",
+      "version": "1.0.0",
+      "manifest": "data/tabletop-noise/1.0.0/manifest.json"
+    },
+    {
+      "id": "tabletop-room",
+      "version": "1.0.0",
+      "manifest": "data/tabletop-room/1.0.0/manifest.json"
+    },
+    {
+      "id": "tabletop-variants",
+      "version": "1.0.0",
+      "manifest": "data/tabletop-variants/1.0.0/manifest.json"
+    },
+    {
+      "id": "tabletop-notes",
+      "version": "1.0.0",
+      "manifest": "data/tabletop-notes/1.0.0/manifest.json"
+    },
+    {
+      "id": "fleurs-room",
+      "version": "1.0.0",
+      "manifest": "data/fleurs-room/1.0.0/manifest.json"
     }
   ]
 }

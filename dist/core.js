@@ -18,7 +18,12 @@ export async function hash(bytes) {
 export async function verify(f, b) {
     check(b.length === f.bytes && (await hash(b)) === f.sha256, "Integrity failure: " + f.path);
 }
-export const isAudio = (task) => ["speech-transcription", "audio-fusion", "environmental-audio"].includes(task);
+export const isAudio = (task) => [
+    "speech-transcription",
+    "audio-fusion",
+    "environmental-audio",
+    "background-audio",
+].includes(task);
 function metadata(m, e, used) {
     check(m.schemaVersion === 1 &&
         m.id === e.id &&
@@ -55,7 +60,10 @@ function metadata(m, e, used) {
         if (!isAudio(m.task))
             continue;
         const rate = m.task === "environmental-audio" ? 44100 : 16000;
-        check((rate === 44100 || c.language === "nl" || c.language === "en") &&
+        check((rate === 44100 ||
+            m.task === "background-audio" ||
+            c.language === "nl" ||
+            c.language === "en") &&
             c.inputs.length === (m.task === "audio-fusion" ? 2 : 1), "Invalid audio case: " + label);
         const starts = c.inputs.map((f) => f.startSample);
         const ends = c.inputs.map((f) => {

@@ -85,9 +85,12 @@ export async function verify(f: FileInfo, b: Uint8Array) {
   );
 }
 export const isAudio = (task: string) =>
-  ["speech-transcription", "audio-fusion", "environmental-audio"].includes(
-    task,
-  );
+  [
+    "speech-transcription",
+    "audio-fusion",
+    "environmental-audio",
+    "background-audio",
+  ].includes(task);
 
 function metadata(m: Manifest, e: Entry, used: Map<string, Split>) {
   check(
@@ -142,7 +145,10 @@ function metadata(m: Manifest, e: Entry, used: Map<string, Split>) {
     if (!isAudio(m.task)) continue;
     const rate = m.task === "environmental-audio" ? 44100 : 16000;
     check(
-      (rate === 44100 || c.language === "nl" || c.language === "en") &&
+      (rate === 44100 ||
+        m.task === "background-audio" ||
+        c.language === "nl" ||
+        c.language === "en") &&
         c.inputs.length === (m.task === "audio-fusion" ? 2 : 1),
       "Invalid audio case: " + label,
     );

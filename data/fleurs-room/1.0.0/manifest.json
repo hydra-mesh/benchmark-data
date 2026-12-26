@@ -1,0 +1,289 @@
+{
+  "schemaVersion": 1,
+  "id": "fleurs-room",
+  "version": "1.0.0",
+  "task": "audio-fusion",
+  "source": "fleurs-smoke@1.0.0 + tabletop-noise@1.0.0",
+  "revision": "1.0.0",
+  "license": "CC-BY-4.0 for FLEURS, CC-BY-3.0 for ESC-10. See source manifests.",
+  "attribution": "Google FLEURS, Conneau et al. (2022), modified by room simulation. Dog from ESC-10 by Karol J. Piczak, nfrae. Table ventilator by stephan.",
+  "simulation": true,
+  "previouslyUsed": true,
+  "external": true,
+  "microphones": [
+    {
+      "id": "laptop",
+      "position": [
+        1.5,
+        1.5,
+        0.82
+      ],
+      "highPassHz": 95,
+      "lowPassHz": 7200
+    },
+    {
+      "id": "phone",
+      "position": [
+        3.5,
+        2.3,
+        0.85
+      ],
+      "highPassHz": 180,
+      "lowPassHz": 5200
+    }
+  ],
+  "seats": {
+    "A": [
+      1.1,
+      1.3,
+      1.2
+    ],
+    "B": [
+      3.9,
+      2.4,
+      1.2
+    ],
+    "C": [
+      2.6,
+      3.2,
+      1.25
+    ]
+  },
+  "dimensionsM": [
+    5,
+    4,
+    2.7
+  ],
+  "cases": [
+    {
+      "id": "nl-quiet",
+      "split": "smoke",
+      "origins": [
+        "fleurs-10042455874761876908",
+        "fleurs-1004717084892689357",
+        "fleurs-10152288169439514825",
+        "fleurs-1026022596464059538"
+      ],
+      "inputs": [
+        {
+          "path": "nl-quiet-0.wav",
+          "bytes": 1065004,
+          "sha256": "1eda28372a9513ca02953222000b77bb893f8132d4e2c2448232b123b681d9e9",
+          "samples": 532480,
+          "startSample": 0,
+          "sampleRateHz": 16000
+        },
+        {
+          "path": "nl-quiet-1.wav",
+          "bytes": 1065004,
+          "sha256": "3b395382f93768661e7cba7ee7444354cb86f8dbdceb6a41488f18f30ce5346d",
+          "samples": 532480,
+          "startSample": 0,
+          "sampleRateHz": 16000
+        }
+      ],
+      "reference": {
+        "path": "nl.txt",
+        "bytes": 510,
+        "sha256": "4375c4edbc6d8a8525aa8098f6ae67c9f3cebaa2e87281b607a452b2042eba2a"
+      },
+      "language": "nl",
+      "timeline": [
+        {
+          "seat": "A",
+          "startSample": 8000,
+          "samples": 103680
+        },
+        {
+          "seat": "B",
+          "startSample": 119680,
+          "samples": 70080
+        },
+        {
+          "seat": "C",
+          "startSample": 197760,
+          "samples": 154560
+        },
+        {
+          "seat": "A",
+          "startSample": 360320,
+          "samples": 164160
+        }
+      ]
+    },
+    {
+      "id": "nl-busy",
+      "split": "smoke",
+      "origins": [
+        "fleurs-10042455874761876908",
+        "fleurs-1004717084892689357",
+        "fleurs-10152288169439514825",
+        "fleurs-1026022596464059538",
+        "tabletop-noise-dice",
+        "tabletop-noise-dog",
+        "tabletop-noise-fan"
+      ],
+      "inputs": [
+        {
+          "path": "nl-busy-0.wav",
+          "bytes": 1065004,
+          "sha256": "e61e4565e370a7a58f48d0fbdae2f50e322736130668f29bc343563f3a9c14cc",
+          "samples": 532480,
+          "startSample": 0,
+          "sampleRateHz": 16000
+        },
+        {
+          "path": "nl-busy-1.wav",
+          "bytes": 1065004,
+          "sha256": "8b687167d7c8ce15a1150a13443932101e277c5b553c5df7c595d478fc3f4141",
+          "samples": 532480,
+          "startSample": 0,
+          "sampleRateHz": 16000
+        }
+      ],
+      "reference": {
+        "path": "nl.txt",
+        "bytes": 510,
+        "sha256": "4375c4edbc6d8a8525aa8098f6ae67c9f3cebaa2e87281b607a452b2042eba2a"
+      },
+      "language": "nl",
+      "timeline": [
+        {
+          "seat": "A",
+          "startSample": 8000,
+          "samples": 103680
+        },
+        {
+          "seat": "B",
+          "startSample": 119680,
+          "samples": 70080
+        },
+        {
+          "seat": "C",
+          "startSample": 197760,
+          "samples": 154560
+        },
+        {
+          "seat": "A",
+          "startSample": 360320,
+          "samples": 164160
+        }
+      ]
+    },
+    {
+      "id": "en-quiet",
+      "split": "smoke",
+      "origins": [
+        "fleurs-1003119935936341070",
+        "fleurs-10052240106321793346",
+        "fleurs-10167324587744183095",
+        "fleurs-10197164397713068203"
+      ],
+      "inputs": [
+        {
+          "path": "en-quiet-0.wav",
+          "bytes": 1249324,
+          "sha256": "50b09e3d694aea113a4da755b225dc4f89a40b1322e18929bc958b1334bdc56c",
+          "samples": 624640,
+          "startSample": 0,
+          "sampleRateHz": 16000
+        },
+        {
+          "path": "en-quiet-1.wav",
+          "bytes": 1249324,
+          "sha256": "d60f54f6355b83089854c878181355aa54d2c489bf709d62ea38f559d634e985",
+          "samples": 624640,
+          "startSample": 0,
+          "sampleRateHz": 16000
+        }
+      ],
+      "reference": {
+        "path": "en.txt",
+        "bytes": 496,
+        "sha256": "caa93acad5452627af856f8fe8739c3266883797229cb2568281cfd40088ad3a"
+      },
+      "language": "en",
+      "timeline": [
+        {
+          "seat": "A",
+          "startSample": 8000,
+          "samples": 168960
+        },
+        {
+          "seat": "B",
+          "startSample": 184960,
+          "samples": 140160
+        },
+        {
+          "seat": "C",
+          "startSample": 333120,
+          "samples": 183360
+        },
+        {
+          "seat": "A",
+          "startSample": 524480,
+          "samples": 92160
+        }
+      ]
+    },
+    {
+      "id": "en-busy",
+      "split": "smoke",
+      "origins": [
+        "fleurs-1003119935936341070",
+        "fleurs-10052240106321793346",
+        "fleurs-10167324587744183095",
+        "fleurs-10197164397713068203",
+        "tabletop-noise-dice",
+        "tabletop-noise-dog",
+        "tabletop-noise-fan"
+      ],
+      "inputs": [
+        {
+          "path": "en-busy-0.wav",
+          "bytes": 1249324,
+          "sha256": "df2b51f696c551574a3e5115245747d9da845668d08039f3d7e59d8307271932",
+          "samples": 624640,
+          "startSample": 0,
+          "sampleRateHz": 16000
+        },
+        {
+          "path": "en-busy-1.wav",
+          "bytes": 1249324,
+          "sha256": "cd7ec7cb36993da3605c7a5794a8cb33a0ae7c38238ea1c5f2cfdf37aebfdb62",
+          "samples": 624640,
+          "startSample": 0,
+          "sampleRateHz": 16000
+        }
+      ],
+      "reference": {
+        "path": "en.txt",
+        "bytes": 496,
+        "sha256": "caa93acad5452627af856f8fe8739c3266883797229cb2568281cfd40088ad3a"
+      },
+      "language": "en",
+      "timeline": [
+        {
+          "seat": "A",
+          "startSample": 8000,
+          "samples": 168960
+        },
+        {
+          "seat": "B",
+          "startSample": 184960,
+          "samples": 140160
+        },
+        {
+          "seat": "C",
+          "startSample": 333120,
+          "samples": 183360
+        },
+        {
+          "seat": "A",
+          "startSample": 524480,
+          "samples": 92160
+        }
+      ]
+    }
+  ]
+}

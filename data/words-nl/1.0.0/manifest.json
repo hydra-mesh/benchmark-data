@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "words-nl",
+  "version": "1.0.0",
+  "task": "word-list",
+  "external": true,
+  "source": "https://raw.githubusercontent.com/OpenTaal/opentaal-wordlist/b250510dda431785f962019167d1415198ff3905/wordlist.txt",
+  "revision": "b250510dda431785f962019167d1415198ff3905",
+  "attribution": "OpenTaal, Nederlandse woordenlijst, https://opentaal.org",
+  "license": "CC-BY-3.0 (also offered under Revised BSD)",
+  "cases": [
+    {
+      "id": "nl",
+      "split": "smoke",
+      "origins": [
+        "words-nl-nl"
+      ],
+      "inputs": [
+        {
+          "path": "wordlist.txt",
+          "bytes": 5104598,
+          "sha256": "12e5fb5e3c73840b583b30016926d1f63a75e9bf1652a3a6634b2ba7c49ad7be"
+        }
+      ],
+      "reference": null,
+      "language": "nl",
+      "wordCount": 413937,
+      "sourceLines": 413937
+    }
+  ]
+}

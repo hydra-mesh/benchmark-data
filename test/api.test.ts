@@ -68,7 +68,10 @@ test("schema 2020-12 and offline validation", async () => {
   );
   for (const entry of await listDatasets())
     assert.ok(validate(json(entry.manifest)), ajv.errorsText(validate.errors));
-  assert.equal((await validateCollection()).length, 16);
+  assert.equal(
+    (await validateCollection()).length,
+    json("catalog.json").datasets.length,
+  );
 });
 test("mono speech, literal UTF-8, filtering and pins", async () => {
   const clips = await loadSpeech();

@@ -17,3 +17,9 @@ node_modules/
 *.tgz
 
 __pycache__/
+/data/words-*/1.0.0/*.txt
+/data/words-*/1.0.0/*.dict
+/data/tabletop-variants/1.0.0/*.wav
+/data/tabletop-variants/1.0.0/*.txt
+/data/fleurs-room/1.0.0/*.wav
+/data/fleurs-room/1.0.0/*.txt

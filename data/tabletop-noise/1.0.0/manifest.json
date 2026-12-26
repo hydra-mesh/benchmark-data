@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "tabletop-noise",
+  "version": "1.0.0",
+  "task": "background-audio",
+  "source": "See case sources",
+  "revision": "1.0.0",
+  "license": "Per case",
+  "attribution": "See case credits. All audio mono 16 kHz PCM16.",
+  "cases": [
+    {
+      "id": "dice",
+      "split": "smoke",
+      "origins": [
+        "tabletop-noise-dice"
+      ],
+      "inputs": [
+        {
+          "path": "dice.wav",
+          "bytes": 64044,
+          "sha256": "19ffd10dbb142170b2c7f2a45e0ca0ae24a285404ea01ef4ff04413acd9e002e",
+          "samples": 32000,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "bits": 16,
+          "channels": 1
+        }
+      ],
+      "reference": null,
+      "source": "src/table.ts",
+      "seed": 173,
+      "synthetic": true,
+      "license": "Original numerical simulation",
+      "kind": "three bouncing dice"
+    },
+    {
+      "id": "dog",
+      "split": "smoke",
+      "origins": [
+        "tabletop-noise-dog"
+      ],
+      "inputs": [
+        {
+          "path": "dog.wav",
+          "bytes": 160044,
+          "sha256": "7a3286ae5ef962d5bd2380cf6364952af4d0ef931cac9790eb5b3bd869317c0e",
+          "samples": 80000,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "bits": 16,
+          "channels": 1
+        }
+      ],
+      "reference": null,
+      "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-100032-A-0.wav",
+      "attribution": "Karol J. Piczak, ESC-10 subset of ESC-50. Original rose_bark.wav by nfrae (CC0), https://freesound.org/people/nfrae/sounds/100032/",
+      "license": "CC-BY-3.0",
+      "sourceSha256": "f40a849a2375c8c63312a73dd2dd6c74007301fcc21b4be2ece29a642831e3d8",
+      "sourceSampleRateHz": 44100,
+      "kind": "dog bark",
+      "processing": "Full 5 seconds resampled to 16000 Hz"
+    },
+    {
+      "id": "fan",
+      "split": "smoke",
+      "origins": [
+        "tabletop-noise-fan"
+      ],
+      "inputs": [
+        {
+          "path": "fan.wav",
+          "bytes": 320044,
+          "sha256": "916f6e1ed37c5bc798bdc361b048215a652ded670466305eeba45bfe02bf5b2e",
+          "samples": 160000,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "bits": 16,
+          "channels": 1
+        }
+      ],
+      "reference": null,
+      "source": {
+        "file": "Table ventilator.ogg",
+        "author": "stephan",
+        "license": "Public domain",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Table_ventilator.ogg",
+        "credit": "https://commons.wikimedia.org/wiki/File:Table_ventilator.ogg",
+        "timestamp": "2013-01-19T17:26:06Z",
+        "sha256": "fd6c831ceede2019c73185fc858b0ab09c71619655125f4f8ecb22d4053d0bbc",
+        "bytes": 1023564
+      },
+      "license": "Public domain",
+      "kind": "table fan",
+      "processing": "10 to 20 seconds, mono at 16 kHz"
+    }
+  ]
+}

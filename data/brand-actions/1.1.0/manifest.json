@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "brand-actions",
+  "version": "1.1.0",
+  "task": "ui-actions",
+  "source": "https://github.com/hydra-mesh/brand/blob/2b4ed6146c396d471e48ac2e19c3777df293dff2/tests/fixtures/corpus.json",
+  "revision": "2b4ed6146c396d471e48ac2e19c3777df293dff2",
+  "synthetic": true,
+  "license": "MIT",
+  "attribution": "Copyright (c) 2026 Sander van Damme, see licenses/brand.txt",
+  "cases": [
+    {
+      "id": "trace-0",
+      "split": "smoke",
+      "origins": [
+        "brand-actions-trace-0"
+      ],
+      "inputs": [
+        {
+          "path": "trace-0-0.json",
+          "bytes": 49,
+          "sha256": "a050edba231fc0ef4fad3310d9239fd9a88fe434fc12a23e2a3d278be6630296"
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "trace-1",
+      "split": "smoke",
+      "origins": [
+        "brand-actions-trace-1"
+      ],
+      "inputs": [
+        {
+          "path": "trace-1-0.json",
+          "bytes": 93,
+          "sha256": "5fcd6935d8d137ad406badd58191ececc082c2e0edf107c8a1b3475ed7bdc6c7"
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "trace-2",
+      "split": "smoke",
+      "origins": [
+        "brand-actions-trace-2"
+      ],
+      "inputs": [
+        {
+          "path": "trace-2-0.json",
+          "bytes": 73,
+          "sha256": "a5df144415c4a9585c806b87b4dd6445b7c54063853f123b53e0bd2cd102cbb2"
+        }
+      ],
+      "reference": null
+    }
+  ]
+}

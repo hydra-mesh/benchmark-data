@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "id": "tabletop-notes",
+  "version": "1.0.0",
+  "task": "scene-facts",
+  "source": "Original Dutch tabletop scenarios",
+  "revision": "1.0.0",
+  "license": "Original fixtures, no third-party content",
+  "synthetic": true,
+  "referenceKind": "authored facts, not verbatim responses",
+  "cases": [
+    {
+      "id": "correction",
+      "split": "smoke",
+      "origins": [
+        "tabletop-notes-correction"
+      ],
+      "inputs": [
+        {
+          "path": "correction.txt",
+          "bytes": 89,
+          "sha256": "77967b5cdb671863174a57e1988501772d21adc30a1b785aef697a20304565c9"
+        }
+      ],
+      "reference": {
+        "path": "correction.json",
+        "bytes": 73,
+        "sha256": "ec72f4ea299989945ec8c2dd4a744caf9e54d684388c5ff3214a884910816a39"
+      },
+      "language": "nl"
+    },
+    {
+      "id": "damage",
+      "split": "smoke",
+      "origins": [
+        "tabletop-notes-damage"
+      ],
+      "inputs": [
+        {
+          "path": "damage.txt",
+          "bytes": 121,
+          "sha256": "5e050a86ea7e5b7b8fcfd59275205774ac7a4b1cd59124cf4d00c7c2aa9dfbf6"
+        }
+      ],
+      "reference": {
+        "path": "damage.json",
+        "bytes": 72,
+        "sha256": "b22cf368c66aca737560ee8aa6ba863250f19454568b8191450a25b7e7619b28"
+      },
+      "language": "nl"
+    },
+    {
+      "id": "interrupt",
+      "split": "smoke",
+      "origins": [
+        "tabletop-notes-interrupt"
+      ],
+      "inputs": [
+        {
+          "path": "interrupt.txt",
+          "bytes": 116,
+          "sha256": "70f980ed15842f6aed123a6cf0b1839494d1e55c33cc96f05892fd402ab26fca"
+        }
+      ],
+      "reference": {
+        "path": "interrupt.json",
+        "bytes": 64,
+        "sha256": "f498dce81e24e9fd162e9f47d6414992b47706600a5739955bcd25a07f2e57ad"
+      },
+      "language": "nl"
+    },
+    {
+      "id": "plan",
+      "split": "smoke",
+      "origins": [
+        "tabletop-notes-plan"
+      ],
+      "inputs": [
+        {
+          "path": "plan.txt",
+          "bytes": 95,
+          "sha256": "60d70d634012861eec3b118dc25c7583da1554afa5bc2628d06fbdf47a538c90"
+        }
+      ],
+      "reference": {
+        "path": "plan.json",
+        "bytes": 64,
+        "sha256": "6f90bb5e0c7210c6ea0117ee5dd92331c7f4015ddf490a6ffa04d5411762205c"
+      },
+      "language": "nl"
+    },
+    {
+      "id": "noise",
+      "split": "smoke",
+      "origins": [
+        "tabletop-notes-noise"
+      ],
+      "inputs": [
+        {
+          "path": "noise.txt",
+          "bytes": 87,
+          "sha256": "244ce3b728c9bcef973ebb727fb973388456efce79178a24b9e44c80d98130fc"
+        }
+      ],
+      "reference": {
+        "path": "noise.json",
+        "bytes": 2,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "language": "nl"
+    },
+    {
+      "id": "negation",
+      "split": "smoke",
+      "origins": [
+        "tabletop-notes-negation"
+      ],
+      "inputs": [
+        {
+          "path": "negation.txt",
+          "bytes": 91,
+          "sha256": "a24835de4aaac5c89a978b70d5469f0b90a17273fc1424f616b7815c90bf2287"
+        }
+      ],
+      "reference": {
+        "path": "negation.json",
+        "bytes": 52,
+        "sha256": "31a3527d18a6fbc6975adbaae3ed93db18128c128743654af3ac6658a0144076"
+      },
+      "language": "nl"
+    },
+    {
+      "id": "context",
+      "split": "smoke",
+      "origins": [
+        "tabletop-notes-context"
+      ],
+      "inputs": [
+        {
+          "path": "context.txt",
+          "bytes": 123,
+          "sha256": "3080964ade7b2011789892bc16e0ab459b0fb79861cdd2d7a9455e59bd8e6361"
+        }
+      ],
+      "reference": {
+        "path": "context.json",
+        "bytes": 79,
+        "sha256": "b3c45a430c2ac3d5f97ea619f29a8ea29d9190f29ec4fb46cadb005523b09eda"
+      },
+      "language": "nl"
+    },
+    {
+      "id": "ambiguity",
+      "split": "smoke",
+      "origins": [
+        "tabletop-notes-ambiguity"
+      ],
+      "inputs": [
+        {
+          "path": "ambiguity.txt",
+          "bytes": 131,
+          "sha256": "465a39df79a6cbb6d6d710d709141dc418db21bb404774a25d0ea8cc580e00d9"
+        }
+      ],
+      "reference": {
+        "path": "ambiguity.json",
+        "bytes": 81,
+        "sha256": "aa106f7f07f3b720a9b27b57856ae3b9b6054ece94bf5d9833403a539a13e153"
+      },
+      "language": "nl"
+    }
+  ]
+}

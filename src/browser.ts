@@ -1,3 +1,4 @@
+import { words } from "./fixtures.js";
 import { check, inspect, load, select, speech, safe } from "./core.js";
 import type { Options } from "./core.js";
 export type {
@@ -64,3 +65,28 @@ export async function loadSpeech(
   const o = typeof idOrOptions === "string" ? options : idOrOptions;
   return speech(await get(id, o, true));
 }
+
+/** Complete pinned headword list. CMUdict variants share one headword. */
+export async function loadWords(
+  language: "nl" | "en",
+  options: Options = {},
+): Promise<string[]> {
+  const {
+    cases: [c],
+  } = await loadDataset("words-" + language, options);
+  const list = words(language, c.inputs[0]);
+  check(list.length === c.metadata.wordCount, "Word count mismatch");
+  return list;
+}
+
+export {
+  addNoise,
+  renderTable,
+  diceRoll,
+  seats,
+  microphones,
+  tabletop,
+  schedule,
+  variants,
+} from "./table.js";
+export type { TableSource, Position, Variant } from "./table.js";

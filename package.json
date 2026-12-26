@@ -30,7 +30,11 @@
     "sources.json",
     "schemas",
     "data/*/*/manifest.json",
-    "data/{fleurs-smoke,fleurs-dutch,room-pair,clock-pair,placement,peer-frames,device-arrays,nl-facts,silence}/1.0.0/*"
+    "data/{fleurs-smoke,fleurs-dutch,room-pair,clock-pair,placement,peer-frames,device-arrays,nl-facts,silence}/1.0.0/*",
+    "licenses",
+    "data/brand-actions/1.1.0/*",
+    "data/{worker-shares,storage-boundary}/1.0.0/*",
+    "data/{tabletop-lines,tabletop-noise,tabletop-notes,tabletop-room}/1.0.0/*"
   ],
   "scripts": {
     "build": "tsc",

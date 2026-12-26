@@ -2152,8 +2152,185 @@
       }
     ],
     "localOnly": [
-      "brand-actions",
-      "nl-scenes"
+      "brand-actions@1.0.0",
+      "nl-scenes@1.0.0"
     ]
-  }
+  },
+  "currentReview": [
+    {
+      "repository": "audio-fusion",
+      "revision": "6daa4dc4feeca9144a597feb6b330b07e4ca9e2f",
+      "paths": [
+        "research/table/check.py",
+        "research/dutch/check.py",
+        "research/party/scene.py"
+      ],
+      "decision": "Twee microfoonposities, afzonderlijke achtergrondbronnen, rustige en overlappende beurten. Een echte ruimte met gelijktijdige apparaten ontbreekt.",
+      "releases": [],
+      "issuesAndPRs": [
+        2,
+        1
+      ],
+      "archived": false,
+      "fork": false
+    },
+    {
+      "repository": "transcription",
+      "revision": "a8ad5d16f672908726d34e2fd3546afc3af7bef3",
+      "paths": [
+        "research/streaming/contract.ts",
+        "fixtures.py"
+      ],
+      "decision": "Woordgrenzen voor montage, NL/EN-woordlijsten en beide talen in één beurt. Meet later herstart midden in een woord.",
+      "releases": [],
+      "issuesAndPRs": [],
+      "archived": false,
+      "fork": false
+    },
+    {
+      "repository": "distributed-llm",
+      "revision": "3a0793d7dd34c405baa350b28fad4608c2c3c353",
+      "paths": [
+        "lab/cases.mjs",
+        "src/storage/README.md"
+      ],
+      "decision": "Acht nieuwe Nederlandstalige feitenproeven met correcties, ontkenningen en tafelgesprek. Volgende stap is herstel van eerdere context na een onderbreking.",
+      "releases": [],
+      "issuesAndPRs": [],
+      "archived": false,
+      "fork": false
+    },
+    {
+      "repository": "file-storage",
+      "revision": "6da11205cb9fb8e6610021cd69c2dfe92e610313",
+      "paths": [
+        "src/library/contract.ts",
+        "scripts/consumer-library.mjs",
+        "tests/library.md"
+      ],
+      "decision": "storage-boundary gebruikt de grens van 256 KiB en gedwongen random access. Nog te testen zijn een volle schijf en afgebroken schrijfacties.",
+      "releases": [],
+      "issuesAndPRs": [],
+      "archived": false,
+      "fork": false
+    },
+    {
+      "repository": "workload-scheduler",
+      "revision": "f547c1d0262b7593a7357c0627d82e11f1688e37",
+      "paths": [
+        "scripts/scheduler.mjs",
+        "tests/scheduler.test.mjs"
+      ],
+      "decision": "worker-shares toetst gelijke restwaarden, ontbrekende scores en minder taken dan apparaten. Voeg later veranderende prestaties toe.",
+      "releases": [],
+      "issuesAndPRs": [],
+      "archived": false,
+      "fork": false
+    },
+    {
+      "repository": "device-profiler",
+      "revision": "582a39a858d183c63d9c62df4fce9e1f23e591b4",
+      "paths": [
+        "research/probes.mjs",
+        "README.md"
+      ],
+      "decision": "Hergebruik device-arrays voor concurrerende belasting. Schedulerproeven zijn naar workload-scheduler verhuisd.",
+      "releases": [],
+      "issuesAndPRs": [
+        1
+      ],
+      "archived": false,
+      "fork": false
+    },
+    {
+      "repository": "peer-network",
+      "revision": "417eb567d9d34809d522dd0add0045004a953e23",
+      "paths": [
+        "benchmarks/page.js",
+        "benchmarks/run.mjs"
+      ],
+      "decision": "Combineer peer-frames met de tijdlijn van tabletop-room. Leg later pakketverlies, jitter en herverbinding afzonderlijk vast.",
+      "releases": [],
+      "issuesAndPRs": [
+        1
+      ],
+      "archived": false,
+      "fork": false
+    },
+    {
+      "repository": "brand",
+      "revision": "2b4ed6146c396d471e48ac2e19c3777df293dff2",
+      "paths": [
+        "tests/fixtures/corpus.json",
+        "LICENSE"
+      ],
+      "decision": "De regressiereeksen zijn bytegelijk aan de vorige bron. Versie 1.1.0 van brand-actions is ingebed onder MIT.",
+      "releases": [
+        "v1.1.0"
+      ],
+      "issuesAndPRs": [],
+      "archived": false,
+      "fork": false
+    },
+    {
+      "repository": "integration-tests",
+      "revision": "4b417bb326857adc5ad41f2e168a8f51f10cddf4",
+      "paths": [
+        "src/collection.ts",
+        "src/verify.ts",
+        "src/data.ts"
+      ],
+      "decision": "Gebruik de checkout voor nieuwe manifesten zolang de geïnstalleerde package nog een eerdere SHA vastpint. Resultaten blijven in deze runner.",
+      "releases": [],
+      "issuesAndPRs": [],
+      "archived": false,
+      "fork": false
+    },
+    {
+      "repository": "hydra",
+      "revision": "d83122f63f087cba23ec674ba024b6b8b34c205a",
+      "paths": [
+        "README.md"
+      ],
+      "decision": "Issue #2 geeft prioriteit aan dezelfde meersporenopnamen met en zonder ruis. Hiervoor zijn fleurs-room en tabletop-variants toegevoegd.",
+      "releases": [],
+      "issuesAndPRs": [
+        2,
+        1
+      ],
+      "archived": false,
+      "fork": false
+    },
+    {
+      "repository": "prompts",
+      "revision": "d5e3438c6100887470a2d4c51dbc92859900eade",
+      "paths": [
+        "library-review/README.md"
+      ],
+      "decision": "Reviewproces zonder testinvoer.",
+      "releases": [],
+      "issuesAndPRs": [],
+      "archived": false,
+      "fork": false
+    },
+    {
+      "repository": "benchmark-data",
+      "revision": "805d613e7e497877f7a71b7d07328904c1ea8410",
+      "paths": [
+        "catalog.json",
+        "src/recipes.ts"
+      ],
+      "decision": "Startpunt vóór deze uitbreiding. Bestaande versies blijven intact.",
+      "releases": [],
+      "issuesAndPRs": [],
+      "archived": false,
+      "fork": false
+    }
+  ],
+  "historicalOnly": [
+    {
+      "repository": "model-cache",
+      "reason": "No longer listed. GitHub returned 404. Cause unknown."
+    }
+  ]
 }

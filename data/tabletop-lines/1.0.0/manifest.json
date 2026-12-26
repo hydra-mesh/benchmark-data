@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 1,
+  "id": "tabletop-lines",
+  "version": "1.0.0",
+  "task": "speech-transcription",
+  "source": "https://commons.wikimedia.org/",
+  "revision": "1.0.0",
+  "license": "CC-BY-SA-3.0",
+  "attribution": "GerardM (NL), Dvortygirl (EN), Wikimedia Commons. Individual file credits in cases. Edited and assembled, CC BY-SA 3.0.",
+  "processing": "Word excerpts decoded mono 16 kHz PCM16. Each word trimmed, faded 5 ms, peak scaled to 12000. Gaps of 35 ms. Seat labels refer to simulated positions.",
+  "cases": [
+    {
+      "id": "turn",
+      "split": "smoke",
+      "origins": [
+        "Nl-mijn.ogg",
+        "Nl-beurt.ogg"
+      ],
+      "inputs": [
+        {
+          "path": "turn.wav",
+          "bytes": 46924,
+          "sha256": "d5e41dac7776e84bd2c81acba290de328485a6cf8546ad3367be462cf068c282",
+          "samples": 23440,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "bits": 16,
+          "channels": 1
+        }
+      ],
+      "reference": {
+        "path": "turn.txt",
+        "bytes": 11,
+        "sha256": "47eb7339680549d5e65ab20861eaa645453b74347089e52e098218c7f95c122c"
+      },
+      "language": "nl",
+      "seat": "A",
+      "tokens": [
+        {
+          "text": "mijn",
+          "language": "nl",
+          "startSample": 0,
+          "samples": 11520,
+          "sourceStartSample": 3360,
+          "gain": 0.4170576582212491,
+          "file": "Nl-mijn.ogg",
+          "author": "GerardM",
+          "license": "CC BY-SA 3.0",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Nl-mijn.ogg",
+          "credit": "https://commons.wikimedia.org/wiki/File:Nl-mijn.ogg",
+          "timestamp": "2015-08-27T15:31:38Z",
+          "sha256": "22023bca9c41f2a45f7fed7dec62e07fc4a97c99f3d36cbcb350b621f04704b4",
+          "bytes": 12884
+        },
+        {
+          "text": "beurt",
+          "language": "nl",
+          "startSample": 12080,
+          "samples": 11360,
+          "sourceStartSample": 1120,
+          "gain": 0.8385158269862344,
+          "file": "Nl-beurt.ogg",
+          "author": "GerardM",
+          "license": "CC BY-SA 3.0",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Nl-beurt.ogg",
+          "credit": "https://commons.wikimedia.org/wiki/File:Nl-beurt.ogg",
+          "timestamp": "2021-05-17T09:53:17Z",
+          "sha256": "1856ad1d6cf237d18e90c943ecbce6ef481325909051a76bc0d6858b99d71d35",
+          "bytes": 10926
+        }
+      ]
+    },
+    {
+      "id": "attack",
+      "split": "smoke",
+      "origins": [
+        "En-us-attack.ogg",
+        "En-us-roll.ogg"
+      ],
+      "inputs": [
+        {
+          "path": "attack.wav",
+          "bytes": 35998,
+          "sha256": "ccafff94624d12ed363b46f658429411a2a4730d0e26b57945ce8bd7fa26bc44",
+          "samples": 17977,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "bits": 16,
+          "channels": 1
+        }
+      ],
+      "reference": {
+        "path": "attack.txt",
+        "bytes": 12,
+        "sha256": "f5839e5aa4a3039d51f94594b180810f7a34388fa5018077c69a4e5a7c501628"
+      },
+      "language": "en",
+      "seat": "B",
+      "tokens": [
+        {
+          "text": "attack",
+          "language": "en",
+          "startSample": 0,
+          "samples": 10217,
+          "sourceStartSample": 0,
+          "gain": 1.5226494099733536,
+          "file": "En-us-attack.ogg",
+          "author": "Dvortygirl",
+          "license": "CC BY-SA 3.0",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/En-us-attack.ogg",
+          "credit": "https://commons.wikimedia.org/wiki/File:En-us-attack.ogg",
+          "timestamp": "2006-04-19T06:14:39Z",
+          "sha256": "e676bbce95eff6420e31353f6296db980ec7721691ad042b9fa335ab9bf44fd2",
+          "bytes": 14940
+        },
+        {
+          "text": "roll",
+          "language": "en",
+          "startSample": 10777,
+          "samples": 7200,
+          "sourceStartSample": 160,
+          "gain": 0.5577504066930049,
+          "file": "En-us-roll.ogg",
+          "author": "Dvortygirl",
+          "license": "CC BY-SA 3.0",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/En-us-roll.ogg",
+          "credit": "https://commons.wikimedia.org/wiki/File:En-us-roll.ogg",
+          "timestamp": "2006-09-09T22:54:26Z",
+          "sha256": "61f1aafe1445f89965032c836dc7256c590bdf7611316e532e442b763597cbfe",
+          "bytes": 9656
+        }
+      ]
+    },
+    {
+      "id": "advantage",
+      "split": "smoke",
+      "origins": [
+        "Nl-ik.ogg",
+        "Nl-rol.ogg",
+        "Nl-met.ogg",
+        "En-us-advantage.ogg"
+      ],
+      "inputs": [
+        {
+          "path": "advantage.wav",
+          "bytes": 75084,
+          "sha256": "33d57a7c62f6b43cbb7936299704431eece8194c223929ef31a31dea2e93e598",
+          "samples": 37520,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "bits": 16,
+          "channels": 1
+        }
+      ],
+      "reference": {
+        "path": "advantage.txt",
+        "bytes": 21,
+        "sha256": "aeec6bdba1d6ef94ee9194c2a66a3676a155c75af1e5bafb725fb2e3faadf0f4"
+      },
+      "language": "nl",
+      "seat": "A",
+      "tokens": [
+        {
+          "text": "ik",
+          "language": "nl",
+          "startSample": 0,
+          "samples": 6400,
+          "sourceStartSample": 3840,
+          "gain": 0.4123569636782241,
+          "file": "Nl-ik.ogg",
+          "author": "GerardM",
+          "license": "CC BY-SA 3.0",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Nl-ik.ogg",
+          "credit": "https://commons.wikimedia.org/wiki/File:Nl-ik.ogg",
+          "timestamp": "2015-08-26T14:55:50Z",
+          "sha256": "e38ef54f774bbe7840c5ab48ff63bd19101e9597f3618abfbff083d9f85773b9",
+          "bytes": 10741
+        },
+        {
+          "text": "rol",
+          "language": "nl",
+          "startSample": 6960,
+          "samples": 8160,
+          "sourceStartSample": 3680,
+          "gain": 0.4070142115795543,
+          "file": "Nl-rol.ogg",
+          "author": "GerardM",
+          "license": "CC BY-SA 3.0",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Nl-rol.ogg",
+          "credit": "https://commons.wikimedia.org/wiki/File:Nl-rol.ogg",
+          "timestamp": "2015-08-31T23:19:57Z",
+          "sha256": "0cad272115252d80bb39146322b12aaf65028a115b0e4a0b5fa9587b4ef5c9fd",
+          "bytes": 12011
+        },
+        {
+          "text": "met",
+          "language": "nl",
+          "startSample": 15680,
+          "samples": 9920,
+          "sourceStartSample": 2400,
+          "gain": 0.4163486225799736,
+          "file": "Nl-met.ogg",
+          "author": "GerardM",
+          "license": "CC BY-SA 3.0",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Nl-met.ogg",
+          "credit": "https://commons.wikimedia.org/wiki/File:Nl-met.ogg",
+          "timestamp": "2015-08-26T11:59:51Z",
+          "sha256": "86b1e0bae9b9d017f61113cd1822c2667bd2beb6534ab874bb361207798646c6",
+          "bytes": 12322
+        },
+        {
+          "text": "advantage",
+          "language": "en",
+          "startSample": 26160,
+          "samples": 11360,
+          "sourceStartSample": 800,
+          "gain": 0.8092797410304828,
+          "file": "En-us-advantage.ogg",
+          "author": "Dvortygirl",
+          "license": "CC BY-SA 3.0",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/En-us-advantage.ogg",
+          "credit": "https://commons.wikimedia.org/wiki/File:En-us-advantage.ogg",
+          "timestamp": "2006-10-04T05:13:14Z",
+          "sha256": "d7eddaeeca4333edd453b599af7178f82b6a966e2adb1add352a9c3df8dc8a27",
+          "bytes": 13277
+        }
+      ]
+    },
+    {
+      "id": "result",
+      "split": "smoke",
+      "origins": [
+        "Nl-achttien.ogg"
+      ],
+      "inputs": [
+        {
+          "path": "result.wav",
+          "bytes": 35710,
+          "sha256": "4218f21fd704e187a5f45a5f728a31373b211e8e22765c532f727c3937c1e545",
+          "samples": 17833,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "bits": 16,
+          "channels": 1
+        }
+      ],
+      "reference": {
+        "path": "result.txt",
+        "bytes": 9,
+        "sha256": "9d90377a1f56476e6b2330461366853209962df25311a27b4142cbf14c89abda"
+      },
+      "language": "nl",
+      "seat": "A",
+      "tokens": [
+        {
+          "text": "achttien",
+          "language": "nl",
+          "startSample": 0,
+          "samples": 17833,
+          "sourceStartSample": 0,
+          "gain": 3.2275416890801507,
+          "file": "Nl-achttien.ogg",
+          "author": "GerardM",
+          "license": "CC BY-SA 3.0",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Nl-achttien.ogg",
+          "credit": "https://commons.wikimedia.org/wiki/File:Nl-achttien.ogg",
+          "timestamp": "2005-03-17T12:19:13Z",
+          "sha256": "68f4228340b8bb7bac4f060aaa6461cac31b06efeb727e6073c4bd78a120945d",
+          "bytes": 15095
+        }
+      ]
+    }
+  ]
+}

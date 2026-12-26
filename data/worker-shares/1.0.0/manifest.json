@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "worker-shares",
+  "version": "1.0.0",
+  "task": "workload-allocation",
+  "source": "https://github.com/hydra-mesh/workload-scheduler/blob/f547c1d0262b7593a7357c0627d82e11f1688e37/scripts/scheduler.mjs",
+  "revision": "f547c1d0262b7593a7357c0627d82e11f1688e37",
+  "synthetic": true,
+  "license": "Original numerical fixtures. No upstream code included.",
+  "cases": [
+    {
+      "id": "batch-0",
+      "split": "smoke",
+      "origins": [
+        "worker-shares-batch-0"
+      ],
+      "inputs": [
+        {
+          "path": "0.json",
+          "bytes": 30,
+          "sha256": "e8b4c3fcf53b3e314190cfe604d4326bbbb724602a4d46e59a489786f5b80030"
+        }
+      ],
+      "reference": {
+        "path": "0.ref.json",
+        "bytes": 7,
+        "sha256": "7dde94b1396c248c8082bd1955e47bc785d018ff4caffca1542df1e28a7a2b9b"
+      }
+    },
+    {
+      "id": "batch-1",
+      "split": "smoke",
+      "origins": [
+        "worker-shares-batch-1"
+      ],
+      "inputs": [
+        {
+          "path": "1.json",
+          "bytes": 33,
+          "sha256": "f9a2ffcb7f21d7986f8a226798db61a6cb1a46c7bfad660ca64434059740642d"
+        }
+      ],
+      "reference": {
+        "path": "1.ref.json",
+        "bytes": 8,
+        "sha256": "42124f0059036a81b127687f9c04cd9094b76a4924e51cba85dcf78a4286cf5f"
+      }
+    },
+    {
+      "id": "batch-2",
+      "split": "smoke",
+      "origins": [
+        "worker-shares-batch-2"
+      ],
+      "inputs": [
+        {
+          "path": "2.json",
+          "bytes": 43,
+          "sha256": "602ca5105ab50b27ebb55093759988716bccb8a20285bdec2d460dd97ccf9da9"
+        }
+      ],
+      "reference": {
+        "path": "2.ref.json",
+        "bytes": 9,
+        "sha256": "92e12ee5c76c89d7a19fcc8bfc786aa4dbb98edc9c83ad9d14667460bb12a103"
+      }
+    },
+    {
+      "id": "batch-3",
+      "split": "smoke",
+      "origins": [
+        "worker-shares-batch-3"
+      ],
+      "inputs": [
+        {
+          "path": "3.json",
+          "bytes": 30,
+          "sha256": "e912439dc8284c651ed35bc8c9089cefdbf69a67305c6495a0f6e52ca7649a24"
+        }
+      ],
+      "reference": {
+        "path": "3.ref.json",
+        "bytes": 9,
+        "sha256": "90c51c7b96f9261a51edddf0062af830db5326ce110babdc7ce4e7ad28ec6905"
+      }
+    }
+  ]
+}
