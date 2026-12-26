@@ -7,3 +7,7 @@ __pycache__/
 !/data/esc-room/1.0.0/manifest.json
 /data/crd3-sizing/1.0.0/*
 !/data/crd3-sizing/1.0.0/manifest.json
+/data/nl-scenes/1.0.0/*
+!/data/nl-scenes/1.0.0/manifest.json
+/data/fleurs-balanced/1.0.0/*
+!/data/fleurs-balanced/1.0.0/manifest.json

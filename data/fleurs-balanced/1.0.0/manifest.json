@@ -1,0 +1,482 @@
+{
+  "schemaVersion": 1,
+  "id": "fleurs-balanced",
+  "version": "1.0.0",
+  "task": "speech-transcription",
+  "external": true,
+  "cases": [
+    {
+      "id": "nl1",
+      "split": "tuning",
+      "inputs": [
+        {
+          "path": "nl1.wav",
+          "sha256": "3664e78240a33245b570e50d4bf5dadcb28ca5bc06d6dcff53b3481e015b7608",
+          "bytes": 791084,
+          "samples": 395520,
+          "startSample": 0,
+          "sampleRateHz": 16000
+        }
+      ],
+      "reference": {
+        "path": "nl1.ref.txt",
+        "sha256": "bf14f0691492efe022fe91fdf490a722991c67605e995b987da850836c1f6745",
+        "bytes": 423
+      },
+      "language": "nl",
+      "origins": [
+        "fleurs-2340070707261390810",
+        "fleurs-14852096866252752596",
+        "fleurs-4862971186354675673"
+      ],
+      "segments": [
+        135360,
+        114240,
+        145920
+      ]
+    },
+    {
+      "id": "nl2",
+      "split": "tuning",
+      "inputs": [
+        {
+          "path": "nl2.wav",
+          "sha256": "c47415e7241c6b541302c726152ce0afa80cfce3b3c33ad4a6640631a83842d6",
+          "bytes": 693164,
+          "samples": 346560,
+          "startSample": 0,
+          "sampleRateHz": 16000
+        }
+      ],
+      "reference": {
+        "path": "nl2.ref.txt",
+        "sha256": "9dcabab7699836ebf60f3382dd47903694a4cee7074a68e409c72dee207aeceb",
+        "bytes": 356
+      },
+      "language": "nl",
+      "origins": [
+        "fleurs-15226839226600564220",
+        "fleurs-10609614574341295486",
+        "fleurs-11398947130799676754"
+      ],
+      "segments": [
+        123840,
+        103680,
+        119040
+      ]
+    },
+    {
+      "id": "nl3",
+      "split": "tuning",
+      "inputs": [
+        {
+          "path": "nl3.wav",
+          "sha256": "8e763a8089019fb0764267dfdc58cf541a3abe4f405976f627769e29dc6e9923",
+          "bytes": 758444,
+          "samples": 379200,
+          "startSample": 0,
+          "sampleRateHz": 16000
+        }
+      ],
+      "reference": {
+        "path": "nl3.ref.txt",
+        "sha256": "b0e2264285849b2e54d6600e9b704ecf6d54b6580bc0faa4689be93734ca98cb",
+        "bytes": 352
+      },
+      "language": "nl",
+      "origins": [
+        "fleurs-7916290996508300172",
+        "fleurs-10434531962106328123"
+      ],
+      "segments": [
+        171840,
+        207360
+      ]
+    },
+    {
+      "id": "nl4",
+      "split": "tuning",
+      "inputs": [
+        {
+          "path": "nl4.wav",
+          "sha256": "473325abae2e34020356b279628f4ac354155d269feeec96af0efb489747de11",
+          "bytes": 723884,
+          "samples": 361920,
+          "startSample": 0,
+          "sampleRateHz": 16000
+        }
+      ],
+      "reference": {
+        "path": "nl4.ref.txt",
+        "sha256": "f25d304d5f763ff4d21a305f275c127543a31c6b434378fc3c8e4c27e7beddf0",
+        "bytes": 361
+      },
+      "language": "nl",
+      "origins": [
+        "fleurs-8496631902850055591",
+        "fleurs-14574805722469946570",
+        "fleurs-7336542253066611031"
+      ],
+      "segments": [
+        105600,
+        154560,
+        101760
+      ]
+    },
+    {
+      "id": "nl5",
+      "split": "tuning",
+      "inputs": [
+        {
+          "path": "nl5.wav",
+          "sha256": "d52d96dff481c3fab89ce1e5668b88eb223b9c79f8fa400510ebe4c11c428592",
+          "bytes": 862124,
+          "samples": 431040,
+          "startSample": 0,
+          "sampleRateHz": 16000
+        }
+      ],
+      "reference": {
+        "path": "nl5.ref.txt",
+        "sha256": "7af04523e5bc51f894c8ed9b372ae8b4dc8a47c767492e2d7203851070aa9570",
+        "bytes": 352
+      },
+      "language": "nl",
+      "origins": [
+        "fleurs-8443123972606700409",
+        "fleurs-17132122193860633456"
+      ],
+      "segments": [
+        261120,
+        169920
+      ]
+    },
+    {
+      "id": "nl6",
+      "split": "tuning",
+      "inputs": [
+        {
+          "path": "nl6.wav",
+          "sha256": "83581795fd899a45200fc307bbf69b2ba9ac20b49a274c683ec2aee6f58d5bf4",
+          "bytes": 839084,
+          "samples": 419520,
+          "startSample": 0,
+          "sampleRateHz": 16000
+        }
+      ],
+      "reference": {
+        "path": "nl6.ref.txt",
+        "sha256": "c631d7274efaa1fcd048c358f533899d8e2f560274193b96daea50390e1ec08a",
+        "bytes": 412
+      },
+      "language": "nl",
+      "origins": [
+        "fleurs-11925742001839621408",
+        "fleurs-13967055926580380737"
+      ],
+      "segments": [
+        256320,
+        163200
+      ]
+    },
+    {
+      "id": "nl7",
+      "split": "tuning",
+      "inputs": [
+        {
+          "path": "nl7.wav",
+          "sha256": "ff37f2ae5690c64f7d3cd514f202bfc2351b235e353b4332266a1c00edf0f462",
+          "bytes": 846764,
+          "samples": 423360,
+          "startSample": 0,
+          "sampleRateHz": 16000
+        }
+      ],
+      "reference": {
+        "path": "nl7.ref.txt",
+        "sha256": "be6de90575f8f811086e4fa1b58f42d0553a31a9bfbee9cf68abf2bbd9b42422",
+        "bytes": 432
+      },
+      "language": "nl",
+      "origins": [
+        "fleurs-6602388319377992527",
+        "fleurs-152991862662457871",
+        "fleurs-14792130530563708920"
+      ],
+      "segments": [
+        191040,
+        108480,
+        123840
+      ]
+    },
+    {
+      "id": "nl8",
+      "split": "tuning",
+      "inputs": [
+        {
+          "path": "nl8.wav",
+          "sha256": "9cda76ce7e5eef5a0a132b6c94af63de828e2ba21da42f56a1a9030d31f5f263",
+          "bytes": 514604,
+          "samples": 257280,
+          "startSample": 0,
+          "sampleRateHz": 16000
+        }
+      ],
+      "reference": {
+        "path": "nl8.ref.txt",
+        "sha256": "2d8d62cddf9de5e624b7fc11b432b16316c196fcffcd80dc53b749bc9cfdfa5b",
+        "bytes": 262
+      },
+      "language": "nl",
+      "origins": [
+        "fleurs-10260784725589620600",
+        "fleurs-3948033985390123492"
+      ],
+      "segments": [
+        130560,
+        126720
+      ]
+    },
+    {
+      "id": "en1",
+      "split": "tuning",
+      "inputs": [
+        {
+          "path": "en1.wav",
+          "sha256": "9a86f57c70a603bd81588a45614e0de7263b6eb80748f1f93916e5d317826cea",
+          "bytes": 878764,
+          "samples": 439360,
+          "startSample": 0,
+          "sampleRateHz": 16000
+        }
+      ],
+      "reference": {
+        "path": "en1.ref.txt",
+        "sha256": "8654a7f557e41fc11f7065c466b659ce6efbfe2cc96191cba3c5ff46f1de460c",
+        "bytes": 399
+      },
+      "language": "en",
+      "origins": [
+        "fleurs-12741024238657315067",
+        "fleurs-621925716775998155",
+        "fleurs-2589557553267364799"
+      ],
+      "segments": [
+        202240,
+        94080,
+        143040
+      ]
+    },
+    {
+      "id": "en2",
+      "split": "tuning",
+      "inputs": [
+        {
+          "path": "en2.wav",
+          "sha256": "63af873e46febd7d00e2a99d8aeaf0e2302dbfac34231c55900bfb0752a06b12",
+          "bytes": 814764,
+          "samples": 407360,
+          "startSample": 0,
+          "sampleRateHz": 16000
+        }
+      ],
+      "reference": {
+        "path": "en2.ref.txt",
+        "sha256": "5b0a4fe41c9bbf0b0f735e9d9026f8a7333b7945445e8a04651b2f199c415a85",
+        "bytes": 337
+      },
+      "language": "en",
+      "origins": [
+        "fleurs-8173060820032255320",
+        "fleurs-2652155470394119415",
+        "fleurs-1596269393232229615"
+      ],
+      "segments": [
+        146240,
+        107520,
+        153600
+      ]
+    },
+    {
+      "id": "en3",
+      "split": "tuning",
+      "inputs": [
+        {
+          "path": "en3.wav",
+          "sha256": "8af0332affc5a5b64ab685bbda50bcb13d6e7f852769b1c4102e1f9d8c628708",
+          "bytes": 741804,
+          "samples": 370880,
+          "startSample": 0,
+          "sampleRateHz": 16000
+        }
+      ],
+      "reference": {
+        "path": "en3.ref.txt",
+        "sha256": "a1c4da383899e5229dd8cc69bbc6e4f6ca2fdb015b66fa3c30f36db5c3c2ad2d",
+        "bytes": 363
+      },
+      "language": "en",
+      "origins": [
+        "fleurs-2637301866626572038",
+        "fleurs-13230261475791184258",
+        "fleurs-5106380017322065030"
+      ],
+      "segments": [
+        161280,
+        72960,
+        136640
+      ]
+    },
+    {
+      "id": "en4",
+      "split": "tuning",
+      "inputs": [
+        {
+          "path": "en4.wav",
+          "sha256": "c5b42d80b46cbedcf5773ae225340a2c23ab3ba7adfc9f0c0918f490431bc82a",
+          "bytes": 813484,
+          "samples": 406720,
+          "startSample": 0,
+          "sampleRateHz": 16000
+        }
+      ],
+      "reference": {
+        "path": "en4.ref.txt",
+        "sha256": "627b52cd6b3257cb85c8703bf0b8e0336dd4ce26534cb84ae618e945c8eafa88",
+        "bytes": 335
+      },
+      "language": "en",
+      "origins": [
+        "fleurs-10492135991603561867",
+        "fleurs-6817878979697223927",
+        "fleurs-1218355507714944126"
+      ],
+      "segments": [
+        90240,
+        105600,
+        210880
+      ]
+    },
+    {
+      "id": "en5",
+      "split": "tuning",
+      "inputs": [
+        {
+          "path": "en5.wav",
+          "sha256": "ce7c52a8a6efab54d1505151c9643f7b39d66afd3dc85176da28b70cd9c64cae",
+          "bytes": 800044,
+          "samples": 400000,
+          "startSample": 0,
+          "sampleRateHz": 16000
+        }
+      ],
+      "reference": {
+        "path": "en5.ref.txt",
+        "sha256": "b5457b48a69844b8ec372c80dafe88b8a0540c1edeb1c21657bbe880307701bd",
+        "bytes": 353
+      },
+      "language": "en",
+      "origins": [
+        "fleurs-283614893570272908",
+        "fleurs-4496786334735634498",
+        "fleurs-6917907748364342404"
+      ],
+      "segments": [
+        122880,
+        175360,
+        101760
+      ]
+    },
+    {
+      "id": "en6",
+      "split": "tuning",
+      "inputs": [
+        {
+          "path": "en6.wav",
+          "sha256": "e2aa33f234740caae9da47193b54780538419d7419eee1412fe980d3875ea7cd",
+          "bytes": 754604,
+          "samples": 377280,
+          "startSample": 0,
+          "sampleRateHz": 16000
+        }
+      ],
+      "reference": {
+        "path": "en6.ref.txt",
+        "sha256": "bed5fb88ce25aab017fc4bcb48f8bd50ce923cf2743917228d90b70e75053e06",
+        "bytes": 439
+      },
+      "language": "en",
+      "origins": [
+        "fleurs-5505398583576174352",
+        "fleurs-6852813781354643345"
+      ],
+      "segments": [
+        201600,
+        175680
+      ]
+    },
+    {
+      "id": "en7",
+      "split": "tuning",
+      "inputs": [
+        {
+          "path": "en7.wav",
+          "sha256": "0992516470d28c388aa263b5821f3986481b902ca37deb69360bfe3b63830c24",
+          "bytes": 802604,
+          "samples": 401280,
+          "startSample": 0,
+          "sampleRateHz": 16000
+        }
+      ],
+      "reference": {
+        "path": "en7.ref.txt",
+        "sha256": "c955c09bbc179db85bd685df39eafe2f138be68623e8721fa55adcbd7fdc49bc",
+        "bytes": 355
+      },
+      "language": "en",
+      "origins": [
+        "fleurs-11536232800365538941",
+        "fleurs-11705046490861852963",
+        "fleurs-18320871674783850842"
+      ],
+      "segments": [
+        163200,
+        125760,
+        112320
+      ]
+    },
+    {
+      "id": "en8",
+      "split": "tuning",
+      "inputs": [
+        {
+          "path": "en8.wav",
+          "sha256": "42c588aa8f0caa0d551844b92c08a0b29b7556305fba5984d359c589bc69c38e",
+          "bytes": 864044,
+          "samples": 432000,
+          "startSample": 0,
+          "sampleRateHz": 16000
+        }
+      ],
+      "reference": {
+        "path": "en8.ref.txt",
+        "sha256": "43a5a1018216efd6dd4b99a6579e6550c9567c7231244cead7f144e7b3eb0f57",
+        "bytes": 431
+      },
+      "language": "en",
+      "origins": [
+        "fleurs-3927163358777802368",
+        "fleurs-3502277023574363012"
+      ],
+      "segments": [
+        326400,
+        105600
+      ]
+    }
+  ],
+  "source": "https://huggingface.co/datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/",
+  "revision": "70bb2e84b976b7e960aa89f1c648e09c59f894dd",
+  "license": "CC-BY-4.0",
+  "previouslyUsed": true,
+  "attribution": "Google FLEURS, Conneau et al. (2022)"
+}

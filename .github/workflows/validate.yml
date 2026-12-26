@@ -1,0 +1,42 @@
+name: Collection
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      dataset:
+        type: choice
+        description: Rebuild one source (ESC requires noncommercial use)
+        options: [fleurs-paired, fleurs-balanced, fleurs-smoke, fleurs-dutch, libri-readers, crd3-sizing, esc-room]
+        required: true
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -S dataset.py
+      - run: python3 -S -m unittest -v
+  schemas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m venv .venv && .venv/bin/pip install jsonschema==4.26.0
+      - run: .venv/bin/python -m unittest -v
+  external:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - if: inputs.dataset == 'libri-readers'
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - env:
+          DATASET: ${{ inputs.dataset }}
+        run: python3 prepare.py "$DATASET" 1.0.0

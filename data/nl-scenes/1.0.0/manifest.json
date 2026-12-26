@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "id": "nl-scenes",
+  "version": "1.0.0",
+  "task": "scene-facts",
+  "external": true,
+  "cases": [
+    {
+      "id": "key",
+      "split": "tuning",
+      "inputs": [
+        {
+          "path": "key.txt",
+          "sha256": "8833abfb24a6b4768b3600e13098c989280a48acaab9b6a4809de5eb31532e05",
+          "bytes": 128
+        }
+      ],
+      "reference": {
+        "path": "key.ref.txt",
+        "sha256": "6d5aba38a608b54f2d04690b4ff90d8a052cffddc9fff46345ce31392901ad8a",
+        "bytes": 57
+      },
+      "language": "nl",
+      "origins": [
+        "nl-scenes-key"
+      ]
+    },
+    {
+      "id": "combat",
+      "split": "tuning",
+      "inputs": [
+        {
+          "path": "combat.txt",
+          "sha256": "333b389dfebc72cb74d7ef0fafec19f5b6b6dfcf1d5bffc243281e7c903f870a",
+          "bytes": 114
+        }
+      ],
+      "reference": {
+        "path": "combat.ref.txt",
+        "sha256": "5c8ee2049ae9935a4ef88db948dd9c422237234261ddcea24dae5bb4bc93ca29",
+        "bytes": 85
+      },
+      "language": "nl",
+      "origins": [
+        "nl-scenes-combat"
+      ]
+    },
+    {
+      "id": "snack",
+      "split": "tuning",
+      "inputs": [
+        {
+          "path": "snack.txt",
+          "sha256": "7c26d82abd5bd9c74e9da50293b5d8a814f4dc69b994952d0ea2da1da9e726b1",
+          "bytes": 89
+        }
+      ],
+      "reference": {
+        "path": "snack.ref.txt",
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "bytes": 2
+      },
+      "language": "nl",
+      "origins": [
+        "nl-scenes-snack"
+      ]
+    },
+    {
+      "id": "choice",
+      "split": "tuning",
+      "inputs": [
+        {
+          "path": "choice.txt",
+          "sha256": "6dc5b6ac55771593d7d54668d2896bc7324ce555dc966cbb74d6aa7b9bb9d94e",
+          "bytes": 156
+        }
+      ],
+      "reference": {
+        "path": "choice.ref.txt",
+        "sha256": "94378e353f5e07416e0d604c6a56e9802bae1216f7f7f4f783561b9b00f06004",
+        "bytes": 67
+      },
+      "language": "nl",
+      "origins": [
+        "nl-scenes-choice"
+      ]
+    },
+    {
+      "id": "rules",
+      "split": "tuning",
+      "inputs": [
+        {
+          "path": "rules.txt",
+          "sha256": "99b6753e89321f9e7699ac7a78cea889c3148c1224793a2fb5d1ccfa73b8a589",
+          "bytes": 88
+        }
+      ],
+      "reference": {
+        "path": "rules.ref.txt",
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "bytes": 2
+      },
+      "language": "nl",
+      "origins": [
+        "nl-scenes-rules"
+      ]
+    },
+    {
+      "id": "old",
+      "split": "tuning",
+      "inputs": [
+        {
+          "path": "old.txt",
+          "sha256": "01215e649026da75e94494119c72542328dff794a1f37986f1a22a023b966c59",
+          "bytes": 108
+        }
+      ],
+      "reference": {
+        "path": "old.ref.txt",
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "bytes": 2
+      },
+      "language": "nl",
+      "origins": [
+        "nl-scenes-old"
+      ]
+    },
+    {
+      "id": "detail",
+      "split": "tuning",
+      "inputs": [
+        {
+          "path": "detail.txt",
+          "sha256": "702a8bb30c0fc195d0bb6b86d0586eb81a78bf0f2da5daff5331379665833244",
+          "bytes": 270
+        }
+      ],
+      "reference": {
+        "path": "detail.ref.txt",
+        "sha256": "3e3dfb3f849e7eeb5043be91d00968b0a14a33986e3b8eb3f94ad2baff1f4999",
+        "bytes": 148
+      },
+      "language": "nl",
+      "origins": [
+        "nl-scenes-detail"
+      ]
+    }
+  ],
+  "source": "https://github.com/hydra-mesh/distributed-llm/tree/dc2c15fbacc25d14fb24a1ca3b9050620eec1063/lab",
+  "revision": "dc2c15fbacc25d14fb24a1ca3b9050620eec1063",
+  "license": "No general grant. Local supplied source only.",
+  "previouslyUsed": true
+}

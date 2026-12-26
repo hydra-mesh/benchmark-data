@@ -55,6 +55,21 @@
       "id": "silence",
       "version": "1.0.0",
       "manifest": "data/silence/1.0.0/manifest.json"
+    },
+    {
+      "id": "nl-scenes",
+      "version": "1.0.0",
+      "manifest": "data/nl-scenes/1.0.0/manifest.json"
+    },
+    {
+      "id": "placement",
+      "version": "1.0.0",
+      "manifest": "data/placement/1.0.0/manifest.json"
+    },
+    {
+      "id": "fleurs-balanced",
+      "version": "1.0.0",
+      "manifest": "data/fleurs-balanced/1.0.0/manifest.json"
     }
   ]
 }

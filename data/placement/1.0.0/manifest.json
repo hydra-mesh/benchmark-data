@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "id": "placement",
+  "version": "1.0.0",
+  "task": "layer-placement",
+  "external": false,
+  "cases": [
+    {
+      "id": "event-0",
+      "split": "tuning",
+      "inputs": [
+        {
+          "path": "event-0.txt",
+          "sha256": "d5a3a3d5ff9c229094ab5396ab1998038fb285415607f1c26c051660315fa845",
+          "bytes": 536
+        }
+      ],
+      "reference": {
+        "path": "event-0.ref.txt",
+        "sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+        "bytes": 1
+      },
+      "origins": [
+        "placement-event-0"
+      ]
+    },
+    {
+      "id": "event-1",
+      "split": "tuning",
+      "inputs": [
+        {
+          "path": "event-1.txt",
+          "sha256": "42256bfff4293adb0c5925612b44419a93d5d5309ef127117f031c01ba41454b",
+          "bytes": 537
+        }
+      ],
+      "reference": {
+        "path": "event-1.ref.txt",
+        "sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+        "bytes": 1
+      },
+      "origins": [
+        "placement-event-1"
+      ]
+    },
+    {
+      "id": "event-2",
+      "split": "tuning",
+      "inputs": [
+        {
+          "path": "event-2.txt",
+          "sha256": "4da24f4b8f2a339b3ee16e26269cea501b490b97c29beeaf6b3aca8ed694ce9a",
+          "bytes": 551
+        }
+      ],
+      "reference": {
+        "path": "event-2.ref.txt",
+        "sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+        "bytes": 1
+      },
+      "origins": [
+        "placement-event-2"
+      ]
+    },
+    {
+      "id": "event-3",
+      "split": "tuning",
+      "inputs": [
+        {
+          "path": "event-3.txt",
+          "sha256": "f1c9533238a8c7fa78488a89854ae3cf2a2515990f810fb3489e16eb031976d0",
+          "bytes": 552
+        }
+      ],
+      "reference": {
+        "path": "event-3.ref.txt",
+        "sha256": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+        "bytes": 1
+      },
+      "origins": [
+        "placement-event-3"
+      ]
+    },
+    {
+      "id": "event-4",
+      "split": "tuning",
+      "inputs": [
+        {
+          "path": "event-4.txt",
+          "sha256": "a022072691f9f6215358cd908532f8fb7b125992b8dc5de66691febfa57e20fe",
+          "bytes": 538
+        }
+      ],
+      "reference": {
+        "path": "event-4.ref.txt",
+        "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "bytes": 1
+      },
+      "origins": [
+        "placement-event-4"
+      ]
+    },
+    {
+      "id": "event-5",
+      "split": "tuning",
+      "inputs": [
+        {
+          "path": "event-5.txt",
+          "sha256": "f1c9533238a8c7fa78488a89854ae3cf2a2515990f810fb3489e16eb031976d0",
+          "bytes": 552
+        }
+      ],
+      "reference": {
+        "path": "event-5.ref.txt",
+        "sha256": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+        "bytes": 1
+      },
+      "origins": [
+        "placement-event-5"
+      ]
+    },
+    {
+      "id": "event-6",
+      "split": "tuning",
+      "inputs": [
+        {
+          "path": "event-6.txt",
+          "sha256": "ab624ae329df0b62056acfd1350403d24db8975a83af11d7c19d4151556cf6eb",
+          "bytes": 552
+        }
+      ],
+      "reference": {
+        "path": "event-6.ref.txt",
+        "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "bytes": 1
+      },
+      "origins": [
+        "placement-event-6"
+      ]
+    },
+    {
+      "id": "event-7",
+      "split": "tuning",
+      "inputs": [
+        {
+          "path": "event-7.txt",
+          "sha256": "e552307c241285a21c1f0711d475a59aa2fe8037a1192c217f71ca3db684eaf2",
+          "bytes": 536
+        }
+      ],
+      "reference": {
+        "path": "event-7.ref.txt",
+        "sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+        "bytes": 1
+      },
+      "origins": [
+        "placement-event-7"
+      ]
+    }
+  ],
+  "source": "https://github.com/hydra-mesh/distributed-llm/tree/dc2c15fbacc25d14fb24a1ca3b9050620eec1063/tests/scenarios.mjs",
+  "revision": "dc2c15fbacc25d14fb24a1ca3b9050620eec1063",
+  "license": "Numerical scenario parameters only, source code excluded.",
+  "previouslyUsed": true
+}
