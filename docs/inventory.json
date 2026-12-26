@@ -923,6 +923,14 @@
           "bytes": 21198,
           "sha256": "0498d4d20cbd5f8541907e8a4b6d347a8510ed64278c99bd78b334b6569d5226"
         },
+        "examples/example.mjs": {
+          "bytes": 184,
+          "sha256": "7b7de909f9ab80f2ac4ae6a103539f172cd35d5467c3c696d485db456a634ae8"
+        },
+        "examples/example.ts": {
+          "bytes": 441,
+          "sha256": "cab094378b323813356081bdb4dd290d823666a12abea7350f82eb6ffaca4455"
+        },
         "lab/README.md": {
           "bytes": 26526,
           "sha256": "4949c59821b2621f584b9c25ddaf9f1d165ce036927fae2c0848f69806903026"
@@ -1458,6 +1466,18 @@
           "bytes": 10496,
           "sha256": "7d9746d9c912618f2d9248a37015f07ba26cbee30a602cfe65be4e10834d3704"
         },
+        "examples/example.css": {
+          "bytes": 511,
+          "sha256": "2eff892e203ed9f9b3fd7200a6939019d98e3558cd73646aaef4ff2f6f461c25"
+        },
+        "examples/example.js": {
+          "bytes": 2988,
+          "sha256": "01bf4fa9cceb98a25187318bb284676eebe4e159d9458f4f3ac41059e8272efb"
+        },
+        "examples/index.html": {
+          "bytes": 1454,
+          "sha256": "7a31363edff8b008831cfdca56f47f40ea62aedc655598d6d249108720077469"
+        },
         "research/gpu-memory.mjs": {
           "bytes": 901,
           "sha256": "09c5e3ebfe358ec1de8daeb826dd034b5ee3b7eef0501ce2e8b94680004e0047"
@@ -1913,13 +1933,13 @@
     {
       "repository": "integration-tests",
       "goal": "Uitvoering en vergelijking.",
-      "revision": "4d2bad33fc1b7425bb5091e97749906da3c520dc",
-      "source": "https://github.com/hydra-mesh/integration-tests/blob/4d2bad33fc1b7425bb5091e97749906da3c520dc/",
+      "revision": "072cba10d989867a368492b4865579f43b1a14cb",
+      "source": "https://github.com/hydra-mesh/integration-tests/blob/072cba10d989867a368492b4865579f43b1a14cb/",
       "archived": false,
       "fork": false,
       "releases": [],
       "lfsPointers": [],
-      "trackedFiles": 20,
+      "trackedFiles": 27,
       "issuesAndPRs": [],
       "candidates": [
         {
@@ -1928,29 +1948,71 @@
             "src/fuse.ts",
             "test/suite.ts",
             "examples/smoke.json",
+            "examples/room.json",
+            "examples/silence.json",
             "assets.sha256"
           ],
           "decision": "Voorbeeld pint de eerste selectie. Tests maken tijdelijke WAV-bestanden. Configuraties, mocks en modelhashes blijven hier."
         }
       ],
       "gaps": "Bij inspectie alleen transcriptie en audio-fusion in de datalezer.",
-      "historicalEvidence": [],
+      "historicalEvidence": [
+        "reports/README.md",
+        "reports/tiny.md",
+        "reports/tiny.json"
+      ],
       "sourceIndex": {
         ".github/workflows/test.yml": {
           "bytes": 344,
           "sha256": "b001de6dd7319f2ddf41ea8b192b5b3fec69835c07241ad98399e9d2259aa252"
         },
         "README.md": {
-          "bytes": 19,
-          "sha256": "39afb3b04af40545325faf8263ee7bad89ff09adb2e831f0171301326294453b"
+          "bytes": 11405,
+          "sha256": "4b36bbea5f4599531e2fcda273983c9658b8257df7ed976831b836fb87b98225"
+        },
+        "examples/profile.json": {
+          "bytes": 412,
+          "sha256": "1fab64effc7a0386d96c6092e073aa5946a214e09a5b857a14ec2786cee6d4e4"
+        },
+        "examples/room.json": {
+          "bytes": 385,
+          "sha256": "b98ebfdc8666c71bbec87008c39d901e3f77bd6beac6bd686922973a885eec23"
+        },
+        "examples/silence.json": {
+          "bytes": 401,
+          "sha256": "ec5e548786a29db97859d58ce76cbb99dfa8c4f63293cbcd02768e0a0767043e"
+        },
+        "examples/smoke.json": {
+          "bytes": 366,
+          "sha256": "f3fbafd740e3b4bcf9c747e60a381da2ca4d454a833e3061470f2bd401608dc0"
+        },
+        "examples/sweep.json": {
+          "bytes": 526,
+          "sha256": "39d4a15b0f24f8191feaff67d280ff66071ae5a96650b9a0aae5b0d85dc78bcf"
+        },
+        "examples/turbo.json": {
+          "bytes": 451,
+          "sha256": "315e90ded94a397c0faf756660cc6c7e08aaa0ca09b2322e85bc831629652eb5"
+        },
+        "reports/README.md": {
+          "bytes": 1636,
+          "sha256": "49c2371ae200057fddb6b866c181356a0921e2e63e186cfdb772422788bafc2d"
+        },
+        "reports/tiny.json": {
+          "bytes": 55599,
+          "sha256": "035d59942bd2e2c4c0d90dded061a2194dbcf0d5222b51ddb5596734754c979e"
+        },
+        "reports/tiny.md": {
+          "bytes": 1897,
+          "sha256": "ecf09f94e44b31924b7a9a99fcf41f3dd0314d819dad7ad807b75b462252b7b4"
         },
         "src/report.ts": {
           "bytes": 732,
           "sha256": "5df434c93473e4cd87e986ecb1316cc2aeb4066be2524fb785ae7fa0c8b5167f"
         },
         "test/suite.ts": {
-          "bytes": 6347,
-          "sha256": "a7abfd8f516b686b3407b15aeb60e1b668556d7844cc32a502d894ff0276594c"
+          "bytes": 7025,
+          "sha256": "5cfb0896e1332bfea1bfbcf0f9666ebda130553247c8f6335cc97e13d9e86bda"
         }
       }
     },
@@ -2068,5 +2130,30 @@
         }
       }
     }
-  ]
+  ],
+  "restricted": {
+    "ownerArchives": [
+      "dialogue",
+      "overlap",
+      "noise",
+      "gate",
+      "cellar"
+    ],
+    "licenseReview": [
+      {
+        "id": "vl07332",
+        "sha256": "c3e72d686c0da4db65b137b02db8799fee22fa2542bb716db5493f0be0a2bcb2",
+        "bytes": 138038
+      },
+      {
+        "id": "vl11949",
+        "sha256": "445b03d8aec42ac3fc5e84928def8f0155b2ba8c452bd015d5721f59bc72ecfc",
+        "bytes": 182966
+      }
+    ],
+    "localOnly": [
+      "brand-actions",
+      "nl-scenes"
+    ]
+  }
 }

@@ -16,7 +16,7 @@ model, browser, apparaat, selectie, niveaus en scoringsprotocol. Gebruik nooit h
 timings, logs of gekozen modellen als juiste antwoorden. Alle oude proefreeksen gelden als
 ontwikkelmateriaal. Een latere score op dezelfde bron is geen onafhankelijke evaluatie.
 
-## transcription 
+## transcription
 
 Whisper in browsers, streaming en CPU/WebGPU. [README op a891f583470084638c1050cd9057136f9eeac2f9](https://github.com/hydra-mesh/transcription/blob/a891f583470084638c1050cd9057136f9eeac2f9/README.md). 69 bestanden.
 
@@ -29,7 +29,7 @@ Historische bronnen [docs/BENCHMARK-REPORT.md](https://github.com/hydra-mesh/tra
 
 Vijf lokale ZIP-gevallen ontbreken. Geen onafhankelijke hold-out of langdurige spontane spraak.
 
-## audio-fusion 
+## audio-fusion
 
 Tijdstempels en menging van lokale microfoons. [README op 6daa4dc4feeca9144a597feb6b330b07e4ca9e2f](https://github.com/hydra-mesh/audio-fusion/blob/6daa4dc4feeca9144a597feb6b330b07e4ca9e2f/README.md). 142 bestanden.
 
@@ -46,7 +46,7 @@ Historische bronnen [docs/BENCHMARK-REPORT.md](https://github.com/hydra-mesh/aud
 
 Geen fysieke ruimteopname, geen betrouwbare gezamenlijke WER. Twee Vlaamse takes alleen met eigen rechten. Historische renders zijn niet identiek aan room-pair.
 
-## distributed-llm 
+## distributed-llm
 
 Browserinferentie, notities en verdeling over apparaten. [README op dc2c15fbacc25d14fb24a1ca3b9050620eec1063](https://github.com/hydra-mesh/distributed-llm/blob/dc2c15fbacc25d14fb24a1ca3b9050620eec1063/README.md). 136 bestanden.
 
@@ -59,7 +59,7 @@ Historische bronnen [REPORT.md](https://github.com/hydra-mesh/distributed-llm/bl
 
 Geen vrije overdracht van Hydra-teksten. Geen echte sessiecontext of onafhankelijke Nederlandse evaluatie.
 
-## peer-network 
+## peer-network
 
 WebRTC, berichten, bestanden en audiotransport. [README op 417eb567d9d34809d522dd0add0045004a953e23](https://github.com/hydra-mesh/peer-network/blob/417eb567d9d34809d522dd0add0045004a953e23/README.md). 58 bestanden.
 
@@ -71,7 +71,7 @@ Historische bronnen [docs/BENCHMARK-REPORT.md](https://github.com/hydra-mesh/pee
 
 Geen herbruikbare WAN-traces. Geen live adressen, sessies of hosts.
 
-## device-profiler 
+## device-profiler
 
 Lokale browsercapaciteit en begrensde metingen. [README op db0b7c611b1d6fe9c0fa213b931fc396cd3a56ed](https://github.com/hydra-mesh/device-profiler/blob/db0b7c611b1d6fe9c0fa213b931fc396cd3a56ed/README.md). 66 bestanden.
 
@@ -84,7 +84,7 @@ Historische bronnen [docs/RESEARCH.md](https://github.com/hydra-mesh/device-prof
 
 Geen vergelijkbare echte laptop- of mobiele vloot. Software-GPU meet geen hardwarecapaciteit.
 
-## brand 
+## brand
 
 Visuele componenten en animaties. [README op fc4b5ad84215e67585f821b070301e70e9394fe8](https://github.com/hydra-mesh/brand/blob/fc4b5ad84215e67585f821b070301e70e9394fe8/README.md). 150 bestanden.
 
@@ -95,7 +95,7 @@ Historische bronnen [scripts/qualification.md](https://github.com/hydra-mesh/bra
 
 Geen distributietoestemming voor de gedragsreeksen. Geen visuele referentiebeelden opgenomen.
 
-## prompts 
+## prompts
 
 Opdrachten voor libraryreviews. [README op d5e3438c6100887470a2d4c51dbc92859900eade](https://github.com/hydra-mesh/prompts/blob/d5e3438c6100887470a2d4c51dbc92859900eade/README.md). 2 bestanden.
 
@@ -103,15 +103,17 @@ Opdrachten voor libraryreviews. [README op d5e3438c6100887470a2d4c51dbc92859900e
 
 Geen benchmarkreferenties.
 
-## integration-tests 
+## integration-tests
 
-Uitvoering en vergelijking. [README op 4d2bad33fc1b7425bb5091e97749906da3c520dc](https://github.com/hydra-mesh/integration-tests/blob/4d2bad33fc1b7425bb5091e97749906da3c520dc/README.md). 20 bestanden.
+Uitvoering en vergelijking. [README op 072cba10d989867a368492b4865579f43b1a14cb](https://github.com/hydra-mesh/integration-tests/blob/072cba10d989867a368492b4865579f43b1a14cb/README.md). 27 bestanden.
 
-- [src/data.ts](https://github.com/hydra-mesh/integration-tests/blob/4d2bad33fc1b7425bb5091e97749906da3c520dc/src/data.ts), [src/fuse.ts](https://github.com/hydra-mesh/integration-tests/blob/4d2bad33fc1b7425bb5091e97749906da3c520dc/src/fuse.ts), [test/suite.ts](https://github.com/hydra-mesh/integration-tests/blob/4d2bad33fc1b7425bb5091e97749906da3c520dc/test/suite.ts), [examples/smoke.json](https://github.com/hydra-mesh/integration-tests/blob/4d2bad33fc1b7425bb5091e97749906da3c520dc/examples/smoke.json), [assets.sha256](https://github.com/hydra-mesh/integration-tests/blob/4d2bad33fc1b7425bb5091e97749906da3c520dc/assets.sha256) — Voorbeeld pint de eerste selectie. Tests maken tijdelijke WAV-bestanden. Configuraties, mocks en modelhashes blijven hier.
+- [src/data.ts](https://github.com/hydra-mesh/integration-tests/blob/072cba10d989867a368492b4865579f43b1a14cb/src/data.ts), [src/fuse.ts](https://github.com/hydra-mesh/integration-tests/blob/072cba10d989867a368492b4865579f43b1a14cb/src/fuse.ts), [test/suite.ts](https://github.com/hydra-mesh/integration-tests/blob/072cba10d989867a368492b4865579f43b1a14cb/test/suite.ts), [examples/smoke.json](https://github.com/hydra-mesh/integration-tests/blob/072cba10d989867a368492b4865579f43b1a14cb/examples/smoke.json), [examples/room.json](https://github.com/hydra-mesh/integration-tests/blob/072cba10d989867a368492b4865579f43b1a14cb/examples/room.json), [examples/silence.json](https://github.com/hydra-mesh/integration-tests/blob/072cba10d989867a368492b4865579f43b1a14cb/examples/silence.json), [assets.sha256](https://github.com/hydra-mesh/integration-tests/blob/072cba10d989867a368492b4865579f43b1a14cb/assets.sha256) — Voorbeeld pint de eerste selectie. Tests maken tijdelijke WAV-bestanden. Configuraties, mocks en modelhashes blijven hier.
+
+Historische bronnen [reports/README.md](https://github.com/hydra-mesh/integration-tests/blob/072cba10d989867a368492b4865579f43b1a14cb/reports/README.md), [reports/tiny.md](https://github.com/hydra-mesh/integration-tests/blob/072cba10d989867a368492b4865579f43b1a14cb/reports/tiny.md), [reports/tiny.json](https://github.com/hydra-mesh/integration-tests/blob/072cba10d989867a368492b4865579f43b1a14cb/reports/tiny.json)
 
 Bij inspectie alleen transcriptie en audio-fusion in de datalezer.
 
-## hydra 
+## hydra
 
 Coördinatie, issue over bevestigde context. [README op d83122f63f087cba23ec674ba024b6b8b34c205a](https://github.com/hydra-mesh/hydra/blob/d83122f63f087cba23ec674ba024b6b8b34c205a/README.md). 1 bestanden.
 
@@ -121,7 +123,7 @@ Issues en PR’s [#1](https://github.com/hydra-mesh/hydra/issues/1)
 
 Geen brondata op deze revisie.
 
-## model-cache 
+## model-cache
 
 Modelcache volgens naam. [README op d83e366f766b348d4b4520dd0b3e18b53cd81489](https://github.com/hydra-mesh/model-cache/blob/d83e366f766b348d4b4520dd0b3e18b53cd81489/README.md). 1 bestanden.
 
@@ -129,7 +131,7 @@ Modelcache volgens naam. [README op d83e366f766b348d4b4520dd0b3e18b53cd81489](ht
 
 Geen brondata op deze revisie.
 
-## workload-scheduler 
+## workload-scheduler
 
 Taakverdeling volgens naam. [README op f1e854e81617ecef71ad3d1d03cf4f8da4e0fb86](https://github.com/hydra-mesh/workload-scheduler/blob/f1e854e81617ecef71ad3d1d03cf4f8da4e0fb86/README.md). 1 bestanden.
 
@@ -137,7 +139,7 @@ Taakverdeling volgens naam. [README op f1e854e81617ecef71ad3d1d03cf4f8da4e0fb86]
 
 Geen brondata op deze revisie.
 
-## benchmark-data 
+## benchmark-data
 
 Deze collectie vóór inrichting. [README op fe23693839469aabdc6cf4fe5049e8984c37afe1](https://github.com/hydra-mesh/benchmark-data/blob/fe23693839469aabdc6cf4fe5049e8984c37afe1/README.md). 1 bestanden.
 
@@ -145,3 +147,17 @@ Deze collectie vóór inrichting. [README op fe23693839469aabdc6cf4fe5049e8984c3
 
 Geen brondata op deze revisie.
 
+## Nog niet beschikbaar
+
+| Bron | Afgebakende gevallen | Reden |
+|---|---:|---|
+| transcription | 5 | dialogue, overlap, noise, gate en cellar vereisen lokale eigenaarstests |
+| audio-fusion | 2 | bij de Vlaamse bronnen vl07332 en vl11949 verschillen de rechtenvermeldingen |
+| distributed-llm | 7 | nl-scenes vereist eigen toegestane bronbestanden |
+| brand | 3 | brand-actions vereist een eigen toegestane kopie van scripts/corpus.json |
+
+De laatste tien gevallen staan als lokale import in de catalogus. De eerste zeven staan
+alleen in de inventaris. Deze aantallen gaan over geïdentificeerde invoergevallen.
+Optionele muziek, modellen, toekomstige corpora en combinaties van akoestische parameters
+zijn niet als afzonderlijke geblokkeerde gevallen meegeteld.
+Zie ook [lokale aanlevering en voorwaarden](protocol.md).
