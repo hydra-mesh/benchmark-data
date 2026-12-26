@@ -35,7 +35,7 @@ async function resolveCases(records, r, cases, o, mode) {
     if (needed.length) {
         check(m.version === "1.0.0" ||
             (m.id === "brand-actions" && m.version === "1.1.0"), "No recipe for " + m.version);
-        const { render } = await import("./recipes.js");
+        const { render } = await import("./recipes/index.js");
         const rows = await render(m.id, needed, o, async (id, ids) => {
             const parent = records.find((p) => p.entry.id === id && p.entry.version === m.version);
             check(parent, "Missing parent dataset: " + id);
@@ -146,7 +146,7 @@ export async function recordingPath(caseId, options = {}) {
     const local = await verifiedPath(options.root ?? packageRoot, record.prefix + c.inputs[0].path, c.inputs[0], options.signal);
     if (local)
         return local;
-    const { originalPath } = await import("./recipes.js");
+    const { originalPath } = await import("./recipes/index.js");
     return originalPath(c, options);
 }
 export { livingRoomDevices, captureProfiles, livingRoomBlocks, simulateLivingRoom, } from "./living-room.js";

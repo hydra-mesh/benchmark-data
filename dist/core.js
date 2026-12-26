@@ -35,6 +35,7 @@ function metadata(m, e, used) {
         Array.isArray(m.cases) &&
         m.cases.length, "Invalid manifest: " + e.manifest);
     const cases = new Set();
+    const paths = new Map();
     for (const c of m.cases) {
         const label = m.id + "/" + c.id;
         check(validId(c.id) && !cases.has(c.id), "Invalid or duplicate case: " + label);
@@ -53,6 +54,9 @@ function metadata(m, e, used) {
                 f.bytes >= 0 &&
                 typeof f.sha256 === "string" &&
                 /^[a-f0-9]{64}$/.test(f.sha256), "Invalid file: " + label);
+            const identity = f.sha256 + ":" + f.bytes;
+            check(!paths.has(f.path) || paths.get(f.path) === identity, "Conflicting file: " + f.path);
+            paths.set(f.path, identity);
         }
         for (const key of [...c.origins, ...c.inputs.map((f) => f.sha256)]) {
             check(!used.has(key) || used.get(key) === c.split, "Split overlap: " + key);

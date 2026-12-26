@@ -59,7 +59,7 @@ async function resolveCases(
         (m.id === "brand-actions" && m.version === "1.1.0"),
       "No recipe for " + m.version,
     );
-    const { render } = await import("./recipes.js");
+    const { render } = await import("./recipes/index.js");
     const rows = await render(
       m.id,
       needed,
@@ -227,7 +227,7 @@ export async function recordingPath(caseId: string, options: Options = {}) {
     options.signal,
   );
   if (local) return local;
-  const { originalPath } = await import("./recipes.js");
+  const { originalPath } = await import("./recipes/index.js");
   return originalPath(c, options);
 }
 

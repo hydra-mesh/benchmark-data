@@ -109,6 +109,7 @@ function metadata(m: Manifest, e: Entry, used: Map<string, Split>) {
     "Invalid manifest: " + e.manifest,
   );
   const cases = new Set<string>();
+  const paths = new Map<string, string>();
   for (const c of m.cases) {
     const label = m.id + "/" + c.id;
     check(
@@ -136,6 +137,12 @@ function metadata(m: Manifest, e: Entry, used: Map<string, Split>) {
           /^[a-f0-9]{64}$/.test(f.sha256),
         "Invalid file: " + label,
       );
+      const identity = f.sha256 + ":" + f.bytes;
+      check(
+        !paths.has(f.path) || paths.get(f.path) === identity,
+        "Conflicting file: " + f.path,
+      );
+      paths.set(f.path, identity);
     }
     for (const key of [...c.origins, ...c.inputs.map((f) => f.sha256)]) {
       check(

@@ -39,15 +39,18 @@
   ],
   "scripts": {
     "build": "tsc",
-    "test": "npm run build && tsc -p test && node --test test/*.test.ts",
+    "test": "npm run build && npm run typecheck && node --test \"tests/**/*.test.ts\"",
     "validate": "node dist/cli.js validate",
     "data": "node dist/cli.js prepare",
     "rebuild": "node dist/cli.js rebuild",
-    "test:browser": "node test/browser.ts"
+    "test:browser": "node tests/browser/smoke.ts",
+    "typecheck": "tsc -p tests",
+    "test:consumer": "publint --strict && node tests/package/consumer.ts",
+    "check": "prettier --check src/**/*.ts src/*.ts tests scripts examples/*.ts && node scripts/check.ts && git diff --exit-code HEAD -- dist"
   },
   "dependencies": {
     "@wasm-audio-decoders/flac": "0.2.12",
-    "fflate": "0.8.2",
+    "fflate": "0.8.4",
     "mpg123-decoder": "1.0.3",
     "tar-stream": "3.3.0"
   },
@@ -57,6 +60,14 @@
     "ajv": "8.20.0",
     "playwright-core": "1.66.1",
     "prettier": "3.10.3",
+    "publint": "0.3.25",
     "typescript": "5.9.3"
+  },
+  "license": "MIT",
+  "author": "Sander van Damme",
+  "repository": "github:hydra-mesh/benchmark-data",
+  "homepage": "https://github.com/hydra-mesh/benchmark-data#readme",
+  "bugs": {
+    "url": "https://github.com/hydra-mesh/benchmark-data/issues"
   }
 }

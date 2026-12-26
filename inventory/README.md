@@ -2,7 +2,7 @@
 
 ## Woonkamerakoestiek
 
-Voor de [woonkamerproef](../README.md#een-woonkamer-met-vier-toestellen) is
+Voor de [woonkamerproef](../examples/README.md#een-woonkamer-met-vier-toestellen) is
 [DTU v1](https://doi.org/10.11583/DTU.9746324.v1) gebruikt. De vroege
 reflecties uit [het ODEON-model](https://ndownloader.figshare.com/files/17458403)
 geven voor de drie afstanden circa 4,08, 7,00 en 9,91 ms tot het directe geluid.
@@ -21,7 +21,7 @@ testomgeving. Deze metingen zijn niet in de proef verwerkt.
 
 | Bron | Onderzocht | Besluit |
 |---|---|---|
-| [AMI Meeting Corpus](https://groups.inf.ed.ac.uk/ami/corpus/) | ES2004a, IS1009a en TS3003a, elk met twee arraykanalen, vier headsets en annotaties 1.6.2 | Download op aanvraag onder [CC BY 4.0](https://groups.inf.ed.ac.uk/ami/corpus/license.shtml). Alle drie de gesprekken en twee uitvoeringen van 24 momenten staan in de [catalogus](../README.md#ami-meeting-corpus). |
+| [AMI Meeting Corpus](https://groups.inf.ed.ac.uk/ami/corpus/) | ES2004a, IS1009a en TS3003a, elk met twee arraykanalen, vier headsets en annotaties 1.6.2 | Download op aanvraag onder [CC BY 4.0](https://groups.inf.ed.ac.uk/ami/corpus/license.shtml). Alle drie de gesprekken en twee uitvoeringen van 24 momenten staan in de [catalogus](../data/README.md#ami-meeting-corpus). |
 | [Multilingual LibriSpeech Nederlands](https://huggingface.co/datasets/facebook/multilingual_librispeech/tree/2e83e61823b4c47dcbcb1980bb88601274127609/data/mls_dutch/test) | Alle elf testarchieven, segments.txt, transcripts.txt en bronlicentie | Alle 3.075 opnamen en referenties zijn lokaal reproduceerbaar onder CC BY 4.0. Training en ontwikkeling vallen buiten deze selectie. |
 | [Vlaamse Common Voice-port](https://huggingface.co/datasets/fibleep/flemish-mozilla-common-voice) | Hercontrole van de licentievermelding op de datasetkaart | De afwijkende vermeldingen blijven bestaan. Er zijn geen aanvullende Vlaamse gevallen uit deze port gepubliceerd. |
 
@@ -37,7 +37,7 @@ gesprekken met Engelse speltermen.
 
 De [zeven volledige MP3’s](../data/dnd-originals/1.0.0/manifest.json) zijn gecontroleerd tegen de archiefmetadata en per bestand op SHA-256 vastgelegd. Alle 75 bereiken zijn ook tegen de volledige bronbestanden gecontroleerd. De duur komt uit ffprobe.
 
-De [collectie](../README.md#echte-dd-sessies) bevat twee selecties van zeven
+De [collectie](../data/README.md#echte-dd-sessies) bevat twee selecties van zeven
 openbare opnamen. Internet Archive leverde MP3-bereiken voor alle zeven.
 De [korte](../data/dnd-live/1.0.0/manifest.json) en [lange](../data/dnd-long/1.0.0/manifest.json)
 manifesten koppelen iedere uitsnede aan het origineel. De rechtenvermelding komt
@@ -251,4 +251,4 @@ De laatste tien gevallen staan als lokale import in de catalogus. De eerste zeve
 alleen in de inventaris. Deze aantallen gaan over geïdentificeerde invoergevallen.
 Optionele muziek, modellen, toekomstige corpora en combinaties van akoestische parameters
 zijn niet als afzonderlijke geblokkeerde gevallen meegeteld.
-Zie ook [lokale aanlevering en voorwaarden](../README.md#grenzen-en-toevoegen).
+Zie ook [lokale aanlevering en voorwaarden](../data/README.md#grenzen).
