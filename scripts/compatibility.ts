@@ -7,7 +7,7 @@ import {
   readFileSync,
 } from "node:fs";
 import { dirname, join, resolve } from "node:path";
-import ts from "typescript";
+import * as ts from "typescript/sync";
 import assert from "node:assert/strict";
 
 const git = (...args: string[]) =>
@@ -37,6 +37,7 @@ if (process.argv.includes("--release")) {
       "Version must increase",
     );
 }
+const api = new ts.API();
 const dir = mkdtempSync(resolve(".compat-"));
 try {
   for (const path of git(
@@ -51,7 +52,7 @@ try {
     mkdirSync(dirname(target), { recursive: true });
     writeFileSync(target, git("show", baseline + ":" + path));
   }
-  const options: ts.CompilerOptions = {
+  const options: ts.RawCompilerOptions = {
     module: ts.ModuleKind.NodeNext,
     target: ts.ScriptTarget.ES2022,
     strict: true,
@@ -61,8 +62,8 @@ try {
   const roots = ["index", "browser"].map((name) =>
     join(dir, "dist", name + ".d.ts"),
   );
-  const program = ts.createProgram(roots, options);
-  const checker = program.getTypeChecker();
+  const program = api.createProgram(roots, options);
+  const checker = program.getProject().checker;
   for (const path of roots) {
     const source = program.getSourceFile(path)!;
     const name = path === roots[0] ? "index" : "browser";
@@ -93,18 +94,16 @@ try {
     writeFileSync(test, lines.join("\n"));
   }
   const files = roots.map((_, i) => join(dir, i ? "browser.mts" : "index.mts"));
-  const diagnostics = ts.getPreEmitDiagnostics(
-    ts.createProgram(files, options),
-  );
-  if (diagnostics.length)
-    throw Error(
-      ts.formatDiagnostics(diagnostics, {
-        getCanonicalFileName: (f) => f,
-        getCurrentDirectory: () => process.cwd(),
-        getNewLine: () => "\n",
-      }),
-    );
+  const check = api.createProgram(files, options);
+  const diagnostics = [
+    ...check.getProgramDiagnostics(),
+    ...check.getGlobalDiagnostics(),
+    ...check.getSyntacticDiagnostics(),
+    ...check.getSemanticDiagnostics(),
+  ];
+  if (diagnostics.length) throw Error(ts.formatDiagnostics(diagnostics, check));
   console.log("Public TypeScript exports compatible with " + baseline);
 } finally {
+  api.close();
   rmSync(dir, { recursive: true, force: true });
 }
