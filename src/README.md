@@ -115,3 +115,48 @@ npm run data -- brand-actions 1.0.0 ../brand/scripts
 
 Deze lokale bestanden zijn uitgesloten van Git. Deel geen voorbereide map zonder de
 bronvoorwaarden te controleren. Er is geen overkoepelende licentie voor derdenmateriaal.
+
+## Downloads en cachebeheer in Node.js
+
+```ts
+import { cacheInfo, pruneCache, loadSpeech } from "@hydra-mesh/benchmark-data";
+
+const options = { cacheDir: "/path/to/private-cache" };
+await loadSpeech("dnd-live", { ...options, limit: 1, downloadTimeoutMs: 120_000 });
+console.log(await cacheInfo(options)); // { files, bytes }
+console.log(await pruneCache(2 * 1024 ** 3, options));
+```
+
+Gebruik een eigen, vertrouwde cachemap buiten Git. Voer onderhoud uit tussen runs,
+nadat ook gebruikers van `recordingPath()` klaar zijn. `pruneCache` verwijdert de
+oudst geschreven bestanden eerst tot de opgegeven bytegrens bereikt is.
+`pruneCache(0, options)` wist alle herkende objecten. Dit is een eenmalige
+opruimactie. Nieuwe downloads kunnen het gebruik daarna weer verhogen.
+Alleen reguliere bestanden met een SHA-256-naam in `files/` en `sources/`
+tellen mee. Voorbereide datasets, tijdelijke downloads en andere bestanden blijven staan.
+
+De standaardtijdslimiet per downloadpoging is tien minuten. Een verbroken verbinding,
+time-out, HTTP 408, 429 of serverfout geeft maximaal drie pogingen. Een verkeerde
+hash stopt de download. Bij een beschadigd cachebestand stopt de verwerking ook.
+Identieke gelijktijdige aanvragen binnen één proces delen een download als ze
+geen eigen `signal` hebben. Gebruik `signal: AbortSignal.timeout(30000)` om ook
+de wachttijd en herhalingen binnen een eigen termijn te houden.
+
+## Lange opnamen met beperkt geheugen
+
+```ts
+import { iterateSpeechBlocks } from "@hydra-mesh/benchmark-data";
+
+for await (const block of iterateSpeechBlocks("dnd-long", {
+  root: "/path/to/benchmark-data", caseId: "keep2-long"
+})) {
+  console.log(block.epoch, block.startSample, block.pcm.length);
+}
+```
+
+Bereid de opname eerst voor met `HYDRA_CASE=keep2-long npm run data -- dnd-long 1.0.0`.
+Deze Node-iterator leest uitsluitend lokale, canonieke WAV’s met een header van
+44 bytes, mono PCM16 op 16 kHz. Hij controleert het volledige bestand vóór het
+eerste blok en elk blok opnieuw bij het lezen. Een blok bevat maximaal 65.536
+samples. De laatste groep mag korter zijn. `epoch` is de geval-ID.
+Gebruik `iterateSpeech` als je een volledig fragment met referentie nodig hebt.

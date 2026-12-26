@@ -1,15 +1,16 @@
 import { createHash, randomUUID } from "node:crypto";
 import { createReadStream, createWriteStream } from "node:fs";
 import { mkdir, writeFile, readFile, link, unlink, realpath, lstat, } from "node:fs/promises";
-import { dirname, join } from "node:path";
+import { setTimeout as delay } from "node:timers/promises";
+import { dirname, join, resolve } from "node:path";
 import { homedir } from "node:os";
 import { fileURLToPath } from "node:url";
 import { pipeline } from "node:stream/promises";
-import { check, safe, verify } from "./core.js";
+import { check, safe } from "./core.js";
 export const packageRoot = fileURLToPath(new URL("../", import.meta.url));
 export const cacheRoot = (o) => o.cacheDir ?? join(homedir(), ".cache", "hydra-mesh", "benchmark-data");
 export const missing = (e) => e?.code === "ENOENT";
-async function contained(base, path, create = false) {
+export async function contained(base, path, create = false) {
     safe(path);
     if (create)
         await mkdir(base, { recursive: true });
@@ -65,12 +66,16 @@ async function atomic(root, path, write) {
     }
     return contained(root, path);
 }
+export function verifyNode(f, b) {
+    check(b.byteLength === f.bytes &&
+        createHash("sha256").update(b).digest("hex") === f.sha256, "Integrity failure: " + f.path);
+}
 export async function store(root, path, f, b) {
-    await verify(f, b);
+    verifyNode(f, b);
     const dest = await atomic(root, path, async (tmp) => {
         await writeFile(tmp, b, { flag: "wx", mode: 0o600 });
     });
-    await verify(f, await readFile(dest));
+    verifyNode(f, await readFile(dest));
 }
 async function digest(path, signal) {
     const hash = createHash("sha256");
@@ -78,7 +83,29 @@ async function digest(path, signal) {
         hash.update(chunk);
     return hash.digest("hex");
 }
+class PermanentFailure extends Error {
+}
+const transfers = new Map();
 export async function download(url, sha, o, range) {
+    const timeout = o.downloadTimeoutMs ?? 600000;
+    check(Number.isInteger(timeout) && timeout > 0 && timeout <= 2147483647, "Invalid downloadTimeoutMs");
+    // A cancelled or offline caller must never inherit someone else's network request.
+    if (o.signal || o.offline)
+        return transfer(url, sha, o, timeout, range);
+    const key = JSON.stringify([resolve(cacheRoot(o)), url, sha, range, timeout]);
+    const active = transfers.get(key);
+    if (active)
+        return active;
+    const job = transfer(url, sha, o, timeout, range);
+    transfers.set(key, job);
+    try {
+        return await job;
+    }
+    finally {
+        transfers.delete(key);
+    }
+}
+async function transfer(url, sha, o, timeout, range) {
     check(/^[a-f0-9]{64}$/.test(sha), "Invalid source digest");
     const dir = cacheRoot(o), name = "sources/" + sha;
     try {
@@ -99,20 +126,30 @@ export async function download(url, sha, o, range) {
                 const bounds = range
                     ? range.start + "-" + (range.start + range.bytes - 1)
                     : "";
+                const deadline = AbortSignal.timeout(timeout);
+                const signal = o.signal
+                    ? AbortSignal.any([o.signal, deadline])
+                    : deadline;
                 const response = await fetch(url, {
-                    signal: o.signal,
+                    signal,
                     headers: range
                         ? { Range: "bytes=" + bounds, "Accept-Encoding": "identity" }
                         : undefined,
                 });
+                if (!response.ok || !response.body) {
+                    await response.body?.cancel();
+                    const message = "Download failed: " + response.status + " " + url;
+                    if (response.status >= 500 || [408, 429].includes(response.status))
+                        throw Error(message);
+                    throw new PermanentFailure(message);
+                }
                 if (range &&
                     (response.status !== 206 ||
                         response.headers.get("content-range") !==
                             "bytes " + bounds + "/" + range.sourceBytes)) {
                     await response.body?.cancel();
-                    throw Error("Unexpected byte range: " + response.status + " " + url);
+                    throw new PermanentFailure("Unexpected byte range: " + response.status + " " + url);
                 }
-                check(response.ok && response.body, "Download failed: " + response.status + " " + url);
                 const body = response.body;
                 async function* chunks() {
                     const stream = body.getReader();
@@ -123,7 +160,8 @@ export async function download(url, sha, o, range) {
                             if (done)
                                 break;
                             received += value.length;
-                            check(!range || received <= range.bytes, "Oversized range");
+                            if (range && received > range.bytes)
+                                throw new PermanentFailure("Oversized range");
                             yield value;
                         }
                     }
@@ -131,8 +169,12 @@ export async function download(url, sha, o, range) {
                         await stream.cancel();
                     }
                 }
-                await pipeline(chunks(), createWriteStream(tmp, { flags: "wx", mode: 0o600 }), { signal: o.signal });
-                check((await digest(tmp, o.signal)) === sha, "Source hash mismatch: " + url);
+                await pipeline(chunks(), createWriteStream(tmp, { flags: "wx", mode: 0o600 }), { signal }).catch((error) => {
+                    signal.throwIfAborted();
+                    throw error;
+                });
+                if ((await digest(tmp, o.signal)) !== sha)
+                    throw new PermanentFailure("Source hash mismatch: " + url);
             });
             check((await digest(path, o.signal)) === sha, "Invalid cached download: " + url);
             return path;
@@ -140,12 +182,10 @@ export async function download(url, sha, o, range) {
         catch (e) {
             o.signal?.throwIfAborted();
             lastError = e;
-            if (String(e).includes("hash mismatch") ||
-                String(e).includes("Unexpected byte range: 200") ||
-                String(e).includes("Unexpected byte range: 206"))
+            if (e instanceof PermanentFailure)
                 throw e;
             if (retry < 2)
-                await new Promise((r) => setTimeout(r, 500 * (retry + 1)));
+                await delay(500 * (retry + 1), undefined, { signal: o.signal });
         }
     }
     throw lastError;

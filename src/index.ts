@@ -1,7 +1,15 @@
+import { blocks } from "./blocks.js";
 import { words } from "./fixtures.js";
-import { check, inspect, load, select, speech, verify } from "./core.js";
+import { check, inspect, load, select, speech } from "./core.js";
 import type { Options, RecordInfo, Case, FileInfo } from "./core.js";
-import { cacheRoot, existing, packageRoot, reader, store } from "./files.js";
+import {
+  cacheRoot,
+  existing,
+  packageRoot,
+  reader,
+  store,
+  verifyNode,
+} from "./files.js";
 export type {
   AudioFrame,
   Case,
@@ -41,12 +49,16 @@ async function resolveCases(
     for (const f of files(c)) {
       const path = prefix + f.path;
       let b = await existing(root, path, o.signal);
-      if (b) await verify(f, b);
-      else if (mode === "validate" || (!m.external && mode === "load"))
+      if (b && mode === "rebuild") verifyNode(f, b);
+      else if (!b && (mode === "validate" || (!m.external && mode === "load")))
         throw Error("Missing file: " + path);
-      else if (mode !== "rebuild" && !localOnly && m.id !== "dnd-originals") {
+      else if (
+        !b &&
+        mode !== "rebuild" &&
+        !localOnly &&
+        m.id !== "dnd-originals"
+      ) {
         b = await existing(cacheRoot(o), cached(f), o.signal);
-        if (b) await verify(f, b);
       }
       if (b) paths.set(path, b);
       else absent = true;
@@ -102,14 +114,20 @@ async function resolveCases(
         : row.inputs;
       for (const [j, f] of files(c).entries()) {
         const b = output[j];
-        await verify(f, b);
+
         paths.set(prefix + f.path, b);
         if (mode === "load" && !localOnly && m.id !== "dnd-originals")
           await store(cacheRoot(o), cached(f), f, b);
       }
     }
   }
-  const data = await load(r, cases, async (p) => paths.get(p)!, o.signal);
+  const data = await load(
+    r,
+    cases,
+    async (p) => paths.get(p)!,
+    o.signal,
+    verifyNode,
+  );
   if (mode === "prepare" || mode === "rebuild") {
     for (const c of cases)
       for (const f of files(c)) {
@@ -243,3 +261,23 @@ export type {
   Capture,
   ResponseBank,
 } from "./living-room.js";
+export { cacheInfo, pruneCache } from "./cache.js";
+
+/** Replay prepared canonical speech WAVs in at most 65536-sample blocks. No network access. */
+export async function* iterateSpeechBlocks(id: string, options: Options = {}) {
+  const { record, cases } = select(await records(options), id, options);
+  check(
+    record.manifest.task === "speech-transcription",
+    "Expected a speech-transcription dataset",
+  );
+  for (const c of cases) {
+    const f = c.inputs[0];
+    yield* blocks(
+      options.root ?? packageRoot,
+      record.prefix + f.path,
+      f,
+      c.id,
+      options.signal,
+    );
+  }
+}

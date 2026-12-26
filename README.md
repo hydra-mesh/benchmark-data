@@ -36,6 +36,9 @@ external dataset can download and cache verified files. Check its terms first.
 | Reproduce a run with a pinned commit, version and hash | [Schema contract](schemas/README.md) |
 | Trace source repositories and exclusions | [Inventory](inventory/README.md) · [Source hashes](sources.json) |
 
+For half-hour WAVs, use [block replay](src/README.md#lange-opnamen-met-beperkt-geheugen).
+Node callers can [inspect and trim the download cache](src/README.md#downloads-en-cachebeheer-in-nodejs).
+
 ## Develop
 
 ```sh

@@ -54,6 +54,8 @@ export interface Options {
   sourceDir?: string;
   /** Node only. Verified external files are cached outside the package. */
   cacheDir?: string;
+  /** Node source download deadline per attempt, in milliseconds (default 600000). */
+  downloadTimeoutMs?: number;
   /** Required to fetch the noncommercial ESC recordings. */
   nonCommercial?: boolean;
 }
@@ -378,12 +380,13 @@ export async function load(
   cases: Case[],
   read: Read,
   signal?: AbortSignal,
+  verifyFile: (f: FileInfo, b: Uint8Array) => void | Promise<void> = verify,
 ): Promise<Dataset> {
   const { manifest, manifestSha256, prefix } = record;
   async function file(f: FileInfo) {
     signal?.throwIfAborted();
     const b = await read(prefix + f.path);
-    await verify(f, b);
+    await verifyFile(f, b);
     return b;
   }
   const result: LoadedCase[] = [];

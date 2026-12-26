@@ -54,6 +54,8 @@ export interface Options {
     sourceDir?: string;
     /** Node only. Verified external files are cached outside the package. */
     cacheDir?: string;
+    /** Node source download deadline per attempt, in milliseconds (default 600000). */
+    downloadTimeoutMs?: number;
     /** Required to fetch the noncommercial ESC recordings. */
     nonCommercial?: boolean;
 }
@@ -114,5 +116,5 @@ export declare function select(records: RecordInfo[], id: string, o: Options): {
     record: RecordInfo;
     cases: Case[];
 };
-export declare function load(record: RecordInfo, cases: Case[], read: Read, signal?: AbortSignal): Promise<Dataset>;
+export declare function load(record: RecordInfo, cases: Case[], read: Read, signal?: AbortSignal, verifyFile?: (f: FileInfo, b: Uint8Array) => void | Promise<void>): Promise<Dataset>;
 export declare function speech(data: Dataset): SpeechCase[];

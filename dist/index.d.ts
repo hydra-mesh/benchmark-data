@@ -30,3 +30,6 @@ export type { TableSource, Position, Variant } from "./table.js";
 export declare function recordingPath(caseId: string, options?: Options): Promise<string>;
 export { livingRoomDevices, captureProfiles, livingRoomBlocks, simulateLivingRoom, } from "./living-room.js";
 export type { Device, RoomInput, Capture, ResponseBank, } from "./living-room.js";
+export { cacheInfo, pruneCache } from "./cache.js";
+/** Replay prepared canonical speech WAVs in at most 65536-sample blocks. No network access. */
+export declare function iterateSpeechBlocks(id: string, options?: Options): AsyncGenerator<import("./core.js").AudioFrame, void, any>;

@@ -183,12 +183,12 @@ export function select(records, id, o) {
     check(cases.length, "No matching cases: " + id);
     return { record, cases };
 }
-export async function load(record, cases, read, signal) {
+export async function load(record, cases, read, signal, verifyFile = verify) {
     const { manifest, manifestSha256, prefix } = record;
     async function file(f) {
         signal?.throwIfAborted();
         const b = await read(prefix + f.path);
-        await verify(f, b);
+        await verifyFile(f, b);
         return b;
     }
     const result = [];

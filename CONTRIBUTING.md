@@ -46,3 +46,36 @@ Run it after committing. Update [the changelog](CHANGELOG.md) for user-facing ch
 
 Review lockfile changes and run `npm audit` when updating dependencies. Pin
 GitHub Actions to reviewed commit hashes and keep workflow permissions minimal.
+
+## Quality gates
+
+- `npm run test:coverage` on Node 24 measures loaded library JS with the Node
+  test runner. Minimum coverage is 75% of lines, 88% of branches and 82% of
+  functions. The CLI and live upstream downloads have separate checks.
+- `npm run test:performance` measures wall time and process peak RSS for the
+  embedded clips (10 s, 256 MiB) and a sparse 2 GiB WAV (120 s, 512 MiB).
+  The large synthetic input is temporary. Timing excludes fixture generation.
+- `npm run test:large` uses prepared data offline (180 s, 512 MiB). Set
+  HYDRA_DATA_ROOT to a prepared checkout. Review the [terms](data/README.md)
+  before preparing each of mls-nl, mls-nl-3991, mls-nl-4626, dnd-long,
+  dnd-live and dnd-originals at 1.0.0. The test streams the half-hour WAVs,
+  loads shorter clips individually and verifies full MP3s without decoding them.
+- `npm run check:api` requires the full Git history and tags. It type-checks
+  both public entry points against the latest stable tag in the current major.
+  The initial 1.x baseline is commit 0e7a8d5. Add behavioral regression tests
+  for changes to timing, error handling or returned content.
+
+## Release a stable version
+
+Use a patch for compatible fixes, a minor for additive features and a major
+for incompatible contracts. Dataset versions are independent. For a new major,
+document migration steps and review the new baseline. Run the quality gates,
+update package.json and the lockfile together, and add notes under a
+`## X.Y.Z` heading in CHANGELOG.md. Use the exact main commit subject
+`Release vX.Y.Z` only when publication is intended.
+
+After the offline and package jobs pass, Actions checks the version, release
+notes and current main SHA. It creates a GitHub release at that commit with the
+npm tarball and SHA256SUMS for the tarball, catalog, source index and manifests.
+Existing tags are never replaced. There is no npm registry publication.
+Dependabot proposes weekly npm and Actions updates for review.

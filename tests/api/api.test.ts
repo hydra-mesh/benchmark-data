@@ -17,6 +17,7 @@ import { createHash } from "node:crypto";
 import { Ajv2020 } from "ajv/dist/2020.js";
 import {
   loadSpeech,
+  iterateSpeechBlocks,
   loadDataset,
   listDatasets,
   decode,
@@ -302,4 +303,30 @@ test("automatic source fetch, offline content cache, materialization and access 
   await prepareDataset(m.id, { ...opts, offline: true });
   assert.deepEqual(readFileSync(dest), payload);
   await validateDataset(m.id, opts);
+});
+
+test("block replay matches full PCM and checks each block after full verification", async (t) => {
+  const x = fixture();
+  t.after(x.clean);
+  const options = { root: x.root, limit: 1 };
+  const [clip] = await loadSpeech(options);
+  let n = 0;
+  for await (const frame of iterateSpeechBlocks("fleurs-smoke", options)) {
+    assert.equal(frame.epoch, clip.id);
+    assert.equal(frame.startSample, n);
+    assert.deepEqual(frame.pcm, clip.pcm.slice(n, n + frame.pcm.length));
+    n += frame.pcm.length;
+  }
+  assert.equal(n, clip.pcm.length);
+  const stream = iterateSpeechBlocks("fleurs-smoke", options);
+  await stream.next();
+  const path = join(x.folder, x.manifest.cases[0].inputs[0].path);
+  const b = readFileSync(path);
+  b[44 + 131072] ^= 1;
+  writeFileSync(path, b);
+  await assert.rejects(stream.next(), /Integrity/);
+  await assert.rejects(
+    iterateSpeechBlocks("fleurs-smoke", options).next(),
+    /Integrity/,
+  );
 });

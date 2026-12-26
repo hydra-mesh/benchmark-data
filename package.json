@@ -46,7 +46,11 @@
     "test:browser": "node tests/browser/smoke.ts",
     "typecheck": "tsc -p tests",
     "test:consumer": "publint --strict && node tests/package/consumer.ts",
-    "check": "prettier --check src/**/*.ts src/*.ts tests scripts examples/*.ts && node scripts/check.ts && git diff --exit-code HEAD -- dist"
+    "check": "prettier --check src/**/*.ts src/*.ts tests scripts examples/*.ts && node scripts/check.ts && git diff --exit-code HEAD -- dist",
+    "test:coverage": "node --experimental-test-coverage --test-coverage-include=\"dist/**/*.js\" --test-coverage-lines=75 --test-coverage-branches=88 --test-coverage-functions=82 --test \"tests/**/*.test.ts\"",
+    "test:performance": "node tests/performance/stream.ts && node tests/performance/sparse.ts",
+    "test:large": "node tests/performance/stream.ts --large",
+    "check:api": "node scripts/compatibility.ts"
   },
   "dependencies": {
     "@wasm-audio-decoders/flac": "0.2.12",
