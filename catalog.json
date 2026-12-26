@@ -150,6 +150,11 @@
       "id": "dnd-long",
       "version": "1.0.0",
       "manifest": "data/dnd-long/1.0.0/manifest.json"
+    },
+    {
+      "id": "dnd-originals",
+      "version": "1.0.0",
+      "manifest": "data/dnd-originals/1.0.0/manifest.json"
     }
   ]
 }

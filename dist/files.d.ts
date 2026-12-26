@@ -11,3 +11,5 @@ export interface ByteRange {
     sourceBytes: number;
 }
 export declare function download(url: string, sha: string, o: Options, range?: ByteRange): Promise<string>;
+/** Verify a local large file without allocating a second copy in memory. */
+export declare function verifiedPath(root: string, path: string, f: FileInfo, signal?: AbortSignal): Promise<string | undefined>;

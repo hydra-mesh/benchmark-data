@@ -150,3 +150,18 @@ export async function download(url, sha, o, range) {
     }
     throw lastError;
 }
+/** Verify a local large file without allocating a second copy in memory. */
+export async function verifiedPath(root, path, f, signal) {
+    let full;
+    try {
+        full = await contained(root, path);
+    }
+    catch (e) {
+        if (missing(e))
+            return undefined;
+        throw e;
+    }
+    check((await lstat(full)).size === f.bytes &&
+        (await digest(full, signal)) === f.sha256, "Integrity failure: " + path);
+    return full;
+}

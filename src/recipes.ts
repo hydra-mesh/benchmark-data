@@ -26,6 +26,7 @@ interface Sources {
     string,
     import("./files.js").ByteRange & { url: string; sha: string }
   >;
+  "dnd-originals": Record<string, { url: string; sha: string }>;
   "crd3-sessions": Record<string, string>;
   "fleurs-smoke": Selection;
   "fleurs-paired": Selection;
@@ -444,6 +445,14 @@ export async function render(
         results.push({ inputs: [b] });
         break;
       }
+      case "dnd-originals": {
+        results.push({
+          inputs: [
+            await readFile(await originalPath(c, o), { signal: o.signal }),
+          ],
+        });
+        break;
+      }
       case "dnd-long":
       case "dnd-live": {
         const spec = s["dnd-live"][c.id];
@@ -492,4 +501,13 @@ export async function render(
     }
   }
   return results;
+}
+
+export async function originalPath(c: Case, o: Options) {
+  const sources: Sources = JSON.parse(
+    decode(await reader(packageRoot)("sources.json")),
+  );
+  const spec = sources["dnd-originals"][c.id];
+  check(spec && spec.sha === c.inputs[0].sha256, "Unknown session recording");
+  return download(spec.url, spec.sha, o);
 }

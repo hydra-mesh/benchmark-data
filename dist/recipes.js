@@ -301,6 +301,14 @@ export async function render(id, cases, o, parent, version) {
                 results.push({ inputs: [b] });
                 break;
             }
+            case "dnd-originals": {
+                results.push({
+                    inputs: [
+                        await readFile(await originalPath(c, o), { signal: o.signal }),
+                    ],
+                });
+                break;
+            }
             case "dnd-long":
             case "dnd-live": {
                 const spec = s["dnd-live"][c.id];
@@ -343,4 +351,10 @@ export async function render(id, cases, o, parent, version) {
         }
     }
     return results;
+}
+export async function originalPath(c, o) {
+    const sources = JSON.parse(decode(await reader(packageRoot)("sources.json")));
+    const spec = sources["dnd-originals"][c.id];
+    check(spec && spec.sha === c.inputs[0].sha256, "Unknown session recording");
+    return download(spec.url, spec.sha, o);
 }

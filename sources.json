@@ -1090,5 +1090,35 @@
       "sourceBytes": 231813164,
       "sha": "667e1ec15dd2a17c332e4befb4064c01d68be31ed83ff7acbd71fde2ddab0d8a"
     }
+  },
+  "dnd-originals": {
+    "keep2": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part2/DnD4e_part2.mp3",
+      "sha": "42b76c162aa75c15fbfabb1d5cea57504fe2733203648e94a70c03f0b03a3adc"
+    },
+    "keep3": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part3/DnD4e_part3.mp3",
+      "sha": "81f03dbad51f562f6aa1d57d69c7092519320750bfbe0b5d83437c57bf1e8a70"
+    },
+    "keep4": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part4/DnD4e_part4.mp3",
+      "sha": "7220c07b4f054877e949a7ac84173a0ca5c76a05e49a6c44fc27809237ed4ac5"
+    },
+    "keep5": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part5/DnD4e_part5.mp3",
+      "sha": "6599a2c21626ff5ff13cdc11d4ddf2591a01d0a2ac48ce43ff95ebb0d84ea476"
+    },
+    "keep6": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part6/DnD4e_part6.mp3",
+      "sha": "82809a1d7c0b42fef209b95d7a36769f98af5289e326188c79f91655f4e2b999"
+    },
+    "monday": {
+      "url": "https://archive.org/download/cyberninja20xxMondaynightD_D/DnDgoblinroom.mp3",
+      "sha": "378ce691a8b43a10b687799b088b249b4e09fffbabb0450bf6ba4ce245021c36"
+    },
+    "tko": {
+      "url": "https://archive.org/download/tkodnd3/MyRecording3.mp3",
+      "sha": "bbf259eb157aeee2e5d3a74186fdbc7577c3d957c82fa2d6d150320dced1df07"
+    }
   }
 }

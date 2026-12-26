@@ -19,7 +19,7 @@ async function resolveCases(records, r, cases, o, mode) {
                 await verify(f, b);
             else if (mode === "validate" || (!m.external && mode === "load"))
                 throw Error("Missing file: " + path);
-            else if (mode !== "rebuild" && !localOnly) {
+            else if (mode !== "rebuild" && !localOnly && m.id !== "dnd-originals") {
                 b = await existing(cacheRoot(o), cached(f), o.signal);
                 if (b)
                     await verify(f, b);
@@ -62,7 +62,7 @@ async function resolveCases(records, r, cases, o, mode) {
                 const b = output[j];
                 await verify(f, b);
                 paths.set(prefix + f.path, b);
-                if (mode === "load" && !localOnly)
+                if (mode === "load" && !localOnly && m.id !== "dnd-originals")
                     await store(cacheRoot(o), cached(f), f, b);
             }
         }
@@ -139,3 +139,13 @@ export async function loadWords(language, options = {}) {
     return list;
 }
 export { addNoise, renderTable, diceRoll, seats, microphones, tabletop, schedule, variants, } from "./table.js";
+/** Verified, read-only path to a full MP3. The cached path need not have an extension. */
+export async function recordingPath(caseId, options = {}) {
+    const { record, cases: [c], } = select(await records(options), "dnd-originals", { ...options, caseId });
+    const { verifiedPath } = await import("./files.js");
+    const local = await verifiedPath(options.root ?? packageRoot, record.prefix + c.inputs[0].path, c.inputs[0], options.signal);
+    if (local)
+        return local;
+    const { originalPath } = await import("./recipes.js");
+    return originalPath(c, options);
+}

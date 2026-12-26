@@ -2,6 +2,8 @@
 
 ## Opnamen en transcripties van speelsessies
 
+De [zeven volledige MP3’s](../data/dnd-originals/1.0.0/manifest.json) zijn gecontroleerd tegen de archiefmetadata en per bestand op SHA-256 vastgelegd. Alle 75 bereiken zijn ook tegen de volledige bronbestanden gecontroleerd. De duur komt uit ffprobe.
+
 De [collectie](../README.md#echte-dd-sessies) bevat twee selecties van zeven
 openbare opnamen. Internet Archive leverde MP3-bereiken voor alle zeven.
 De [korte](../data/dnd-live/1.0.0/manifest.json) en [lange](../data/dnd-long/1.0.0/manifest.json)

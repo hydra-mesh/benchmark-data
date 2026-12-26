@@ -97,7 +97,7 @@ De browsermodule bevat geen Node-imports. De download- en schrijf-API voor brona
 [Brondigests](sources.json) · [Gebruik en herkomst](#contract-en-herkomst)
 
 Elke rij zonder versienummer heeft versie `1.0.0`. De omvang telt de uitgepakte invoer en referenties in bytes.
-Er zijn 63 gevallen in Git en 376 lokaal voor te bereiden. Een venster, de losse delen en de
+Er zijn 63 gevallen in Git en 383 lokaal voor te bereiden. Een venster, de losse delen en de
 volumevariant tellen afzonderlijk. Dit zijn geen onafhankelijke steekproeven.
 
 | Dataset | Gevallen | Bytes | Beschikbaarheid en inhoud |
@@ -129,6 +129,7 @@ volumevariant tellen afzonderlijk. Dit zijn geen onafhankelijke steekproeven.
 | [tabletop-variants](data/tabletop-variants/1.0.0/manifest.json) |5|3200496|Offline generatie · controlecondities |
 | [tabletop-notes](data/tabletop-notes/1.0.0/manifest.json) |8|1340|Git · spelfeiten uit tekst |
 | [fleurs-room](data/fleurs-room/1.0.0/manifest.json) |4|9258318|Offline generatie · langere NL- en EN-fragmenten |
+| [dnd-originals](data/dnd-originals/1.0.0/manifest.json) |7|1931888622|Download · volledige MP3-opnamen |
 | [dnd-live](data/dnd-live/1.0.0/manifest.json) |70|268803080|Download · echte speelsessies, korte fragmenten |
 | [dnd-long](data/dnd-long/1.0.0/manifest.json) |5|288000220|Download · echte speelsessies, duurtest |
 | [crd3-sessions](data/crd3-sessions/1.0.0/manifest.json) |159|43703458|Download · gespreksbeurten met sprekerlabels |
@@ -173,7 +174,7 @@ de uitsnede. De [decoder](src/actual-play.ts) slaat de eerste gedecodeerde secon
 over voor de MP3-buffer, filtert en hersampelt mono van 44,1 naar 16 kHz zonder
 volumenormalisatie. Sample nul is lokaal aan de uitsnede. Alle fragmenten uit
 dezelfde opnamen blijven in tuning. Korte en lange uitsneden kunnen overlappen.
-Bij volledige voorbereiding kost de audio ongeveer 314 MB download en 557 MB WAV.
+Bij volledige voorbereiding kosten de uitsneden ongeveer 314 MB download en 557 MB WAV.
 Vooral lange MP3's vragen tijdens het decoderen extra werkgeheugen.
 
 `crd3-sessions` levert alle 159 opgeschoonde afleveringen van [CRD3](https://github.com/RevanthRameshkumar/CRD3/tree/7fd4515eea411f0f9c5d0a03a8b6b8b2da464e81).
@@ -194,6 +195,31 @@ HYDRA_CASE=C1E001 npm run data -- crd3-sessions 1.0.0
 Laat `HYDRA_CASE` weg voor de volledige dataset. De integratierunner die een
 heel manifest verifieert heeft alle gevallen nodig. De [Nederlandstalige
 podcastindex](inventory/podcasts-nl.json) geeft afzonderlijke vindplaatsen.
+
+### Volledige opnamen
+
+Voor een duurtest van één tot ruim zeven uur geeft Node een geverifieerd pad naar
+de **originele MP3**. Deze functie controleert een voorbereid lokaal bestand of haalt
+alleen de gekozen opname op en controleert de download in de cache. De bestandsnaam
+in de cache is de hash. Behandel het bestand als alleen-lezen.
+
+```ts
+import { recordingPath } from '@hydra-mesh/benchmark-data'
+import { createReadStream } from 'node:fs'
+
+const path = await recordingPath('monday')
+const mp3 = createReadStream(path)
+```
+
+Kies `monday` (62 MB), `keep2` t/m `keep6` of `tko`. De taak `session-recording`
+bewaart de originele 44,1 kHz mono MP3 zonder hercodering. Gebruik een MP3-decoder
+voor de stream. Met `HYDRA_CASE=monday npm run data -- dnd-originals 1.0.0`
+zet je een bestand naast het manifest voor een lokale browserproef.
+`loadDataset('dnd-originals', { caseId: 'monday' })` levert de gecodeerde bytes
+in `inputs[0]`. Deze route houdt de geselecteerde bestanden in het geheugen.
+De integratierunner voor 16 kHz PCM gebruikt `dnd-live` of `dnd-long`.
+Alle 75 uitsneden komen uit deze zeven bronbestanden en tellen dus mee binnen
+de circa 30 uur spel. De licenties en credits staan in de tabel hierboven.
 
 ## Een speeltafel testen
 

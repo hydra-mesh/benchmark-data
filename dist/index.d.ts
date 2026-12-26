@@ -26,3 +26,5 @@ export declare function validateCollection(options?: Pick<Options, "root" | "sig
 export declare function loadWords(language: "nl" | "en", options?: Options): Promise<string[]>;
 export { addNoise, renderTable, diceRoll, seats, microphones, tabletop, schedule, variants, } from "./table.js";
 export type { TableSource, Position, Variant } from "./table.js";
+/** Verified, read-only path to a full MP3. The cached path need not have an extension. */
+export declare function recordingPath(caseId: string, options?: Options): Promise<string>;

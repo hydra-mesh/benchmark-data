@@ -74,3 +74,50 @@ test("dialogue preserves individual turns and treats instructions as plain text"
   });
   assert.throws(() => transcript(Buffer.from('{"TURNS":[]}')));
 });
+
+test("originals use verified local files, reject unknown ids and never cross splits", async () => {
+  const { recordingPath } = await import("@hydra-mesh/benchmark-data");
+  const manifest = (id: string) =>
+    JSON.parse(readFileSync("data/" + id + "/1.0.0/manifest.json", "utf8"));
+  const originals = manifest("dnd-originals").cases;
+  assert.equal(originals.length, 7);
+  for (const c of [
+    ...manifest("dnd-live").cases,
+    ...manifest("dnd-long").cases,
+  ]) {
+    const source = originals.find(
+      (s: { recordingId: string }) => s.recordingId === c.recordingId,
+    );
+    assert.equal(c.split, source.split);
+    assert.equal(c.source, source.source);
+    assert.ok(
+      c.sourceRange.start + c.sourceRange.bytes <= source.inputs[0].bytes,
+    );
+  }
+  await assert.rejects(
+    recordingPath("../monday", { offline: true }),
+    /No matching cases/,
+  );
+  const root = mkdtempSync(join(tmpdir(), "hydra-mp3-"));
+  try {
+    const { verifiedPath } = await import("../dist/files.js");
+    const { writeFileSync } = await import("node:fs");
+    writeFileSync(join(root, "audio.mp3"), "abc");
+    const file = {
+      path: "audio.mp3",
+      sha256: createHash("sha256").update("abc").digest("hex"),
+      bytes: 3,
+    };
+    assert.equal(
+      await verifiedPath(root, file.path, file),
+      join(root, file.path),
+    );
+    writeFileSync(join(root, file.path), "def");
+    await assert.rejects(
+      verifiedPath(root, file.path, file),
+      /Integrity failure/,
+    );
+  } finally {
+    rmSync(root, { recursive: true, force: true });
+  }
+});

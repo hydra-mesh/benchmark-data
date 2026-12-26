@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 1,
+  "id": "dnd-originals",
+  "version": "1.0.0",
+  "task": "session-recording",
+  "external": true,
+  "simulation": false,
+  "source": "https://archive.org/",
+  "attribution": "UAB Anime, cyberninja20xx, Team Klockwerk Orange via Internet Archive",
+  "license": "CC-BY-2.5 (keep, monday) and CC0-1.0 (tko), see cases",
+  "revision": "SHA-256 per complete source MP3",
+  "transformation": "None",
+  "cases": [
+    {
+      "id": "keep2",
+      "language": "en",
+      "split": "tuning",
+      "recordingId": "UABAnimeKeepontheShadowfell-part2",
+      "origins": [
+        "UABAnimeKeepontheShadowfell-part2"
+      ],
+      "source": "https://archive.org/download/UABAnimeKeepontheShadowfell-part2/DnD4e_part2.mp3",
+      "attribution": "UAB Anime",
+      "license": "https://creativecommons.org/licenses/by/2.5/",
+      "sourceSha1": "ad87bed0a1fc5179c782ebf7f7d86d12e8195092",
+      "sourceBitrate": 128000,
+      "sourceSampleRateHz": 44100,
+      "sourceChannels": 1,
+      "durationSeconds": 26404.239812,
+      "inputs": [
+        {
+          "path": "keep2.mp3",
+          "sha256": "42b76c162aa75c15fbfabb1d5cea57504fe2733203648e94a70c03f0b03a3adc",
+          "bytes": 422469885
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "keep3",
+      "language": "en",
+      "split": "tuning",
+      "recordingId": "UABAnimeKeepontheShadowfell-part3",
+      "origins": [
+        "UABAnimeKeepontheShadowfell-part3"
+      ],
+      "source": "https://archive.org/download/UABAnimeKeepontheShadowfell-part3/DnD4e_part3.mp3",
+      "attribution": "UAB Anime",
+      "license": "https://creativecommons.org/licenses/by/2.5/",
+      "sourceSha1": "ca5204982a39c128ddd803f4fada525b75abfe0d",
+      "sourceBitrate": 128000,
+      "sourceSampleRateHz": 44100,
+      "sourceChannels": 1,
+      "durationSeconds": 23489.332188,
+      "inputs": [
+        {
+          "path": "keep3.mp3",
+          "sha256": "81f03dbad51f562f6aa1d57d69c7092519320750bfbe0b5d83437c57bf1e8a70",
+          "bytes": 375829446
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "keep4",
+      "language": "en",
+      "split": "tuning",
+      "recordingId": "UABAnimeKeepontheShadowfell-part4",
+      "origins": [
+        "UABAnimeKeepontheShadowfell-part4"
+      ],
+      "source": "https://archive.org/download/UABAnimeKeepontheShadowfell-part4/DnD4e_part4.mp3",
+      "attribution": "UAB Anime",
+      "license": "https://creativecommons.org/licenses/by/2.5/",
+      "sourceSha1": "edd4ced1aba73417f358f0410b45664e40a10889",
+      "sourceBitrate": 128000,
+      "sourceSampleRateHz": 44100,
+      "sourceChannels": 1,
+      "durationSeconds": 13731.769625,
+      "inputs": [
+        {
+          "path": "keep4.mp3",
+          "sha256": "7220c07b4f054877e949a7ac84173a0ca5c76a05e49a6c44fc27809237ed4ac5",
+          "bytes": 219712410
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "keep5",
+      "language": "en",
+      "split": "tuning",
+      "recordingId": "UABAnimeKeepontheShadowfell-part5",
+      "origins": [
+        "UABAnimeKeepontheShadowfell-part5"
+      ],
+      "source": "https://archive.org/download/UABAnimeKeepontheShadowfell-part5/DnD4e_part5.mp3",
+      "attribution": "UAB Anime",
+      "license": "https://creativecommons.org/licenses/by/2.5/",
+      "sourceSha1": "1594817a9ee3128bd1b489e61ed7d3f939abfe4b",
+      "sourceBitrate": 128000,
+      "sourceSampleRateHz": 44100,
+      "sourceChannels": 1,
+      "durationSeconds": 18082.30675,
+      "inputs": [
+        {
+          "path": "keep5.mp3",
+          "sha256": "6599a2c21626ff5ff13cdc11d4ddf2591a01d0a2ac48ce43ff95ebb0d84ea476",
+          "bytes": 289321004
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "keep6",
+      "language": "en",
+      "split": "tuning",
+      "recordingId": "UABAnimeKeepontheShadowfell-part6",
+      "origins": [
+        "UABAnimeKeepontheShadowfell-part6"
+      ],
+      "source": "https://archive.org/download/UABAnimeKeepontheShadowfell-part6/DnD4e_part6.mp3",
+      "attribution": "UAB Anime",
+      "license": "https://creativecommons.org/licenses/by/2.5/",
+      "sourceSha1": "734c46d9c308410f55798317b100b1dd0302dca1",
+      "sourceBitrate": 128000,
+      "sourceSampleRateHz": 44100,
+      "sourceChannels": 1,
+      "durationSeconds": 14488.06675,
+      "inputs": [
+        {
+          "path": "keep6.mp3",
+          "sha256": "82809a1d7c0b42fef209b95d7a36769f98af5289e326188c79f91655f4e2b999",
+          "bytes": 231813164
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "monday",
+      "language": "en",
+      "split": "tuning",
+      "recordingId": "cyberninja20xxMondaynightD_D",
+      "origins": [
+        "cyberninja20xxMondaynightD_D"
+      ],
+      "source": "https://archive.org/download/cyberninja20xxMondaynightD_D/DnDgoblinroom.mp3",
+      "attribution": "cyberninja20xx",
+      "license": "https://creativecommons.org/licenses/by/2.5/",
+      "sourceSha1": "c964e51352ce539fcedfdd2e4a43a3c3f492fe49",
+      "sourceBitrate": 128000,
+      "sourceSampleRateHz": 44100,
+      "sourceChannels": 1,
+      "durationSeconds": 3879.183625,
+      "inputs": [
+        {
+          "path": "monday.mp3",
+          "sha256": "378ce691a8b43a10b687799b088b249b4e09fffbabb0450bf6ba4ce245021c36",
+          "bytes": 62066990
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "tko",
+      "language": "en",
+      "split": "tuning",
+      "recordingId": "tkodnd3",
+      "origins": [
+        "tkodnd3"
+      ],
+      "source": "https://archive.org/download/tkodnd3/MyRecording3.mp3",
+      "attribution": "Team Klockwerk Orange",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceSha1": "05263cc79d6949dd6f8c0a4958e0c9cb39539d0b",
+      "sourceBitrate": 320000,
+      "sourceSampleRateHz": 44100,
+      "sourceChannels": 1,
+      "durationSeconds": 8266.893075,
+      "inputs": [
+        {
+          "path": "tko.mp3",
+          "sha256": "bbf259eb157aeee2e5d3a74186fdbc7577c3d957c82fa2d6d150320dced1df07",
+          "bytes": 330675723
+        }
+      ],
+      "reference": null
+    }
+  ]
+}
