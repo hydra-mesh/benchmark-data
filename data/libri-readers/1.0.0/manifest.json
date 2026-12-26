@@ -1,0 +1,986 @@
+{
+  "schemaVersion": 1,
+  "id": "libri-readers",
+  "version": "1.0.0",
+  "task": "speech-transcription",
+  "cases": [
+    {
+      "id": "1272-135031-0006",
+      "inputs": [
+        {
+          "path": "1272-135031-0006-0.wav",
+          "sha256": "c8fb7623ba9230c658833581f9e2fcdbbcea3a10738ad21066205a0bf40bfc5f",
+          "bytes": 130924,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 65440,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "1272-135031-0006.ref.txt",
+        "sha256": "cec64d4fba4eb13f5b1800fb208fd024f31c3194be80dd09537eb0fd8e5c69c5",
+        "bytes": 65
+      },
+      "split": "tuning",
+      "language": "en",
+      "speaker": "1272",
+      "sourceSha256": "65ae3678b861333fb9ba2e5d7db9a0f77fe58ad89d4480872eeb62d22e894dd3",
+      "origins": [
+        "libri-readers-1272-135031-0006"
+      ]
+    },
+    {
+      "id": "1462-170138-0000",
+      "inputs": [
+        {
+          "path": "1462-170138-0000-0.wav",
+          "sha256": "ba4ee8747cef66c2b7c4dd24ca07fba1a1fa0b2303719084f94345b5defb4861",
+          "bytes": 465644,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 232800,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "1462-170138-0000.ref.txt",
+        "sha256": "2f4255adacf983bdb17dad6a818411ed34e59f8f2f15dea4db85d746c6f1bb5a",
+        "bytes": 173
+      },
+      "split": "tuning",
+      "language": "en",
+      "speaker": "1462",
+      "sourceSha256": "0db52d84970679037bc6c95364086159db5f051e3ba14d723efb7000facf23b5",
+      "origins": [
+        "libri-readers-1462-170138-0000"
+      ]
+    },
+    {
+      "id": "1462-170138-0012",
+      "inputs": [
+        {
+          "path": "1462-170138-0012-0.wav",
+          "sha256": "d3fafb4d93cdb2f09240d69247c59958e74eab67da4677b6e9254624cc3dc5e1",
+          "bytes": 123564,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 61760,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "1462-170138-0012.ref.txt",
+        "sha256": "db06db0b4296a9fa36d06aa3d0c03634c4aee80a244754c076ead8411db98bcf",
+        "bytes": 53
+      },
+      "split": "tuning",
+      "language": "en",
+      "speaker": "1462",
+      "sourceSha256": "80bdb1b721d75065d841e1fd0c0007b7ad4af688a2fe80648e7f8c8a6e14cc9e",
+      "origins": [
+        "libri-readers-1462-170138-0012"
+      ]
+    },
+    {
+      "id": "1673-143396-0000",
+      "inputs": [
+        {
+          "path": "1673-143396-0000-0.wav",
+          "sha256": "d6caba430847ce6cb23e678b80dbd9b2255507bea0e6b0a20dedd18ed4415c2f",
+          "bytes": 469644,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 234800,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "1673-143396-0000.ref.txt",
+        "sha256": "846a57167b83e4838ef4a23dfd40845de426dccd207aae17214cb6692839414d",
+        "bytes": 237
+      },
+      "split": "tuning",
+      "language": "en",
+      "speaker": "1673",
+      "sourceSha256": "3e04afe2f2ce5cb949db8dfb3750eb758c2ea7ce30cd318df2e80c883d620b3c",
+      "origins": [
+        "libri-readers-1673-143396-0000"
+      ]
+    },
+    {
+      "id": "1673-143397-0009",
+      "inputs": [
+        {
+          "path": "1673-143397-0009-0.wav",
+          "sha256": "c303a8788e4e4169cca4daf03df5e5d50e23c8bcec040ef279f53bf1c070e775",
+          "bytes": 115244,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 57600,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "1673-143397-0009.ref.txt",
+        "sha256": "990a76ae8bdfab12f7824cdab6b657166eb423b30a1fc4b571c72b02e7ed7209",
+        "bytes": 63
+      },
+      "split": "tuning",
+      "language": "en",
+      "speaker": "1673",
+      "sourceSha256": "43e88adcc1655c806d36e4e39abec00503120dc2b4dd9c3a06b5aa08734a8085",
+      "origins": [
+        "libri-readers-1673-143397-0009"
+      ]
+    },
+    {
+      "id": "174-168635-0002",
+      "inputs": [
+        {
+          "path": "174-168635-0002-0.wav",
+          "sha256": "50733bcfbd300b3ea2368686c5c6c269184d221ff4f78e23784e1fbea338e0d9",
+          "bytes": 507564,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 253760,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "174-168635-0002.ref.txt",
+        "sha256": "f63162e69c37761fd9b51e6efde143311887a2700e6f23a17689b4f6c629006d",
+        "bytes": 224
+      },
+      "split": "tuning",
+      "language": "en",
+      "speaker": "174",
+      "sourceSha256": "9c6364899ed0575aa99d76a8a1834b7b7405acb3abcb6a4e263ed5803a2e7db2",
+      "origins": [
+        "libri-readers-174-168635-0002"
+      ]
+    },
+    {
+      "id": "174-168635-0009",
+      "inputs": [
+        {
+          "path": "174-168635-0009-0.wav",
+          "sha256": "9883dc3766c3052740076c0e50bed8f42634c5be6398fc8403865a6e84c8d17f",
+          "bytes": 105004,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 52480,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "174-168635-0009.ref.txt",
+        "sha256": "58b9a90ce336f389bed22976175b1d0b47d1658f1214eb211c385c7fd8528182",
+        "bytes": 30
+      },
+      "split": "tuning",
+      "language": "en",
+      "speaker": "174",
+      "sourceSha256": "73c5a20297beff892149865d9c06b42c1df35e89250dd5c78d1319d32c9dcfc8",
+      "origins": [
+        "libri-readers-174-168635-0009"
+      ]
+    },
+    {
+      "id": "1919-142785-0000",
+      "inputs": [
+        {
+          "path": "1919-142785-0000-0.wav",
+          "sha256": "5ee4500b59e981faca5d894974dee7569b131e0f23e3d13c368bcc25112200ac",
+          "bytes": 85164,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 42560,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "1919-142785-0000.ref.txt",
+        "sha256": "6fdc6ae0826569d9723603b2c3cd9eb8f11e284e53a21e17b2ff8f46441b3ae8",
+        "bytes": 24
+      },
+      "split": "tuning",
+      "language": "en",
+      "speaker": "1919",
+      "sourceSha256": "b205f6505788f8923f549ada5a946f6eaf00a885547ee7edc293cebad2711e37",
+      "origins": [
+        "libri-readers-1919-142785-0000"
+      ]
+    },
+    {
+      "id": "1988-147956-0000",
+      "inputs": [
+        {
+          "path": "1988-147956-0000-0.wav",
+          "sha256": "afc03ae866ffac66b38fd99dfc5a83a7132ec03ff5bd8725df60c2b9c36cffa6",
+          "bytes": 478444,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 239200,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "1988-147956-0000.ref.txt",
+        "sha256": "d611e435a11e7bbe9a0d0b55404e987e3ea8d04dd871dc523461da1f5310ab83",
+        "bytes": 203
+      },
+      "split": "tuning",
+      "language": "en",
+      "speaker": "1988",
+      "sourceSha256": "dd619997014d3a6d45b909f1295c847e81942193ef85c7366c2dade42244f102",
+      "origins": [
+        "libri-readers-1988-147956-0000"
+      ]
+    },
+    {
+      "id": "1988-147956-0010",
+      "inputs": [
+        {
+          "path": "1988-147956-0010-0.wav",
+          "sha256": "cb91ed10f3d110041055acc022968396d7ae807d02300b92c3e884a8b6471721",
+          "bytes": 123404,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 61680,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "1988-147956-0010.ref.txt",
+        "sha256": "4a6ca259d69a4b09d0445010896bbd9a82606eb0208fb295f4debfcb60f22a2e",
+        "bytes": 55
+      },
+      "split": "tuning",
+      "language": "en",
+      "speaker": "1988",
+      "sourceSha256": "8ca49ed00c41441d028b44799c4884572b02f964f851c37885f4755f3679e49f",
+      "origins": [
+        "libri-readers-1988-147956-0010"
+      ]
+    },
+    {
+      "id": "1993-147149-0000",
+      "inputs": [
+        {
+          "path": "1993-147149-0000-0.wav",
+          "sha256": "56d518b1ba271363694fc237192d82b0bde1d391aade00c288571332975d977c",
+          "bytes": 214924,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 107440,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "1993-147149-0000.ref.txt",
+        "sha256": "2619abba07eebdc558c9723501e73729c628c0b8204552b17ecfbedf43a604db",
+        "bytes": 91
+      },
+      "split": "tuning",
+      "language": "en",
+      "speaker": "1993",
+      "sourceSha256": "bb557af288dd9ea04147b8655e274e0a31a981beab456e75bc53a6e138c5a43c",
+      "origins": [
+        "libri-readers-1993-147149-0000"
+      ]
+    },
+    {
+      "id": "2035-147961-0003",
+      "inputs": [
+        {
+          "path": "2035-147961-0003-0.wav",
+          "sha256": "450a504a564d205f12dd4e66c1b978827d6797a3b0c6c6f9a21fb884cd5c24a7",
+          "bytes": 86284,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 43120,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "2035-147961-0003.ref.txt",
+        "sha256": "5abcfa88d14232caae4773c30d972092c92f0f9336640baeb10e82f7ce77ee7b",
+        "bytes": 29
+      },
+      "split": "tuning",
+      "language": "en",
+      "speaker": "2035",
+      "sourceSha256": "ab93853fa914ccef96199e07b7cb85a09861b73b73c49eb2ec9b627b6c53d855",
+      "origins": [
+        "libri-readers-2035-147961-0003"
+      ]
+    },
+    {
+      "id": "2078-142845-0004",
+      "inputs": [
+        {
+          "path": "2078-142845-0004-0.wav",
+          "sha256": "63c33ec53f4a3f73cb9cd0e8254699caf5ee4515b51d1828a853fcd58b7c0d33",
+          "bytes": 741644,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 370800,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "2078-142845-0004.ref.txt",
+        "sha256": "d99b754bf12e54c38b0935cb7b6ec6461a80fc2690ac88e27d711150d5fa2d7a",
+        "bytes": 290
+      },
+      "split": "tuning",
+      "language": "en",
+      "speaker": "2078",
+      "sourceSha256": "1d10698cf36a82e8af35c54dabf685b44590976790bad8e838ef189fdbd69994",
+      "origins": [
+        "libri-readers-2078-142845-0004"
+      ]
+    },
+    {
+      "id": "2086-149220-0020",
+      "inputs": [
+        {
+          "path": "2086-149220-0020-0.wav",
+          "sha256": "b3d34c828f86956db34f0eb4ae4d31729af726208c33c1745b31935cf0ab6ff8",
+          "bytes": 93804,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 46880,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "2086-149220-0020.ref.txt",
+        "sha256": "7033e0b653117ea41ead4df8280984c9d47fa1b4beff0e77f3c7ae741ec7b5ee",
+        "bytes": 37
+      },
+      "split": "tuning",
+      "language": "en",
+      "speaker": "2086",
+      "sourceSha256": "3095154252a8f8160c0acb04a4c7a070ec1d263509235ced34dae0d308d96011",
+      "origins": [
+        "libri-readers-2086-149220-0020"
+      ]
+    },
+    {
+      "id": "2277-149874-0004",
+      "inputs": [
+        {
+          "path": "2277-149874-0004-0.wav",
+          "sha256": "19f9fbb3ec1732afcf394d3a5d27f2cd43845c7dce5bfdef96878b95713b33ed",
+          "bytes": 102924,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 51440,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "2277-149874-0004.ref.txt",
+        "sha256": "36594b6e4b13f6411258881abbf303a3201c0dae49456e53fbf74842c6b58f47",
+        "bytes": 50
+      },
+      "split": "tuning",
+      "language": "en",
+      "speaker": "2277",
+      "sourceSha256": "6c22cea2086c217bcabb60a86d1c396b170bd6caadf71e92cd1a2b94aa84a0c5",
+      "origins": [
+        "libri-readers-2277-149874-0004"
+      ]
+    },
+    {
+      "id": "2412-153947-0002",
+      "inputs": [
+        {
+          "path": "2412-153947-0002-0.wav",
+          "sha256": "25bb98ebf5f783cc83ba1cb60abcc823ef4bc27e789590c4559a97a23f13c9ce",
+          "bytes": 211084,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 105520,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "2412-153947-0002.ref.txt",
+        "sha256": "561c0e0391b871b41e306f4af062df255fe476b28092de553622e16634e7c50f",
+        "bytes": 101
+      },
+      "split": "tuning",
+      "language": "en",
+      "speaker": "2412",
+      "sourceSha256": "a2f3bab63a97de0797ed7b38cd22a5fefb8b230cf492aff0cdb910ba0a342827",
+      "origins": [
+        "libri-readers-2412-153947-0002"
+      ]
+    },
+    {
+      "id": "2428-83699-0000",
+      "inputs": [
+        {
+          "path": "2428-83699-0000-0.wav",
+          "sha256": "4c6257e104fe909a37f61da4d7957b6822a2ef916b733aba44fce7e96b3b9c2d",
+          "bytes": 425804,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 212880,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "2428-83699-0000.ref.txt",
+        "sha256": "0e9d2b47f46e4820e1c2fc709ae041a01fb3881bc113af857bd3b56af6d00aff",
+        "bytes": 216
+      },
+      "split": "tuning",
+      "language": "en",
+      "speaker": "2428",
+      "sourceSha256": "dbdfe7afcc75aa9229e7f888a060a909931215062aa7a87a3c2adccb6af35d2a",
+      "origins": [
+        "libri-readers-2428-83699-0000"
+      ]
+    },
+    {
+      "id": "251-118436-0001",
+      "inputs": [
+        {
+          "path": "251-118436-0001-0.wav",
+          "sha256": "1373df8563b050380e0d5d446a91916f9463aaeff098b306bba5bcdd93d94926",
+          "bytes": 119244,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 59600,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "251-118436-0001.ref.txt",
+        "sha256": "18357161ec4695a36eec209c5e9832d75092a931a053463cb5ff565a75ba6fcc",
+        "bytes": 37
+      },
+      "split": "tuning",
+      "language": "en",
+      "speaker": "251",
+      "sourceSha256": "3a179746f8333af93ef925b2108d53cbee8b12d5976e69bc633d1e6167b4e679",
+      "origins": [
+        "libri-readers-251-118436-0001"
+      ]
+    },
+    {
+      "id": "2803-154320-0002",
+      "inputs": [
+        {
+          "path": "2803-154320-0002-0.wav",
+          "sha256": "fa79a849ab66060cc2254e523548cfe5a5d3ed935b346833d5d5a042e1afec0b",
+          "bytes": 113004,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 56480,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "2803-154320-0002.ref.txt",
+        "sha256": "3da2d8416c608d8be124a3bf91cb379c2eb2e6a4831381013358cb8bd08aabcb",
+        "bytes": 42
+      },
+      "split": "tuning",
+      "language": "en",
+      "speaker": "2803",
+      "sourceSha256": "18b7cb1fb2b2e9c622ef11a93faa31cba576f061267a043382fe8cf462430131",
+      "origins": [
+        "libri-readers-2803-154320-0002"
+      ]
+    },
+    {
+      "id": "2902-9006-0000",
+      "inputs": [
+        {
+          "path": "2902-9006-0000-0.wav",
+          "sha256": "70a6e9c09459edc792d6d39ac198236d2c4f9adf68c18a4b93e5556840d2ab5f",
+          "bytes": 153644,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 76800,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "2902-9006-0000.ref.txt",
+        "sha256": "b778e817d567d99d9dfda4134eac7a2c7c0ac19f7dd865a1bdb6098a69a8b93b",
+        "bytes": 70
+      },
+      "split": "tuning",
+      "language": "en",
+      "speaker": "2902",
+      "sourceSha256": "649429153bb150bce8cc147b557d6a17cd9189fce47032279e4cc0f33596b8f5",
+      "origins": [
+        "libri-readers-2902-9006-0000"
+      ]
+    },
+    {
+      "id": "3000-15664-0000",
+      "inputs": [
+        {
+          "path": "3000-15664-0000-0.wav",
+          "sha256": "4b08b70f9cbb1b6dcce779ee28b7b3ae6401a87dd341401320ab367baf974315",
+          "bytes": 100204,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 50080,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "3000-15664-0000.ref.txt",
+        "sha256": "e2e6e7de7a4440d8bd41b5b23dfbbbb4d3db33f38c9950a75b2dac89bb8620c4",
+        "bytes": 33
+      },
+      "split": "tuning",
+      "language": "en",
+      "speaker": "3000",
+      "sourceSha256": "9eeff067c5e377fb25bae2ef4ddf19a36d9f6edab9b9fd39352039fe327b56f3",
+      "origins": [
+        "libri-readers-3000-15664-0000"
+      ]
+    },
+    {
+      "id": "3081-166546-0003",
+      "inputs": [
+        {
+          "path": "3081-166546-0003-0.wav",
+          "sha256": "77d60bcf84699849c19c2b52db310a16af104fb7279d3e5fff0406a4f55fadcb",
+          "bytes": 132044,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 66000,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "3081-166546-0003.ref.txt",
+        "sha256": "3021ba1df7f41447ed68249206ffdece88976d460eff55321bc3568b3d41d6d9",
+        "bytes": 53
+      },
+      "split": "tuning",
+      "language": "en",
+      "speaker": "3081",
+      "sourceSha256": "3a907f5ce5e15d010b05959f51beb61a0023bfe57968e5bb6ba7599929eacfc7",
+      "origins": [
+        "libri-readers-3081-166546-0003"
+      ]
+    },
+    {
+      "id": "3170-137482-0014",
+      "inputs": [
+        {
+          "path": "3170-137482-0014-0.wav",
+          "sha256": "ae7e70f2e9edf29384b5bcdc6863d848d8b88057b07a31dd7ce820006c55f613",
+          "bytes": 112684,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 56320,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "3170-137482-0014.ref.txt",
+        "sha256": "ad33a56bc995412e7b0551b80a79b2797baa6696612896897a2e559457ba972c",
+        "bytes": 44
+      },
+      "split": "tuning",
+      "language": "en",
+      "speaker": "3170",
+      "sourceSha256": "97feaf09c07529c8ae09e6a0c00ab506c2880108322fa37b3afa0a71acd621c7",
+      "origins": [
+        "libri-readers-3170-137482-0014"
+      ]
+    },
+    {
+      "id": "3536-23268-0010",
+      "inputs": [
+        {
+          "path": "3536-23268-0010-0.wav",
+          "sha256": "9cb021152f7554ca38aa1e97f08d9d2b93e01587829714fcdc05271f273a1b44",
+          "bytes": 125004,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 62480,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "3536-23268-0010.ref.txt",
+        "sha256": "f34faca0e202e0964059dbecd92f42b09033e43d372dfb5140ed2f29d4a3b654",
+        "bytes": 62
+      },
+      "split": "tuning",
+      "language": "en",
+      "speaker": "3536",
+      "sourceSha256": "b759576a37d686c3f7cff2633fed86ffc1f07745a291e1949dbe6afe318aed19",
+      "origins": [
+        "libri-readers-3536-23268-0010"
+      ]
+    },
+    {
+      "id": "3576-138058-0006",
+      "inputs": [
+        {
+          "path": "3576-138058-0006-0.wav",
+          "sha256": "00020fe65c214283bd5637fc540737b6331a2ebcbffabbd1197da4bde1d746a7",
+          "bytes": 126284,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 63120,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "3576-138058-0006.ref.txt",
+        "sha256": "d223c42cd0bf6c79c9322e25a774cc247f03e1a6d1f940a83307124c668d1f46",
+        "bytes": 37
+      },
+      "split": "tuning",
+      "language": "en",
+      "speaker": "3576",
+      "sourceSha256": "6663f09bd7199d47f7cd3aa32a47a95bdfa15aa9a83a33c262ae307efd6f1248",
+      "origins": [
+        "libri-readers-3576-138058-0006"
+      ]
+    },
+    {
+      "id": "3752-4943-0008",
+      "inputs": [
+        {
+          "path": "3752-4943-0008-0.wav",
+          "sha256": "56e59180b720393933138b8fa9425b5f63e0b9d7f94f4396cf24e6491ea323ef",
+          "bytes": 120364,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 60160,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "3752-4943-0008.ref.txt",
+        "sha256": "2e549a152694ab874d516147b411f1552a075401ff27d2fe0ec889547e7040f9",
+        "bytes": 50
+      },
+      "split": "tuning",
+      "language": "en",
+      "speaker": "3752",
+      "sourceSha256": "04fd28f2c4cdb055285de97a895235aff992fae14ee063e83b4a3fcf320b071b",
+      "origins": [
+        "libri-readers-3752-4943-0008"
+      ]
+    },
+    {
+      "id": "3853-163249-0056",
+      "inputs": [
+        {
+          "path": "3853-163249-0056-0.wav",
+          "sha256": "b8034a7962c8ff7545670e6eea5e07eeeab568bc388dacdf270760d835dfcfcd",
+          "bytes": 133004,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 66480,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "3853-163249-0056.ref.txt",
+        "sha256": "fc1c2cf58dc6284b615bbfa0d4c631d2a213f743566a21d1b758de2cacc7e206",
+        "bytes": 57
+      },
+      "split": "tuning",
+      "language": "en",
+      "speaker": "3853",
+      "sourceSha256": "29e0f4176ded88ba1c49feeaba915cccadf7fb5311a0b6998bf988e3d1167b4f",
+      "origins": [
+        "libri-readers-3853-163249-0056"
+      ]
+    },
+    {
+      "id": "5338-24615-0010",
+      "inputs": [
+        {
+          "path": "5338-24615-0010-0.wav",
+          "sha256": "a8767fd8384098cc20b9e053223a6cfe05e3154f8d620daddf59803177efc920",
+          "bytes": 124524,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 62240,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "5338-24615-0010.ref.txt",
+        "sha256": "c43d6d89587dcf2104929f112364bdba70d70238d50d9513945fbbbcacefd181",
+        "bytes": 61
+      },
+      "split": "tuning",
+      "language": "en",
+      "speaker": "5338",
+      "sourceSha256": "35c483d66da85ccae686dd50977babbf7fc688427564b6b42a22da50c12a6840",
+      "origins": [
+        "libri-readers-5338-24615-0010"
+      ]
+    },
+    {
+      "id": "5536-43359-0000",
+      "inputs": [
+        {
+          "path": "5536-43359-0000-0.wav",
+          "sha256": "0f2560ab83a5d329d09d56d1cf6cc291d980314ccd44fe396a14268c13374013",
+          "bytes": 107244,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 53600,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "5536-43359-0000.ref.txt",
+        "sha256": "dedcca1460ed55451ec4247e85529b011bc46868bc2e072a4de5e73cad0126ff",
+        "bytes": 54
+      },
+      "split": "tuning",
+      "language": "en",
+      "speaker": "5536",
+      "sourceSha256": "e4c6ac3210796945d20b516c3b02a2cf0716c157eeb9bcf671a8e83b85c1b475",
+      "origins": [
+        "libri-readers-5536-43359-0000"
+      ]
+    },
+    {
+      "id": "5694-64025-0004",
+      "inputs": [
+        {
+          "path": "5694-64025-0004-0.wav",
+          "sha256": "4d7865546fc610f1a702b3180d07a3d16d34af094768acb04a223fdddb809d48",
+          "bytes": 118284,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 59120,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "5694-64025-0004.ref.txt",
+        "sha256": "4e7820117229fe00b3f94e7547750d6f16704e02dd7f243abeb74dec88e34e11",
+        "bytes": 62
+      },
+      "split": "tuning",
+      "language": "en",
+      "speaker": "5694",
+      "sourceSha256": "c8e4a7ba20336dad1bbb3d1f0466030a4f908dee0e3a8b2336cfc5de3661ccbc",
+      "origins": [
+        "libri-readers-5694-64025-0004"
+      ]
+    },
+    {
+      "id": "5895-34615-0001",
+      "inputs": [
+        {
+          "path": "5895-34615-0001-0.wav",
+          "sha256": "2e3f5f56bde99208a214f3b5a1b57878b8da0b428cdde052c816a92861509cb2",
+          "bytes": 105804,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 52880,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "5895-34615-0001.ref.txt",
+        "sha256": "a13c3ebc8e163c90053473393cc1e7f15b08fe24755813c3aedf081e782b6dc7",
+        "bytes": 42
+      },
+      "split": "tuning",
+      "language": "en",
+      "speaker": "5895",
+      "sourceSha256": "170462d740ea3888dc53889052e1692efd03150ef65e7e12228a1c621063883d",
+      "origins": [
+        "libri-readers-5895-34615-0001"
+      ]
+    },
+    {
+      "id": "6241-61943-0001",
+      "inputs": [
+        {
+          "path": "6241-61943-0001-0.wav",
+          "sha256": "50a0d5a93293949047a1966a1c4f9dc7c9cd6269bd4efd973e27d198f262d57a",
+          "bytes": 103084,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 51520,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "6241-61943-0001.ref.txt",
+        "sha256": "d69493d9dcdd136e893e4e8a4dfe395e8977cc65d9356ad415a1b2e4fa345c3e",
+        "bytes": 54
+      },
+      "split": "tuning",
+      "language": "en",
+      "speaker": "6241",
+      "sourceSha256": "97125eb118a85d1d8ad8bddf41e82da62217b0926cedcc36e76332458d627cfe",
+      "origins": [
+        "libri-readers-6241-61943-0001"
+      ]
+    },
+    {
+      "id": "6295-244435-0019",
+      "inputs": [
+        {
+          "path": "6295-244435-0019-0.wav",
+          "sha256": "69f621ca298e25fa9cbb83e90a3056577f40e577c047cfc17d262893795a1742",
+          "bytes": 128524,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 64240,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "6295-244435-0019.ref.txt",
+        "sha256": "fbba1bbd56604e07f56f793bb30121aec0283cd96fda2f6834fb9b702e631aab",
+        "bytes": 53
+      },
+      "split": "tuning",
+      "language": "en",
+      "speaker": "6295",
+      "sourceSha256": "1951c1ed062a92e160bf151ae92d6a88f72dae2750a2cda08485c9d335fe76fc",
+      "origins": [
+        "libri-readers-6295-244435-0019"
+      ]
+    },
+    {
+      "id": "6313-66125-0002",
+      "inputs": [
+        {
+          "path": "6313-66125-0002-0.wav",
+          "sha256": "82514ad1457c4ae5a31f9688352b86cb7e7eec53a29077e9cad2d1ac859bbe89",
+          "bytes": 98444,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 49200,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "6313-66125-0002.ref.txt",
+        "sha256": "63314102f51e327f6efc13d43ee95f67226bee4066f2adcba16a9fbf991e8cd4",
+        "bytes": 41
+      },
+      "split": "tuning",
+      "language": "en",
+      "speaker": "6313",
+      "sourceSha256": "94ed0b0e5cc51d492b6206f21e4776843cf6d2bb8032acac40bfdaa01872f61c",
+      "origins": [
+        "libri-readers-6313-66125-0002"
+      ]
+    },
+    {
+      "id": "6319-275224-0007",
+      "inputs": [
+        {
+          "path": "6319-275224-0007-0.wav",
+          "sha256": "e2cb01bc61e8f4b1862631444807b0dc481470e15b9b6a7f29ed3956c7758e94",
+          "bytes": 88524,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 44240,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "6319-275224-0007.ref.txt",
+        "sha256": "9596304bfae3993fc8bcdcfe83f869317a7a4b9d667caf72be49d8a64a0aca8f",
+        "bytes": 27
+      },
+      "split": "tuning",
+      "language": "en",
+      "speaker": "6319",
+      "sourceSha256": "7f46a6e6e4ca6217c0bf9aeb89fcc85d509dbc5701ceb9f7ae5f224b75960414",
+      "origins": [
+        "libri-readers-6319-275224-0007"
+      ]
+    },
+    {
+      "id": "777-126732-0000",
+      "inputs": [
+        {
+          "path": "777-126732-0000-0.wav",
+          "sha256": "eb4e7619fb39c251a50477ec79e9a95afb4830a00b50e0187c3a8b35b3285622",
+          "bytes": 87724,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 43840,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "777-126732-0000.ref.txt",
+        "sha256": "7046ed2bd38a0e16b2f60dc66a8a53eb6d4feebaf80762d81a143e579dd39108",
+        "bytes": 34
+      },
+      "split": "tuning",
+      "language": "en",
+      "speaker": "777",
+      "sourceSha256": "6dfb2d28b03b4f6d0039a187545349cdec13afad0bf5ba734cc8e4c6c536ac4a",
+      "origins": [
+        "libri-readers-777-126732-0000"
+      ]
+    }
+  ],
+  "external": true,
+  "source": "https://www.openslr.org/resources/12/dev-clean.tar.gz",
+  "revision": "76f87d090650617fca0cac8f88b9416e0ebf80350acb97b343a85fa903728ab3",
+  "license": "CC-BY-4.0",
+  "attribution": "LibriSpeech, Vassil Panayotov et al., dev-clean. See SPEAKERS.TXT in source archive for reader credits.",
+  "previouslyUsed": true
+}

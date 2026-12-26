@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "room-pair",
+  "version": "1.0.0",
+  "task": "audio-fusion",
+  "cases": [
+    {
+      "id": "two-seats",
+      "inputs": [
+        {
+          "path": "two-seats-0.wav",
+          "sha256": "ff4320f9d9500b577b7404e2af7fc816030a74b2be097bdccb34fa571519ef54",
+          "bytes": 207468,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 103712,
+          "channels": 1,
+          "bits": 16
+        },
+        {
+          "path": "two-seats-1.wav",
+          "sha256": "7b3b808353fc12d4f2dbe8d876d299332d51e8335c23433b2756e914a1c21406",
+          "bytes": 207468,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 103712,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": null,
+      "split": "smoke",
+      "language": "nl",
+      "origins": [
+        "fleurs-10042455874761876908",
+        "fleurs-1004717084892689357"
+      ],
+      "speakers": [
+        "seat-A",
+        "seat-B"
+      ]
+    }
+  ],
+  "external": false,
+  "source": "https://huggingface.co/datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/",
+  "revision": "70bb2e84b976b7e960aa89f1c648e09c59f894dd",
+  "license": "CC-BY-4.0",
+  "attribution": "Google FLEURS, Conneau et al. (2022)",
+  "previouslyUsed": true,
+  "simulation": true
+}

@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "id": "device-arrays",
+  "version": "1.0.0",
+  "task": "device-arrays",
+  "cases": [
+    {
+      "id": "matrix-96",
+      "inputs": [
+        {
+          "path": "matrix-96-0.bin",
+          "sha256": "40b324f7662b8c28a1eed6294e85bc139cda33bea18864397ba0e2f2c64deb1c",
+          "bytes": 73728
+        },
+        {
+          "path": "matrix-96-1.bin",
+          "sha256": "fcd1dd752a8b5d276732cec401a4e0709466387e47418fc8368a54da1baad6c9",
+          "bytes": 73728
+        }
+      ],
+      "reference": null,
+      "split": "smoke",
+      "shape": [
+        96,
+        96
+      ],
+      "dtype": "float64-le",
+      "origins": [
+        "device-arrays-matrix-96"
+      ]
+    },
+    {
+      "id": "matrix-128",
+      "inputs": [
+        {
+          "path": "matrix-128-0.bin",
+          "sha256": "8b29bf24008c7648772cee34fd5939122b68af75e706c313dad289ccd0c8ba78",
+          "bytes": 131072
+        },
+        {
+          "path": "matrix-128-1.bin",
+          "sha256": "b930ed056a9e0a77924f81b00a74901b55a3b8b96b28dd88fea5ae949b5de3f0",
+          "bytes": 131072
+        }
+      ],
+      "reference": null,
+      "split": "smoke",
+      "shape": [
+        128,
+        128
+      ],
+      "dtype": "float64-le",
+      "origins": [
+        "device-arrays-matrix-128"
+      ]
+    },
+    {
+      "id": "affine",
+      "inputs": [
+        {
+          "path": "affine-0.bin",
+          "sha256": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+          "bytes": 16384
+        }
+      ],
+      "reference": null,
+      "split": "smoke",
+      "shape": [
+        4096
+      ],
+      "dtype": "uint32-le",
+      "origins": [
+        "device-arrays-affine"
+      ]
+    }
+  ],
+  "external": false,
+  "source": "https://github.com/hydra-mesh/device-profiler/blob/db0b7c611b1d6fe9c0fa213b931fc396cd3a56ed/research/probes.mjs",
+  "revision": "db0b7c611b1d6fe9c0fa213b931fc396cd3a56ed",
+  "license": "No grant for source code. Independently generated numeric data.",
+  "synthetic": true
+}

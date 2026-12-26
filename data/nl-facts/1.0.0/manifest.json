@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "id": "nl-facts",
+  "version": "1.0.0",
+  "task": "question-answering",
+  "cases": [
+    {
+      "id": "scene-0",
+      "inputs": [
+        {
+          "path": "scene-0-0.txt",
+          "sha256": "d51a6a9f90bc31f4025abbcdf039052c78bdafe4bf72b67638a866f51dc38670",
+          "bytes": 89
+        }
+      ],
+      "reference": {
+        "path": "scene-0.ref.txt",
+        "sha256": "aa85fedd700c8373c7d1535c2aea5731a0127d53e3b366a0d53d3ccd3c479466",
+        "bytes": 4
+      },
+      "split": "smoke",
+      "language": "nl",
+      "origins": [
+        "nl-facts-scene-0"
+      ]
+    },
+    {
+      "id": "scene-1",
+      "inputs": [
+        {
+          "path": "scene-1-0.txt",
+          "sha256": "fbde572261b508ef7d589c5c3aeae6bdc2434bde91d6f2716b1294898df8fe3b",
+          "bytes": 86
+        }
+      ],
+      "reference": {
+        "path": "scene-1.ref.txt",
+        "sha256": "ac2ded3baf1fa460ee13bbddd9664339d5a4fded46dd4a035de6f7397f2d16aa",
+        "bytes": 11
+      },
+      "split": "smoke",
+      "language": "nl",
+      "origins": [
+        "nl-facts-scene-1"
+      ]
+    },
+    {
+      "id": "scene-2",
+      "inputs": [
+        {
+          "path": "scene-2-0.txt",
+          "sha256": "c947dac229fc1878f087389ddb07413bd68e6ae1e87b4145d259ecc53d731e09",
+          "bytes": 79
+        }
+      ],
+      "reference": {
+        "path": "scene-2.ref.txt",
+        "sha256": "ab547757da37eb600011051fb0e9fe0c9ea49d220086a939c76369d29bfa1542",
+        "bytes": 3
+      },
+      "split": "smoke",
+      "language": "nl",
+      "origins": [
+        "nl-facts-scene-2"
+      ]
+    }
+  ],
+  "external": false,
+  "source": "sources.json",
+  "revision": "1.0.0",
+  "synthetic": true,
+  "license": "Original fixtures, no third-party content"
+}

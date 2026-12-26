@@ -1,1 +1,9 @@
 __pycache__/
+/data/fleurs-paired/1.0.0/*
+!/data/fleurs-paired/1.0.0/manifest.json
+/data/libri-readers/1.0.0/*
+!/data/libri-readers/1.0.0/manifest.json
+/data/esc-room/1.0.0/*
+!/data/esc-room/1.0.0/manifest.json
+/data/crd3-sizing/1.0.0/*
+!/data/crd3-sizing/1.0.0/manifest.json

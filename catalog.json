@@ -5,6 +5,56 @@
       "id": "fleurs-smoke",
       "version": "1.0.0",
       "manifest": "data/fleurs-smoke/1.0.0/manifest.json"
+    },
+    {
+      "id": "fleurs-paired",
+      "version": "1.0.0",
+      "manifest": "data/fleurs-paired/1.0.0/manifest.json"
+    },
+    {
+      "id": "fleurs-dutch",
+      "version": "1.0.0",
+      "manifest": "data/fleurs-dutch/1.0.0/manifest.json"
+    },
+    {
+      "id": "room-pair",
+      "version": "1.0.0",
+      "manifest": "data/room-pair/1.0.0/manifest.json"
+    },
+    {
+      "id": "libri-readers",
+      "version": "1.0.0",
+      "manifest": "data/libri-readers/1.0.0/manifest.json"
+    },
+    {
+      "id": "esc-room",
+      "version": "1.0.0",
+      "manifest": "data/esc-room/1.0.0/manifest.json"
+    },
+    {
+      "id": "crd3-sizing",
+      "version": "1.0.0",
+      "manifest": "data/crd3-sizing/1.0.0/manifest.json"
+    },
+    {
+      "id": "peer-frames",
+      "version": "1.0.0",
+      "manifest": "data/peer-frames/1.0.0/manifest.json"
+    },
+    {
+      "id": "device-arrays",
+      "version": "1.0.0",
+      "manifest": "data/device-arrays/1.0.0/manifest.json"
+    },
+    {
+      "id": "nl-facts",
+      "version": "1.0.0",
+      "manifest": "data/nl-facts/1.0.0/manifest.json"
+    },
+    {
+      "id": "silence",
+      "version": "1.0.0",
+      "manifest": "data/silence/1.0.0/manifest.json"
     }
   ]
 }

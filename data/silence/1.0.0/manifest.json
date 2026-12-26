@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "silence",
+  "version": "1.0.0",
+  "task": "speech-transcription",
+  "cases": [
+    {
+      "id": "zero-12s",
+      "inputs": [
+        {
+          "path": "zero-12s-0.wav",
+          "sha256": "6e49db6ecc812f32cb043fb3c02e4aea55329fa8df27724c5b4e2a76ed57c360",
+          "bytes": 384044,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 192000,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": null,
+      "split": "smoke",
+      "language": "nl",
+      "origins": [
+        "silence-zero-12s"
+      ]
+    }
+  ],
+  "external": false,
+  "source": "https://github.com/hydra-mesh/transcription/blob/a891f583470084638c1050cd9057136f9eeac2f9/research/quality/corpus.py",
+  "revision": "a891f583470084638c1050cd9057136f9eeac2f9",
+  "license": "No grant for source code. Independently generated numeric data.",
+  "synthetic": true
+}

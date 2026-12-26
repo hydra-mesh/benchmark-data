@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "fleurs-dutch",
+  "version": "1.0.0",
+  "task": "speech-transcription",
+  "cases": [
+    {
+      "id": "15041258906084442615",
+      "inputs": [
+        {
+          "path": "15041258906084442615-0.wav",
+          "sha256": "e300d3777bfd3cec7245680d4f44d319d0b1e95dbce18939742c130be3f79a2a",
+          "bytes": 117164,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 58560,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "15041258906084442615.ref.txt",
+        "sha256": "7cb217f26acadea4ecf13133c6d36ca49e2602c2f21c3b7dba8b00dd6f9bab00",
+        "bytes": 65
+      },
+      "split": "tuning",
+      "language": "nl",
+      "origins": [
+        "fleurs-15041258906084442615"
+      ],
+      "upstream": {
+        "locale": "nl_nl",
+        "partition": "dev",
+        "prompt": "1624",
+        "recording": "15041258906084442615",
+        "sourceSha256": "1c77632901ff3b297c26cc7d22cdd0c292d568e617d03f8a85676e4a2441c3d7",
+        "genderLabel": "MALE"
+      }
+    },
+    {
+      "id": "1524587398952942342",
+      "inputs": [
+        {
+          "path": "1524587398952942342-0.wav",
+          "sha256": "80920971e4125211e7bde06a81ccce40e9e3e3714e3612584317297d4d8eed92",
+          "bytes": 132524,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 66240,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "1524587398952942342.ref.txt",
+        "sha256": "b5961ecee9a2a28629a8bd9d4a601f83dfa75799be98c19a31b28c0c49c2aba0",
+        "bytes": 53
+      },
+      "split": "tuning",
+      "language": "nl",
+      "origins": [
+        "fleurs-1524587398952942342"
+      ],
+      "upstream": {
+        "locale": "nl_nl",
+        "partition": "dev",
+        "prompt": "1577",
+        "recording": "1524587398952942342",
+        "sourceSha256": "7ebe04ede6a54829474c2d2c1a7a180947e25f780e10cf68ba2db7c92c1f8698",
+        "genderLabel": "MALE"
+      }
+    }
+  ],
+  "external": false,
+  "source": "https://huggingface.co/datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/",
+  "revision": "70bb2e84b976b7e960aa89f1c648e09c59f894dd",
+  "license": "CC-BY-4.0",
+  "attribution": "Google FLEURS, Conneau et al. (2022)",
+  "previouslyUsed": true
+}

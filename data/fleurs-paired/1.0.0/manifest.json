@@ -1,0 +1,1900 @@
+{
+  "schemaVersion": 1,
+  "id": "fleurs-paired",
+  "version": "1.0.0",
+  "task": "speech-transcription",
+  "cases": [
+    {
+      "id": "10260784725589620600",
+      "inputs": [
+        {
+          "path": "10260784725589620600-0.wav",
+          "sha256": "07bbc24105adf22aa415b1efae69734042aefb7357e63500a155216140535b20",
+          "bytes": 261164,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 130560,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "10260784725589620600.ref.txt",
+        "sha256": "e0cf3d77fdf551a85b7dbcea1d2f5ca814a97de5643c0c44fa6b67f37ab77df7",
+        "bytes": 130
+      },
+      "split": "tuning",
+      "language": "nl",
+      "origins": [
+        "fleurs-10260784725589620600"
+      ],
+      "upstream": {
+        "locale": "nl_nl",
+        "partition": "test",
+        "prompt": "1943",
+        "recording": "10260784725589620600",
+        "sourceSha256": "b96cd6e922a8e8f3442d9c566bef628dfab519efb7927ed62f6209eef64d64f9",
+        "genderLabel": "MALE"
+      }
+    },
+    {
+      "id": "10434531962106328123",
+      "inputs": [
+        {
+          "path": "10434531962106328123-0.wav",
+          "sha256": "5b1c7a76d099237c480519431031c6b36d27f81a2c146db2d627d39ca436b8d1",
+          "bytes": 414764,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 207360,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "10434531962106328123.ref.txt",
+        "sha256": "cb338f8b6eea316569efaf565a393e7c69f2fb59175edaef5042fe356d2c4108",
+        "bytes": 128
+      },
+      "split": "tuning",
+      "language": "nl",
+      "origins": [
+        "fleurs-10434531962106328123"
+      ],
+      "upstream": {
+        "locale": "nl_nl",
+        "partition": "test",
+        "prompt": "1979",
+        "recording": "10434531962106328123",
+        "sourceSha256": "b268f38f19dd0a5bc75f9bce4f7b1d9f64e6bf77d874ed1df841ec64ed52f460",
+        "genderLabel": "MALE"
+      }
+    },
+    {
+      "id": "10609614574341295486",
+      "inputs": [
+        {
+          "path": "10609614574341295486-0.wav",
+          "sha256": "87d4666ec27897f2cf261c0b808d693a5d53aaa1e81e97961db32c69d86b5a39",
+          "bytes": 207404,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 103680,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "10609614574341295486.ref.txt",
+        "sha256": "0849645e7d7bd81984e9f4fc4ef850f483e64fc5c811084a0600dbae8707afd1",
+        "bytes": 113
+      },
+      "split": "tuning",
+      "language": "nl",
+      "origins": [
+        "fleurs-10609614574341295486"
+      ],
+      "upstream": {
+        "locale": "nl_nl",
+        "partition": "test",
+        "prompt": "1987",
+        "recording": "10609614574341295486",
+        "sourceSha256": "c84f1526ca526471fa28f3f5a31514820744a9f4164bda6eab029591717d19cf",
+        "genderLabel": "MALE"
+      }
+    },
+    {
+      "id": "11398947130799676754",
+      "inputs": [
+        {
+          "path": "11398947130799676754-0.wav",
+          "sha256": "01678adc6a0c8671dc44633a905e29690fbcd5f65ccde24e50955b6978ba5d22",
+          "bytes": 238124,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 119040,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "11398947130799676754.ref.txt",
+        "sha256": "2cb91697ee3495b2558ffd3fc4410846fe2d75e21b65fa3b5e88ca0f7d91e6eb",
+        "bytes": 130
+      },
+      "split": "tuning",
+      "language": "nl",
+      "origins": [
+        "fleurs-11398947130799676754"
+      ],
+      "upstream": {
+        "locale": "nl_nl",
+        "partition": "test",
+        "prompt": "1977",
+        "recording": "11398947130799676754",
+        "sourceSha256": "269a5e7108fbc38d142641992d8a2f324d599e7967b3a37d8b5f2cdb9c339c22",
+        "genderLabel": "MALE"
+      }
+    },
+    {
+      "id": "11925742001839621408",
+      "inputs": [
+        {
+          "path": "11925742001839621408-0.wav",
+          "sha256": "01e44c8b46fd38fc1a2b1186a4ca06d60052ef13d00c18397dfa6e6fbd4ac91b",
+          "bytes": 512684,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 256320,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "11925742001839621408.ref.txt",
+        "sha256": "58c2313027a65fb9b9ad9140c6045dba6cffb976754a2a3a5f9c5ffb84c88537",
+        "bytes": 281
+      },
+      "split": "tuning",
+      "language": "nl",
+      "origins": [
+        "fleurs-11925742001839621408"
+      ],
+      "upstream": {
+        "locale": "nl_nl",
+        "partition": "test",
+        "prompt": "1961",
+        "recording": "11925742001839621408",
+        "sourceSha256": "d92bf7dd6aa3b15be77e1f5ee0749bb41d3e322517c154d6eadee49e9f229b85",
+        "genderLabel": "MALE"
+      }
+    },
+    {
+      "id": "13967055926580380737",
+      "inputs": [
+        {
+          "path": "13967055926580380737-0.wav",
+          "sha256": "ae99b4ac6f387e8a52e2aabba595645df9b437aa508ade4e8dccd1aad54d64e3",
+          "bytes": 326444,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 163200,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "13967055926580380737.ref.txt",
+        "sha256": "ada52b64ccd46d7eb414f8dabbf1b3b49c1149f254ea61037852b218de45af12",
+        "bytes": 130
+      },
+      "split": "tuning",
+      "language": "nl",
+      "origins": [
+        "fleurs-13967055926580380737"
+      ],
+      "upstream": {
+        "locale": "nl_nl",
+        "partition": "test",
+        "prompt": "1909",
+        "recording": "13967055926580380737",
+        "sourceSha256": "da5d0afefda3a589d3849d5fcfe0bcdfd1f832ac5f0dd553279cdb27cf17efae",
+        "genderLabel": "MALE"
+      }
+    },
+    {
+      "id": "14574805722469946570",
+      "inputs": [
+        {
+          "path": "14574805722469946570-0.wav",
+          "sha256": "03f34011533cdbf37f7cc30a84713cc1609fc7005856e751e30ca9f17b5c9f2f",
+          "bytes": 309164,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 154560,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "14574805722469946570.ref.txt",
+        "sha256": "0106798ad20236b52d7e116b841f58e45ad487a7f97c851fce8ff3d609947457",
+        "bytes": 160
+      },
+      "split": "tuning",
+      "language": "nl",
+      "origins": [
+        "fleurs-14574805722469946570"
+      ],
+      "upstream": {
+        "locale": "nl_nl",
+        "partition": "test",
+        "prompt": "1865",
+        "recording": "14574805722469946570",
+        "sourceSha256": "a7d38cb01f4ca90c0008574711ef5f154c546b113535c022f19a333c6cff1d5e",
+        "genderLabel": "MALE"
+      }
+    },
+    {
+      "id": "14792130530563708920",
+      "inputs": [
+        {
+          "path": "14792130530563708920-0.wav",
+          "sha256": "8823aa68d00ee33bf7139bd1dd615e28a155b341eb0f80d67ce1ef0d84217c92",
+          "bytes": 247724,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 123840,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "14792130530563708920.ref.txt",
+        "sha256": "270862ba4c48baf5dec4e50fe685e828e20792451ba0a598ea40993f4e98ed0f",
+        "bytes": 109
+      },
+      "split": "tuning",
+      "language": "nl",
+      "origins": [
+        "fleurs-14792130530563708920"
+      ],
+      "upstream": {
+        "locale": "nl_nl",
+        "partition": "test",
+        "prompt": "1844",
+        "recording": "14792130530563708920",
+        "sourceSha256": "43e8d026ff0aea2d3953e50efe49b14896fe88e5cfefc2b56e95f45008f45fdd",
+        "genderLabel": "MALE"
+      }
+    },
+    {
+      "id": "14852096866252752596",
+      "inputs": [
+        {
+          "path": "14852096866252752596-0.wav",
+          "sha256": "0456dffa366c6b1e1b36920e94b48743f4a76aef967af008bfd0566378719c47",
+          "bytes": 228524,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 114240,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "14852096866252752596.ref.txt",
+        "sha256": "a4a3d6a9c8708829898416ec6c626589d5059ad63e31a5f0597e807cf034a872",
+        "bytes": 111
+      },
+      "split": "tuning",
+      "language": "nl",
+      "origins": [
+        "fleurs-14852096866252752596"
+      ],
+      "upstream": {
+        "locale": "nl_nl",
+        "partition": "test",
+        "prompt": "1955",
+        "recording": "14852096866252752596",
+        "sourceSha256": "a8b9c5b80e3b898c7ebac7d2602a1ebd3d93f731dba7699bb625eaf02a5aa913",
+        "genderLabel": "MALE"
+      }
+    },
+    {
+      "id": "15226839226600564220",
+      "inputs": [
+        {
+          "path": "15226839226600564220-0.wav",
+          "sha256": "0682c15351b336324c4d048e9ddc67db09eeb460d1c1dce371bc2617278aab23",
+          "bytes": 247724,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 123840,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "15226839226600564220.ref.txt",
+        "sha256": "8ce75e5615b23b1ec7119c67f4336b04928f4c6bae82995cd87cc3f3f1cac617",
+        "bytes": 111
+      },
+      "split": "tuning",
+      "language": "nl",
+      "origins": [
+        "fleurs-15226839226600564220"
+      ],
+      "upstream": {
+        "locale": "nl_nl",
+        "partition": "test",
+        "prompt": "1692",
+        "recording": "15226839226600564220",
+        "sourceSha256": "479f63446cc7f998609a859621dce8b78d8e36c7b7b954fc9fb60b897d44925c",
+        "genderLabel": "MALE"
+      }
+    },
+    {
+      "id": "152991862662457871",
+      "inputs": [
+        {
+          "path": "152991862662457871-0.wav",
+          "sha256": "7caa8e877dc3fbb8192a3a8de3845baf4db32a19aee298645d2526b590614b1f",
+          "bytes": 217004,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 108480,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "152991862662457871.ref.txt",
+        "sha256": "f5fe0910ae98c3d8b11dd1c562e1a376dafaccda5d3cdfaf1029277d1d805b73",
+        "bytes": 111
+      },
+      "split": "tuning",
+      "language": "nl",
+      "origins": [
+        "fleurs-152991862662457871"
+      ],
+      "upstream": {
+        "locale": "nl_nl",
+        "partition": "test",
+        "prompt": "1917",
+        "recording": "152991862662457871",
+        "sourceSha256": "1f8585784ff12e19377847c043b1c2424fd1916d3a25726991b366de3dc9e4e9",
+        "genderLabel": "MALE"
+      }
+    },
+    {
+      "id": "17132122193860633456",
+      "inputs": [
+        {
+          "path": "17132122193860633456-0.wav",
+          "sha256": "5bf9604ba73777b342649a25d8e426c882e681ee98bade84d2ab07bf9d8397c5",
+          "bytes": 339884,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 169920,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "17132122193860633456.ref.txt",
+        "sha256": "bffb7efe6c2019b0601b7e12b180387db804eacb66b43c00d9532ecdb7704d60",
+        "bytes": 154
+      },
+      "split": "tuning",
+      "language": "nl",
+      "origins": [
+        "fleurs-17132122193860633456"
+      ],
+      "upstream": {
+        "locale": "nl_nl",
+        "partition": "test",
+        "prompt": "1696",
+        "recording": "17132122193860633456",
+        "sourceSha256": "8a7827c9c09704baba1d2b8f33fe7409e9cc69271a9f6d8f04e91b7660fa1b12",
+        "genderLabel": "MALE"
+      }
+    },
+    {
+      "id": "2340070707261390810",
+      "inputs": [
+        {
+          "path": "2340070707261390810-0.wav",
+          "sha256": "d9dca08f29e302f50c31f63d58bc83e88ba6c3074a3a93176f9b8bb63fc08faa",
+          "bytes": 270764,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 135360,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "2340070707261390810.ref.txt",
+        "sha256": "8be39f3903e6adb6db760067052ac8a0fcbe37f4d600c0157a0d3775546e4a38",
+        "bytes": 145
+      },
+      "split": "tuning",
+      "language": "nl",
+      "origins": [
+        "fleurs-2340070707261390810"
+      ],
+      "upstream": {
+        "locale": "nl_nl",
+        "partition": "test",
+        "prompt": "1890",
+        "recording": "2340070707261390810",
+        "sourceSha256": "5636ef7021494587bd56bcecc67b3c25a82ed4942e3ed4043423fee03f008863",
+        "genderLabel": "MALE"
+      }
+    },
+    {
+      "id": "3948033985390123492",
+      "inputs": [
+        {
+          "path": "3948033985390123492-0.wav",
+          "sha256": "4c9b57e524f1a72b0bf86979c11d1c4109af8818f29bd36ec3bdf686de1ec152",
+          "bytes": 253484,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 126720,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "3948033985390123492.ref.txt",
+        "sha256": "4c77b74116639017358a0e26190fb12ba326785c911a4e64273ea2e7c07ef792",
+        "bytes": 131
+      },
+      "split": "tuning",
+      "language": "nl",
+      "origins": [
+        "fleurs-3948033985390123492"
+      ],
+      "upstream": {
+        "locale": "nl_nl",
+        "partition": "test",
+        "prompt": "1873",
+        "recording": "3948033985390123492",
+        "sourceSha256": "4c1f0ecb03f299069d59a075e17fa87a01b4daefbc154b4691bb1fcc4b84bc82",
+        "genderLabel": "MALE"
+      }
+    },
+    {
+      "id": "4862971186354675673",
+      "inputs": [
+        {
+          "path": "4862971186354675673-0.wav",
+          "sha256": "f264a9066b1ec7b289c312bb04d1e3f1548bac2a7523abd26f11aca4f4cb50ad",
+          "bytes": 291884,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 145920,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "4862971186354675673.ref.txt",
+        "sha256": "431b63f0d65bfda3a1761857208cd08b69dd4311ec5e3e5d90593e836a7bb0d7",
+        "bytes": 165
+      },
+      "split": "tuning",
+      "language": "nl",
+      "origins": [
+        "fleurs-4862971186354675673"
+      ],
+      "upstream": {
+        "locale": "nl_nl",
+        "partition": "test",
+        "prompt": "1892",
+        "recording": "4862971186354675673",
+        "sourceSha256": "de0bc82fbc461243612e343ebb996c4805ceb5375f898336286283d9ef907267",
+        "genderLabel": "MALE"
+      }
+    },
+    {
+      "id": "6602388319377992527",
+      "inputs": [
+        {
+          "path": "6602388319377992527-0.wav",
+          "sha256": "c1dfe1c1e5165c1e3faf7b204f2d0338e0ec34670866d2dddc788132cf66fedc",
+          "bytes": 382124,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 191040,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "6602388319377992527.ref.txt",
+        "sha256": "047e4ed87c3da4dcfd9cc3cd39ff68b13513b70ebef4eedccb2845ed9dad73b3",
+        "bytes": 210
+      },
+      "split": "tuning",
+      "language": "nl",
+      "origins": [
+        "fleurs-6602388319377992527"
+      ],
+      "upstream": {
+        "locale": "nl_nl",
+        "partition": "test",
+        "prompt": "1898",
+        "recording": "6602388319377992527",
+        "sourceSha256": "5715c230842a683a0cdddf6836dafbda9eb6b9ecdce8fff8c17b583b3412939a",
+        "genderLabel": "MALE"
+      }
+    },
+    {
+      "id": "7336542253066611031",
+      "inputs": [
+        {
+          "path": "7336542253066611031-0.wav",
+          "sha256": "4a1487c3d41f1566bda000d58e03e973385cce95c817204d8a7b384ac82d1c84",
+          "bytes": 203564,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 101760,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "7336542253066611031.ref.txt",
+        "sha256": "9bdcf78380c892138a12ae0790e0cbd6eda12a168804bb6f4ed8b4397cf1a100",
+        "bytes": 108
+      },
+      "split": "tuning",
+      "language": "nl",
+      "origins": [
+        "fleurs-7336542253066611031"
+      ],
+      "upstream": {
+        "locale": "nl_nl",
+        "partition": "test",
+        "prompt": "2006",
+        "recording": "7336542253066611031",
+        "sourceSha256": "3eaf418a15cd8cdbca0f19594e4f9b0021885575cde14744ffbebab612bd062e",
+        "genderLabel": "MALE"
+      }
+    },
+    {
+      "id": "7916290996508300172",
+      "inputs": [
+        {
+          "path": "7916290996508300172-0.wav",
+          "sha256": "5871844c5b23681ce1eef0e6bb78d6cd441ad5dd6e14dd3970ab5dfc3ba4cef8",
+          "bytes": 343724,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 171840,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "7916290996508300172.ref.txt",
+        "sha256": "91b76564ee1df813adcd1ae4b018b4d782a5ef4167384a425d6ac169ef1b514b",
+        "bytes": 223
+      },
+      "split": "tuning",
+      "language": "nl",
+      "origins": [
+        "fleurs-7916290996508300172"
+      ],
+      "upstream": {
+        "locale": "nl_nl",
+        "partition": "test",
+        "prompt": "1967",
+        "recording": "7916290996508300172",
+        "sourceSha256": "409cddafa7f35fc7ed44c78588dbc60f88f9e856503dacba8ec6949ad53667fa",
+        "genderLabel": "MALE"
+      }
+    },
+    {
+      "id": "8443123972606700409",
+      "inputs": [
+        {
+          "path": "8443123972606700409-0.wav",
+          "sha256": "2dc9d01aad49efbdc03d648b1c44defd71735839d1a3d4cd1fcbda4777f8e6fb",
+          "bytes": 522284,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 261120,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "8443123972606700409.ref.txt",
+        "sha256": "cc5d3f93c47772615830abcfe3f4f06dfab0029fed03683591ed084f87f59010",
+        "bytes": 197
+      },
+      "split": "tuning",
+      "language": "nl",
+      "origins": [
+        "fleurs-8443123972606700409"
+      ],
+      "upstream": {
+        "locale": "nl_nl",
+        "partition": "test",
+        "prompt": "2001",
+        "recording": "8443123972606700409",
+        "sourceSha256": "a4835df3a00b1ecad48ac6b1810b2578c968839213aa3a3063e2a1dbb3893c56",
+        "genderLabel": "MALE"
+      }
+    },
+    {
+      "id": "8496631902850055591",
+      "inputs": [
+        {
+          "path": "8496631902850055591-0.wav",
+          "sha256": "8fdfac3af799e5e87f63ec2468a8f33926ecf26569b9c47d4c95df44833f0ce6",
+          "bytes": 211244,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 105600,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "8496631902850055591.ref.txt",
+        "sha256": "fc1413a93ab9c560363d5718f90c6d5615f971b8eede679dc13d5d2197800cef",
+        "bytes": 91
+      },
+      "split": "tuning",
+      "language": "nl",
+      "origins": [
+        "fleurs-8496631902850055591"
+      ],
+      "upstream": {
+        "locale": "nl_nl",
+        "partition": "test",
+        "prompt": "1720",
+        "recording": "8496631902850055591",
+        "sourceSha256": "3e1fc6654b7ef4a4a84a8f061d36732ac1e6ca2f5e6ee39b7ca4a728ee00c975",
+        "genderLabel": "MALE"
+      }
+    },
+    {
+      "id": "10492135991603561867",
+      "inputs": [
+        {
+          "path": "10492135991603561867-0.wav",
+          "sha256": "a8b0dbfb163abcdfcd0c98112d06d471293f498c63be8dd200601495e0a6b2bf",
+          "bytes": 180524,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 90240,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "10492135991603561867.ref.txt",
+        "sha256": "5860a3b0c690df5284c8a1a54a18ff64d52633c4ed464de668b600e3b620a98a",
+        "bytes": 89
+      },
+      "split": "tuning",
+      "language": "en",
+      "origins": [
+        "fleurs-10492135991603561867"
+      ],
+      "upstream": {
+        "locale": "en_us",
+        "partition": "test",
+        "prompt": "1674",
+        "recording": "10492135991603561867",
+        "sourceSha256": "ed78d88661c8f76d7b8951665a3c2e9adea23828fe3e70fd9df95465cb8f8ede",
+        "genderLabel": "FEMALE"
+      }
+    },
+    {
+      "id": "11536232800365538941",
+      "inputs": [
+        {
+          "path": "11536232800365538941-0.wav",
+          "sha256": "a12a80967c3bfe84e62fa56490ca882b99afd2197e9c73c3586b87ab4fdf8e7f",
+          "bytes": 326444,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 163200,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "11536232800365538941.ref.txt",
+        "sha256": "3265fb67ac48540d5d8df8f834131495546709a6fe0bde72b5e21ed30233f93f",
+        "bytes": 151
+      },
+      "split": "tuning",
+      "language": "en",
+      "origins": [
+        "fleurs-11536232800365538941"
+      ],
+      "upstream": {
+        "locale": "en_us",
+        "partition": "test",
+        "prompt": "1893",
+        "recording": "11536232800365538941",
+        "sourceSha256": "d08ee182ad247752711fcee9a7b8928d68d32fff3b15d4007b048380fa499742",
+        "genderLabel": "FEMALE"
+      }
+    },
+    {
+      "id": "11705046490861852963",
+      "inputs": [
+        {
+          "path": "11705046490861852963-0.wav",
+          "sha256": "156b4305dc6defa804c07ed78bd01af55f53506a2ead778bf2ae742fa1572f4b",
+          "bytes": 251564,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 125760,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "11705046490861852963.ref.txt",
+        "sha256": "7e41c5c6fdc5989af62e413e3a40e9591351ee0849c953b67e4f0f2e9ba653a1",
+        "bytes": 82
+      },
+      "split": "tuning",
+      "language": "en",
+      "origins": [
+        "fleurs-11705046490861852963"
+      ],
+      "upstream": {
+        "locale": "en_us",
+        "partition": "test",
+        "prompt": "1866",
+        "recording": "11705046490861852963",
+        "sourceSha256": "2df691ddc4252a9b222bc422abf9f4fa2d1fc0a03228cce7b553d09f56790077",
+        "genderLabel": "FEMALE"
+      }
+    },
+    {
+      "id": "1218355507714944126",
+      "inputs": [
+        {
+          "path": "1218355507714944126-0.wav",
+          "sha256": "d9daa944f2867321b7c22c5f6ad9c94c6218aac381c1866f958ca84fa0b101e6",
+          "bytes": 421804,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 210880,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "1218355507714944126.ref.txt",
+        "sha256": "0f3cf0e3ed774f17ba89a0d4b7fe2167ee70fb41e6844413bb9b0d72ce9bd24f",
+        "bytes": 132
+      },
+      "split": "tuning",
+      "language": "en",
+      "origins": [
+        "fleurs-1218355507714944126"
+      ],
+      "upstream": {
+        "locale": "en_us",
+        "partition": "test",
+        "prompt": "1798",
+        "recording": "1218355507714944126",
+        "sourceSha256": "444319be1b91142f25961903c4b31630134a6f9464bb290b7b0e10b09b74ca9a",
+        "genderLabel": "MALE"
+      }
+    },
+    {
+      "id": "12741024238657315067",
+      "inputs": [
+        {
+          "path": "12741024238657315067-0.wav",
+          "sha256": "90a8eba6c057eb30b573922d95c303f2d276ba8f7501bbb1f64711a5f00946b6",
+          "bytes": 404524,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 202240,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "12741024238657315067.ref.txt",
+        "sha256": "41ae4cd4035e2f9201c9df44bc2bde58aff854302ff67f2fb1a403e367343f2c",
+        "bytes": 129
+      },
+      "split": "tuning",
+      "language": "en",
+      "origins": [
+        "fleurs-12741024238657315067"
+      ],
+      "upstream": {
+        "locale": "en_us",
+        "partition": "test",
+        "prompt": "1980",
+        "recording": "12741024238657315067",
+        "sourceSha256": "3e76cc5728bfd7c24f1039b5c9a47e8d79c7f225605862e977833a4f79249bff",
+        "genderLabel": "MALE"
+      }
+    },
+    {
+      "id": "13230261475791184258",
+      "inputs": [
+        {
+          "path": "13230261475791184258-0.wav",
+          "sha256": "2f1eadec39ae506616c9361442dc9c0076e28bcb054d74f493868f117d906b04",
+          "bytes": 145964,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 72960,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "13230261475791184258.ref.txt",
+        "sha256": "199c726501266071426001c6580f548f716bd705e9c2e9c1a2430bc0b2f3dca2",
+        "bytes": 72
+      },
+      "split": "tuning",
+      "language": "en",
+      "origins": [
+        "fleurs-13230261475791184258"
+      ],
+      "upstream": {
+        "locale": "en_us",
+        "partition": "test",
+        "prompt": "1860",
+        "recording": "13230261475791184258",
+        "sourceSha256": "fdfd0b76cdd94ddc0945931ae97fcaac5c233188ece0636a1ca4f2820651bcd0",
+        "genderLabel": "FEMALE"
+      }
+    },
+    {
+      "id": "1596269393232229615",
+      "inputs": [
+        {
+          "path": "1596269393232229615-0.wav",
+          "sha256": "fc00118eaa8e51db975f630f25f860c4e2b8da29a9eb2e5407aaa330b1e53b7d",
+          "bytes": 307244,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 153600,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "1596269393232229615.ref.txt",
+        "sha256": "a41a60a3aaaa0b5d4e5e4292e3b3e5481eb92174fa77b660ca431c64ed399438",
+        "bytes": 153
+      },
+      "split": "tuning",
+      "language": "en",
+      "origins": [
+        "fleurs-1596269393232229615"
+      ],
+      "upstream": {
+        "locale": "en_us",
+        "partition": "test",
+        "prompt": "1699",
+        "recording": "1596269393232229615",
+        "sourceSha256": "e75653e079dc3c425595a1a4b746080b2ee11028b16688d556d2061b842e50c9",
+        "genderLabel": "FEMALE"
+      }
+    },
+    {
+      "id": "18320871674783850842",
+      "inputs": [
+        {
+          "path": "18320871674783850842-0.wav",
+          "sha256": "0cb1186e86701e2ddcb884887f8ee5cd8af9b5e4bec81e9c126e74cd41b9c683",
+          "bytes": 224684,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 112320,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "18320871674783850842.ref.txt",
+        "sha256": "27ed35219eaea97794df4fa2bc6e066067e6309101ba13c4dfca9126b8507770",
+        "bytes": 120
+      },
+      "split": "tuning",
+      "language": "en",
+      "origins": [
+        "fleurs-18320871674783850842"
+      ],
+      "upstream": {
+        "locale": "en_us",
+        "partition": "test",
+        "prompt": "1742",
+        "recording": "18320871674783850842",
+        "sourceSha256": "8cf279eb0a7ac5d6579b6e0179a9d807f371c66c491bc1cbc60cb8e05bd02a03",
+        "genderLabel": "FEMALE"
+      }
+    },
+    {
+      "id": "2589557553267364799",
+      "inputs": [
+        {
+          "path": "2589557553267364799-0.wav",
+          "sha256": "901f61f077ffb9a85978c4fcd0d90608aae8817cc04c23147db749e3fbe662a7",
+          "bytes": 286124,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 143040,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "2589557553267364799.ref.txt",
+        "sha256": "6586cf6b9b89200ab1c71ae064c2320e2266a21a5e07c838053fa42225feeeaa",
+        "bytes": 163
+      },
+      "split": "tuning",
+      "language": "en",
+      "origins": [
+        "fleurs-2589557553267364799"
+      ],
+      "upstream": {
+        "locale": "en_us",
+        "partition": "test",
+        "prompt": "1771",
+        "recording": "2589557553267364799",
+        "sourceSha256": "5db6068216c1f013f1fda5068e1f3b4e326a533bb361682ef05795f35549aa4f",
+        "genderLabel": "FEMALE"
+      }
+    },
+    {
+      "id": "2637301866626572038",
+      "inputs": [
+        {
+          "path": "2637301866626572038-0.wav",
+          "sha256": "48f640b35e2954d62f0d8abdade29b67b36af04e815aa61c4466363c1b4a6f00",
+          "bytes": 322604,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 161280,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "2637301866626572038.ref.txt",
+        "sha256": "31cf70d353861b70fb89e382109810ac2c9ada6b8cfcc1ad5f833dbd37875e5c",
+        "bytes": 172
+      },
+      "split": "tuning",
+      "language": "en",
+      "origins": [
+        "fleurs-2637301866626572038"
+      ],
+      "upstream": {
+        "locale": "en_us",
+        "partition": "test",
+        "prompt": "1673",
+        "recording": "2637301866626572038",
+        "sourceSha256": "1518970aa8eb571854f94481fb8bc1056b112ed4724021402ed608e3794a4de3",
+        "genderLabel": "FEMALE"
+      }
+    },
+    {
+      "id": "2652155470394119415",
+      "inputs": [
+        {
+          "path": "2652155470394119415-0.wav",
+          "sha256": "1f78fc8990c357054d09cfcdf5d6ccaef21c4b015e15038469ce90bf6ff9e392",
+          "bytes": 215084,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 107520,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "2652155470394119415.ref.txt",
+        "sha256": "fba70d450ee626ac79b7759612a1514411f5703545ca0710e16248908a54ba3c",
+        "bytes": 82
+      },
+      "split": "tuning",
+      "language": "en",
+      "origins": [
+        "fleurs-2652155470394119415"
+      ],
+      "upstream": {
+        "locale": "en_us",
+        "partition": "test",
+        "prompt": "1949",
+        "recording": "2652155470394119415",
+        "sourceSha256": "c88bd2077735b74a8cf4d9b4c600e886cc8766ea7b12e4ea728ea10ea921aaee",
+        "genderLabel": "FEMALE"
+      }
+    },
+    {
+      "id": "283614893570272908",
+      "inputs": [
+        {
+          "path": "283614893570272908-0.wav",
+          "sha256": "047aceb24def993c2a032d947b2364eb9ae0ea9efbb83c47ac37e2a05293e13a",
+          "bytes": 245804,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 122880,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "283614893570272908.ref.txt",
+        "sha256": "8738fc26d3c9a67e3265ae501d29b897c137a54bd074fd9f219c030727e750d8",
+        "bytes": 148
+      },
+      "split": "tuning",
+      "language": "en",
+      "origins": [
+        "fleurs-283614893570272908"
+      ],
+      "upstream": {
+        "locale": "en_us",
+        "partition": "test",
+        "prompt": "1924",
+        "recording": "283614893570272908",
+        "sourceSha256": "9a9ecc139f3b38b71b727e1cc1c7e52acb9db7f72787d75cf9cba7f7f05aa830",
+        "genderLabel": "FEMALE"
+      }
+    },
+    {
+      "id": "3502277023574363012",
+      "inputs": [
+        {
+          "path": "3502277023574363012-0.wav",
+          "sha256": "c13210a53c397f97039c1b90956d659158c2ddbf3990b566afc1af1501136893",
+          "bytes": 211244,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 105600,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "3502277023574363012.ref.txt",
+        "sha256": "51cb0e1f39bf096eb4f4f713b5c148109da9f1f26587160ed845f790826baf9e",
+        "bytes": 102
+      },
+      "split": "tuning",
+      "language": "en",
+      "origins": [
+        "fleurs-3502277023574363012"
+      ],
+      "upstream": {
+        "locale": "en_us",
+        "partition": "test",
+        "prompt": "1977",
+        "recording": "3502277023574363012",
+        "sourceSha256": "8e0cc2fdf098038c19f2654c2ccaffef8ce37d3d3d60e03d8ff532bc453259a8",
+        "genderLabel": "FEMALE"
+      }
+    },
+    {
+      "id": "3927163358777802368",
+      "inputs": [
+        {
+          "path": "3927163358777802368-0.wav",
+          "sha256": "26c84ed3899347a765134aabceef388fdd94540901811c28083040eb333eea65",
+          "bytes": 652844,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 326400,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "3927163358777802368.ref.txt",
+        "sha256": "e3c8929f50dac6d8102553766a58a928a9d87a29c003f0ed031ead022d6842f6",
+        "bytes": 328
+      },
+      "split": "tuning",
+      "language": "en",
+      "origins": [
+        "fleurs-3927163358777802368"
+      ],
+      "upstream": {
+        "locale": "en_us",
+        "partition": "test",
+        "prompt": "1735",
+        "recording": "3927163358777802368",
+        "sourceSha256": "ba633efd125c2cb4acc85b1afbdf144cf555a3f4b9c6690948490e83109964de",
+        "genderLabel": "FEMALE"
+      }
+    },
+    {
+      "id": "4496786334735634498",
+      "inputs": [
+        {
+          "path": "4496786334735634498-0.wav",
+          "sha256": "c788ee151ea8e0e9b7682521e4f2d901db0813138aabcbbeb6b2d5512dee6ae0",
+          "bytes": 350764,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 175360,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "4496786334735634498.ref.txt",
+        "sha256": "a7b1d118b72c6fd55665fd5d6e1b412a4350b6fce96f758ff07b911c00ef297f",
+        "bytes": 107
+      },
+      "split": "tuning",
+      "language": "en",
+      "origins": [
+        "fleurs-4496786334735634498"
+      ],
+      "upstream": {
+        "locale": "en_us",
+        "partition": "test",
+        "prompt": "1684",
+        "recording": "4496786334735634498",
+        "sourceSha256": "2a81fe33f2547f83618a74505ba92c18f55acfd7d41ef526b47921879d4510f4",
+        "genderLabel": "MALE"
+      }
+    },
+    {
+      "id": "5106380017322065030",
+      "inputs": [
+        {
+          "path": "5106380017322065030-0.wav",
+          "sha256": "70ae16837e57deb3d2e8299651d233d6659262a3b300ec255ebc028fab06d6d7",
+          "bytes": 273324,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 136640,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "5106380017322065030.ref.txt",
+        "sha256": "0fae55bf4e44f94a6de072c54bb9209d471864f2756dc4630eb0fc608616f1a5",
+        "bytes": 117
+      },
+      "split": "tuning",
+      "language": "en",
+      "origins": [
+        "fleurs-5106380017322065030"
+      ],
+      "upstream": {
+        "locale": "en_us",
+        "partition": "test",
+        "prompt": "1935",
+        "recording": "5106380017322065030",
+        "sourceSha256": "b4f9b20b080cd29f6df13d5d92826e6101637f50e83afb1fb1a5b72770439003",
+        "genderLabel": "MALE"
+      }
+    },
+    {
+      "id": "5505398583576174352",
+      "inputs": [
+        {
+          "path": "5505398583576174352-0.wav",
+          "sha256": "33dd69778edd3fc7f006b34ced8e2e605396c2453a25bcf4d6fa735a1edb01f9",
+          "bytes": 403244,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 201600,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "5505398583576174352.ref.txt",
+        "sha256": "55e5b57685990e1d9505f3ee0104dd799c4a7eaeb0d409571f7206d0c5e0d378",
+        "bytes": 256
+      },
+      "split": "tuning",
+      "language": "en",
+      "origins": [
+        "fleurs-5505398583576174352"
+      ],
+      "upstream": {
+        "locale": "en_us",
+        "partition": "test",
+        "prompt": "1936",
+        "recording": "5505398583576174352",
+        "sourceSha256": "9bb1a85f1bf7455c2e83ba211b4f3c3ea9cdf6e672929c4d929975c07768c794",
+        "genderLabel": "FEMALE"
+      }
+    },
+    {
+      "id": "621925716775998155",
+      "inputs": [
+        {
+          "path": "621925716775998155-0.wav",
+          "sha256": "a05ca6ef7ea12568ee26861b66f732a2836c89c31abec3b3d5cc7f08ca90ed1e",
+          "bytes": 188204,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 94080,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "621925716775998155.ref.txt",
+        "sha256": "4c2ed6b3f083afe8cf22baef2ee0ec56364a40531ebe7b700c0ea574b82ac9df",
+        "bytes": 105
+      },
+      "split": "tuning",
+      "language": "en",
+      "origins": [
+        "fleurs-621925716775998155"
+      ],
+      "upstream": {
+        "locale": "en_us",
+        "partition": "test",
+        "prompt": "1914",
+        "recording": "621925716775998155",
+        "sourceSha256": "cf4c405546467f94f1589e574bec7c07cfe2a709bdc40b65660ed24f74d13d60",
+        "genderLabel": "FEMALE"
+      }
+    },
+    {
+      "id": "6817878979697223927",
+      "inputs": [
+        {
+          "path": "6817878979697223927-0.wav",
+          "sha256": "73e9b6bf44d3dad57ff889e35c2a4bfb2154e9a4ca7fbd58523790280faee989",
+          "bytes": 211244,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 105600,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "6817878979697223927.ref.txt",
+        "sha256": "63d31e54c66a437f7f103d1ea1438dbb719573f49df77c53ed2c250698821520",
+        "bytes": 112
+      },
+      "split": "tuning",
+      "language": "en",
+      "origins": [
+        "fleurs-6817878979697223927"
+      ],
+      "upstream": {
+        "locale": "en_us",
+        "partition": "test",
+        "prompt": "1675",
+        "recording": "6817878979697223927",
+        "sourceSha256": "66ce50a61664e5ba8ecaf60eb8427f31ca959e777658205032a1715cc1032978",
+        "genderLabel": "FEMALE"
+      }
+    },
+    {
+      "id": "6852813781354643345",
+      "inputs": [
+        {
+          "path": "6852813781354643345-0.wav",
+          "sha256": "f73069ca5f7c8e40477f8df43782872fa6b32a93f2cbc9c73f23b6bba3d0d194",
+          "bytes": 351404,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 175680,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "6852813781354643345.ref.txt",
+        "sha256": "48e592da8d83c3a04f7d8c9af2651559f1a81ad40a6489b9bd0cb4f4fd796c47",
+        "bytes": 182
+      },
+      "split": "tuning",
+      "language": "en",
+      "origins": [
+        "fleurs-6852813781354643345"
+      ],
+      "upstream": {
+        "locale": "en_us",
+        "partition": "test",
+        "prompt": "1869",
+        "recording": "6852813781354643345",
+        "sourceSha256": "1d4890b1ffc1ad7f37fe6cdba6d8a2da758144b3fb9a9407a1b8ef16086dc44c",
+        "genderLabel": "FEMALE"
+      }
+    },
+    {
+      "id": "6917907748364342404",
+      "inputs": [
+        {
+          "path": "6917907748364342404-0.wav",
+          "sha256": "779f912307ff0982dfe146e19366685e8d57976e221b3bef271d199361d769b8",
+          "bytes": 203564,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 101760,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "6917907748364342404.ref.txt",
+        "sha256": "867cab1e0f4044bf307a4a0fbf39e76b85c052df127244d66f779e00be3b4941",
+        "bytes": 96
+      },
+      "split": "tuning",
+      "language": "en",
+      "origins": [
+        "fleurs-6917907748364342404"
+      ],
+      "upstream": {
+        "locale": "en_us",
+        "partition": "test",
+        "prompt": "1661",
+        "recording": "6917907748364342404",
+        "sourceSha256": "8a90dfd1aebb2b9c8315d8293c720223d7436079ace5299ad30a3ba552915081",
+        "genderLabel": "FEMALE"
+      }
+    },
+    {
+      "id": "8173060820032255320",
+      "inputs": [
+        {
+          "path": "8173060820032255320-0.wav",
+          "sha256": "cf17b7c86f044e37789de19abdf0411aeb95751c50ae133a54122f9d182fa1d2",
+          "bytes": 292524,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 146240,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "8173060820032255320.ref.txt",
+        "sha256": "889febee2b3eed379bcbde631bdfc92ebca7582681e3354860c32163b7209d61",
+        "bytes": 100
+      },
+      "split": "tuning",
+      "language": "en",
+      "origins": [
+        "fleurs-8173060820032255320"
+      ],
+      "upstream": {
+        "locale": "en_us",
+        "partition": "test",
+        "prompt": "1669",
+        "recording": "8173060820032255320",
+        "sourceSha256": "06e28072fe3853efcfd1d1c3bc3613ba5ec76c0931e9018e44aac5d946d4e210",
+        "genderLabel": "MALE"
+      }
+    },
+    {
+      "id": "nl1",
+      "inputs": [
+        {
+          "path": "nl1-0.wav",
+          "sha256": "95fa6490a4b97485a4e07e865fa39c8cbcdedf029d3567d63d90a002ddcc8134",
+          "bytes": 791084,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 395520,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "nl1.ref.txt",
+        "sha256": "bf14f0691492efe022fe91fdf490a722991c67605e995b987da850836c1f6745",
+        "bytes": 423
+      },
+      "split": "tuning",
+      "language": "nl",
+      "origins": [
+        "fleurs-2340070707261390810",
+        "fleurs-14852096866252752596",
+        "fleurs-4862971186354675673"
+      ],
+      "segments": [
+        135360,
+        114240,
+        145920
+      ]
+    },
+    {
+      "id": "nl2",
+      "inputs": [
+        {
+          "path": "nl2-0.wav",
+          "sha256": "8f2309ce7229e3eb451d6b3d325d07d6375684520a3f27f4cd1acfad1d5db712",
+          "bytes": 693164,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 346560,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "nl2.ref.txt",
+        "sha256": "9dcabab7699836ebf60f3382dd47903694a4cee7074a68e409c72dee207aeceb",
+        "bytes": 356
+      },
+      "split": "tuning",
+      "language": "nl",
+      "origins": [
+        "fleurs-15226839226600564220",
+        "fleurs-10609614574341295486",
+        "fleurs-11398947130799676754"
+      ],
+      "segments": [
+        123840,
+        103680,
+        119040
+      ]
+    },
+    {
+      "id": "nl3",
+      "inputs": [
+        {
+          "path": "nl3-0.wav",
+          "sha256": "0bba8b8348030063d732fb4cfde29f86dfd5a07307d370a45976b8bc76649a8c",
+          "bytes": 758444,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 379200,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "nl3.ref.txt",
+        "sha256": "b0e2264285849b2e54d6600e9b704ecf6d54b6580bc0faa4689be93734ca98cb",
+        "bytes": 352
+      },
+      "split": "tuning",
+      "language": "nl",
+      "origins": [
+        "fleurs-7916290996508300172",
+        "fleurs-10434531962106328123"
+      ],
+      "segments": [
+        171840,
+        207360
+      ]
+    },
+    {
+      "id": "nl4",
+      "inputs": [
+        {
+          "path": "nl4-0.wav",
+          "sha256": "2028c8352b61a6942782d23dba4a9469cc0dea2a1d6dcf44bc10bfd659a40587",
+          "bytes": 723884,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 361920,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "nl4.ref.txt",
+        "sha256": "f25d304d5f763ff4d21a305f275c127543a31c6b434378fc3c8e4c27e7beddf0",
+        "bytes": 361
+      },
+      "split": "tuning",
+      "language": "nl",
+      "origins": [
+        "fleurs-8496631902850055591",
+        "fleurs-14574805722469946570",
+        "fleurs-7336542253066611031"
+      ],
+      "segments": [
+        105600,
+        154560,
+        101760
+      ]
+    },
+    {
+      "id": "nl5",
+      "inputs": [
+        {
+          "path": "nl5-0.wav",
+          "sha256": "41578aeb771cc8a231bb5ba4dcde39b1c7dc5522cc163bb7d40cd7b49ca970f7",
+          "bytes": 862124,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 431040,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "nl5.ref.txt",
+        "sha256": "7af04523e5bc51f894c8ed9b372ae8b4dc8a47c767492e2d7203851070aa9570",
+        "bytes": 352
+      },
+      "split": "tuning",
+      "language": "nl",
+      "origins": [
+        "fleurs-8443123972606700409",
+        "fleurs-17132122193860633456"
+      ],
+      "segments": [
+        261120,
+        169920
+      ]
+    },
+    {
+      "id": "nl6",
+      "inputs": [
+        {
+          "path": "nl6-0.wav",
+          "sha256": "717113d85994e8b997aa4f9f31a74c12d86da3d587ef2d43ca450f2291b021ac",
+          "bytes": 839084,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 419520,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "nl6.ref.txt",
+        "sha256": "c631d7274efaa1fcd048c358f533899d8e2f560274193b96daea50390e1ec08a",
+        "bytes": 412
+      },
+      "split": "tuning",
+      "language": "nl",
+      "origins": [
+        "fleurs-11925742001839621408",
+        "fleurs-13967055926580380737"
+      ],
+      "segments": [
+        256320,
+        163200
+      ]
+    },
+    {
+      "id": "nl7",
+      "inputs": [
+        {
+          "path": "nl7-0.wav",
+          "sha256": "f2e4e38aaa2114d85c1e834b0718520f45816e08a4ee8bf91281713917aa32e4",
+          "bytes": 846764,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 423360,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "nl7.ref.txt",
+        "sha256": "be6de90575f8f811086e4fa1b58f42d0553a31a9bfbee9cf68abf2bbd9b42422",
+        "bytes": 432
+      },
+      "split": "tuning",
+      "language": "nl",
+      "origins": [
+        "fleurs-6602388319377992527",
+        "fleurs-152991862662457871",
+        "fleurs-14792130530563708920"
+      ],
+      "segments": [
+        191040,
+        108480,
+        123840
+      ]
+    },
+    {
+      "id": "nl8",
+      "inputs": [
+        {
+          "path": "nl8-0.wav",
+          "sha256": "0bc7fdd81a125d451fe27deb3f451867a67c4e75523eec8e738d5ae3f1779279",
+          "bytes": 514604,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 257280,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "nl8.ref.txt",
+        "sha256": "2d8d62cddf9de5e624b7fc11b432b16316c196fcffcd80dc53b749bc9cfdfa5b",
+        "bytes": 262
+      },
+      "split": "tuning",
+      "language": "nl",
+      "origins": [
+        "fleurs-10260784725589620600",
+        "fleurs-3948033985390123492"
+      ],
+      "segments": [
+        130560,
+        126720
+      ]
+    },
+    {
+      "id": "en1",
+      "inputs": [
+        {
+          "path": "en1-0.wav",
+          "sha256": "b3901afb4d7c088d116feab4b6b6912f7fbc9cb4f67697974ba0dce84074c0d4",
+          "bytes": 878764,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 439360,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "en1.ref.txt",
+        "sha256": "8654a7f557e41fc11f7065c466b659ce6efbfe2cc96191cba3c5ff46f1de460c",
+        "bytes": 399
+      },
+      "split": "tuning",
+      "language": "en",
+      "origins": [
+        "fleurs-12741024238657315067",
+        "fleurs-621925716775998155",
+        "fleurs-2589557553267364799"
+      ],
+      "segments": [
+        202240,
+        94080,
+        143040
+      ]
+    },
+    {
+      "id": "en2",
+      "inputs": [
+        {
+          "path": "en2-0.wav",
+          "sha256": "4ee5e525c09164c761d70bca04efb347f4d2490a0a3ebbc7353c95320b1b4885",
+          "bytes": 814764,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 407360,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "en2.ref.txt",
+        "sha256": "5b0a4fe41c9bbf0b0f735e9d9026f8a7333b7945445e8a04651b2f199c415a85",
+        "bytes": 337
+      },
+      "split": "tuning",
+      "language": "en",
+      "origins": [
+        "fleurs-8173060820032255320",
+        "fleurs-2652155470394119415",
+        "fleurs-1596269393232229615"
+      ],
+      "segments": [
+        146240,
+        107520,
+        153600
+      ]
+    },
+    {
+      "id": "en3",
+      "inputs": [
+        {
+          "path": "en3-0.wav",
+          "sha256": "8337c2b57f6d2e0ce47a3708a79f14ef75958723304a3d249e62c30ea2c86da0",
+          "bytes": 741804,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 370880,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "en3.ref.txt",
+        "sha256": "a1c4da383899e5229dd8cc69bbc6e4f6ca2fdb015b66fa3c30f36db5c3c2ad2d",
+        "bytes": 363
+      },
+      "split": "tuning",
+      "language": "en",
+      "origins": [
+        "fleurs-2637301866626572038",
+        "fleurs-13230261475791184258",
+        "fleurs-5106380017322065030"
+      ],
+      "segments": [
+        161280,
+        72960,
+        136640
+      ]
+    },
+    {
+      "id": "en4",
+      "inputs": [
+        {
+          "path": "en4-0.wav",
+          "sha256": "8554620962bd1c451d631698205515925420d727ab7f03ac823731d65a8613e5",
+          "bytes": 813484,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 406720,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "en4.ref.txt",
+        "sha256": "627b52cd6b3257cb85c8703bf0b8e0336dd4ce26534cb84ae618e945c8eafa88",
+        "bytes": 335
+      },
+      "split": "tuning",
+      "language": "en",
+      "origins": [
+        "fleurs-10492135991603561867",
+        "fleurs-6817878979697223927",
+        "fleurs-1218355507714944126"
+      ],
+      "segments": [
+        90240,
+        105600,
+        210880
+      ]
+    },
+    {
+      "id": "en5",
+      "inputs": [
+        {
+          "path": "en5-0.wav",
+          "sha256": "a9fc7b5614e79b307a67c0e01180bef32c3d4ce249c721e425efa9c978c5ea36",
+          "bytes": 800044,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 400000,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "en5.ref.txt",
+        "sha256": "b5457b48a69844b8ec372c80dafe88b8a0540c1edeb1c21657bbe880307701bd",
+        "bytes": 353
+      },
+      "split": "tuning",
+      "language": "en",
+      "origins": [
+        "fleurs-283614893570272908",
+        "fleurs-4496786334735634498",
+        "fleurs-6917907748364342404"
+      ],
+      "segments": [
+        122880,
+        175360,
+        101760
+      ]
+    },
+    {
+      "id": "en6",
+      "inputs": [
+        {
+          "path": "en6-0.wav",
+          "sha256": "bde434563a70092c71b4086153ec7d58694d2beff2d10328d01786ba34a33515",
+          "bytes": 754604,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 377280,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "en6.ref.txt",
+        "sha256": "bed5fb88ce25aab017fc4bcb48f8bd50ce923cf2743917228d90b70e75053e06",
+        "bytes": 439
+      },
+      "split": "tuning",
+      "language": "en",
+      "origins": [
+        "fleurs-5505398583576174352",
+        "fleurs-6852813781354643345"
+      ],
+      "segments": [
+        201600,
+        175680
+      ]
+    },
+    {
+      "id": "en7",
+      "inputs": [
+        {
+          "path": "en7-0.wav",
+          "sha256": "a381dd1d71d0c375c517cd2c45f262a0c0f1bb7b12336d36f4f7df225c0fbc90",
+          "bytes": 802604,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 401280,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "en7.ref.txt",
+        "sha256": "c955c09bbc179db85bd685df39eafe2f138be68623e8721fa55adcbd7fdc49bc",
+        "bytes": 355
+      },
+      "split": "tuning",
+      "language": "en",
+      "origins": [
+        "fleurs-11536232800365538941",
+        "fleurs-11705046490861852963",
+        "fleurs-18320871674783850842"
+      ],
+      "segments": [
+        163200,
+        125760,
+        112320
+      ]
+    },
+    {
+      "id": "en8",
+      "inputs": [
+        {
+          "path": "en8-0.wav",
+          "sha256": "2613710cffe8a9f0f9baf10e59d9de71dd1cac5b5815323a89bc6fb4312be9e1",
+          "bytes": 864044,
+          "startSample": 0,
+          "sampleRateHz": 16000,
+          "samples": 432000,
+          "channels": 1,
+          "bits": 16
+        }
+      ],
+      "reference": {
+        "path": "en8.ref.txt",
+        "sha256": "43a5a1018216efd6dd4b99a6579e6550c9567c7231244cead7f144e7b3eb0f57",
+        "bytes": 431
+      },
+      "split": "tuning",
+      "language": "en",
+      "origins": [
+        "fleurs-3927163358777802368",
+        "fleurs-3502277023574363012"
+      ],
+      "segments": [
+        326400,
+        105600
+      ]
+    }
+  ],
+  "external": true,
+  "source": "https://huggingface.co/datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/",
+  "revision": "70bb2e84b976b7e960aa89f1c648e09c59f894dd",
+  "license": "CC-BY-4.0",
+  "attribution": "Google FLEURS, Conneau et al. (2022)",
+  "previouslyUsed": true
+}

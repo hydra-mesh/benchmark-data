@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "id": "peer-frames",
+  "version": "1.0.0",
+  "task": "network-frames",
+  "cases": [
+    {
+      "id": "k1-4096",
+      "inputs": [
+        {
+          "path": "k1-4096-0.bin",
+          "sha256": "1a605e0ccf27523a3072821ebc63f11b1f2096ea39a176b995525bcdd92e0607",
+          "bytes": 4096
+        }
+      ],
+      "reference": null,
+      "split": "smoke",
+      "kind": 1,
+      "sequence": 1,
+      "origins": [
+        "peer-frames-k1-4096"
+      ]
+    },
+    {
+      "id": "k1-10240",
+      "inputs": [
+        {
+          "path": "k1-10240-0.bin",
+          "sha256": "a03b6753b4e9828bd8d082fb8d70afd7a1e67eeed660c44c5d9e726c7cb442ae",
+          "bytes": 10240
+        }
+      ],
+      "reference": null,
+      "split": "smoke",
+      "kind": 1,
+      "sequence": 1,
+      "origins": [
+        "peer-frames-k1-10240"
+      ]
+    },
+    {
+      "id": "k1-16384",
+      "inputs": [
+        {
+          "path": "k1-16384-0.bin",
+          "sha256": "9a8a14eab4f7b66c2632c7612417d7acfce7e58c8f9ab6e5c231ee1bfcb3998a",
+          "bytes": 16384
+        }
+      ],
+      "reference": null,
+      "split": "smoke",
+      "kind": 1,
+      "sequence": 1,
+      "origins": [
+        "peer-frames-k1-16384"
+      ]
+    },
+    {
+      "id": "k1-32768",
+      "inputs": [
+        {
+          "path": "k1-32768-0.bin",
+          "sha256": "1578fdef5c89a5c654d2ef1290de94d3a65a0be5a0468395dd232d9d18dee98e",
+          "bytes": 32768
+        }
+      ],
+      "reference": null,
+      "split": "smoke",
+      "kind": 1,
+      "sequence": 1,
+      "origins": [
+        "peer-frames-k1-32768"
+      ]
+    },
+    {
+      "id": "k1-40960",
+      "inputs": [
+        {
+          "path": "k1-40960-0.bin",
+          "sha256": "c7eba8db2150403f2808e245d0e88e5c3188ec4054e0158a67803b56349bb74b",
+          "bytes": 40960
+        }
+      ],
+      "reference": null,
+      "split": "smoke",
+      "kind": 1,
+      "sequence": 1,
+      "origins": [
+        "peer-frames-k1-40960"
+      ]
+    },
+    {
+      "id": "k1-81920",
+      "inputs": [
+        {
+          "path": "k1-81920-0.bin",
+          "sha256": "e038158605afc5290132b38a35b08139cc00832981bbab97fde29769cb06e95f",
+          "bytes": 81920
+        }
+      ],
+      "reference": null,
+      "split": "smoke",
+      "kind": 1,
+      "sequence": 1,
+      "origins": [
+        "peer-frames-k1-81920"
+      ]
+    },
+    {
+      "id": "k3-131072",
+      "inputs": [
+        {
+          "path": "k3-131072-0.bin",
+          "sha256": "991e5e4f5a82dee63b0dc8f33c05392c60eb2e66caa82081402c8f3c29fa482c",
+          "bytes": 131072
+        }
+      ],
+      "reference": null,
+      "split": "smoke",
+      "kind": 3,
+      "sequence": 1,
+      "origins": [
+        "peer-frames-k3-131072"
+      ]
+    },
+    {
+      "id": "k4-653",
+      "inputs": [
+        {
+          "path": "k4-653-0.bin",
+          "sha256": "ab330adc1db179be1fb3973a16dcfe6a465a12e34ebc6b676dbec47ac0eebac4",
+          "bytes": 653
+        }
+      ],
+      "reference": null,
+      "split": "smoke",
+      "kind": 4,
+      "sequence": 1,
+      "origins": [
+        "peer-frames-k4-653"
+      ]
+    },
+    {
+      "id": "k6-40960",
+      "inputs": [
+        {
+          "path": "k6-40960-0.bin",
+          "sha256": "476bea2d483aeb0c29a496fb91784730d249ecf59113e30a01c840031b2f8127",
+          "bytes": 40960
+        }
+      ],
+      "reference": null,
+      "split": "smoke",
+      "kind": 6,
+      "sequence": 1,
+      "origins": [
+        "peer-frames-k6-40960"
+      ]
+    }
+  ],
+  "external": false,
+  "source": "https://github.com/hydra-mesh/peer-network/blob/417eb567d9d34809d522dd0add0045004a953e23/benchmarks/page.js",
+  "revision": "417eb567d9d34809d522dd0add0045004a953e23",
+  "license": "No grant for source code. Independently generated numeric data.",
+  "synthetic": true
+}

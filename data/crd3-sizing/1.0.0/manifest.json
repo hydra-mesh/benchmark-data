@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "crd3-sizing",
+  "version": "1.0.0",
+  "task": "text-sizing",
+  "cases": [
+    {
+      "id": "C1E114",
+      "inputs": [
+        {
+          "path": "C1E114-0.txt",
+          "sha256": "33522bd8e60b96e7f3e853f99af64a197f6ee54d5109de80c69648041356a29a",
+          "bytes": 212488
+        }
+      ],
+      "reference": null,
+      "split": "tuning",
+      "language": "en",
+      "words": 40388,
+      "sourceSha256": "5d32deae3df6b932df2fa5be17620d60abee6991a2e1ffb647b614b8feebed98",
+      "origins": [
+        "crd3-sizing-C1E114"
+      ]
+    },
+    {
+      "id": "C2E012",
+      "inputs": [
+        {
+          "path": "C2E012-0.txt",
+          "sha256": "09fb76cec7090033a6dc60b0a7b6effa8f60114624c2b6d2a37d3d8eb6888ee8",
+          "bytes": 210569
+        }
+      ],
+      "reference": null,
+      "split": "tuning",
+      "language": "en",
+      "words": 39716,
+      "sourceSha256": "5ca519cfa24240b7766e280cbf89c4265a325ce67ffe3ffff93b76ad862f6fc6",
+      "origins": [
+        "crd3-sizing-C2E012"
+      ]
+    }
+  ],
+  "external": true,
+  "source": "https://raw.githubusercontent.com/RevanthRameshkumar/CRD3/7fd4515eea411f0f9c5d0a03a8b6b8b2da464e81/data/cleaned%20data/",
+  "revision": "7fd4515eea411f0f9c5d0a03a8b6b8b2da464e81",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "CRD3, Rameshkumar & Bailey (ACL 2020), Critical Role, CRTranscript and Critical Role Wiki",
+  "previouslyUsed": true
+}
