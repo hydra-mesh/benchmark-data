@@ -1,6 +1,6 @@
 import { loadDataset } from "@hydra-mesh/benchmark-data";
 import { readFileSync, writeFileSync } from "node:fs";
-import ts from "typescript";
+import { stripTypeScriptTypes } from "node:module";
 
 // Inline only local code and raw PCM, never corpus strings as executable HTML.
 const scenes: string[][] = [];
@@ -31,10 +31,7 @@ for (const key of ["tko-01", "quiet", "busy"]) {
 }
 const source = (name: string) =>
   readFileSync(new URL(name, import.meta.url), "utf8");
-const js = ts.transpile(source("player.ts"), {
-  target: ts.ScriptTarget.ES2022,
-  module: ts.ModuleKind.None,
-});
+const js = stripTypeScriptTypes(source("player.ts"));
 const page = source("player.html").replace(
   "/*PLAYER*/",
   () => "const scenes=" + JSON.stringify(scenes) + ";\n" + js,

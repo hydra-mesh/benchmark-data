@@ -1,4 +1,4 @@
-export declare const speechIds: ("turn" | "attack" | "advantage" | "result")[];
+export declare const speechIds: ("advantage" | "attack" | "result" | "turn")[];
 export declare const noiseIds: string[];
 export declare function scene(id: string, lines: Buffer[], noise: Buffer[]): {
     inputs: Buffer<ArrayBuffer>[];

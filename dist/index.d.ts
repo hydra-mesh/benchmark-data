@@ -15,12 +15,12 @@ export declare function prepareDataset(id: string, options?: Options & {
 /** Require all selected files locally. No cache or downloads. */
 export declare function validateDataset(id: string, options?: Options): Promise<import("./core.js").Dataset>;
 export declare function validateCollection(options?: Pick<Options, "root" | "signal">): Promise<{
-    manifestSha256: string;
-    count: number;
-    external: boolean;
     id: string;
     version: string;
     manifest: string;
+    manifestSha256: string;
+    count: number;
+    external: boolean;
 }[]>;
 /** Complete pinned headword list. CMUdict variants share one headword. */
 export declare function loadWords(language: "nl" | "en", options?: Options): Promise<string[]>;

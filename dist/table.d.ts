@@ -55,29 +55,29 @@ export declare const variants: readonly ["quiet", "dice", "fan", "dog", "busy", 
 export type Variant = (typeof variants)[number];
 export declare const duration = 160000;
 export declare function schedule(variant: Variant): ({
-    startSample: number;
     id: "turn";
     seat: "A";
     words: readonly ["mijn", "beurt"];
     text: "Mijn beurt.";
-} | {
     startSample: number;
+} | {
     id: "attack";
     seat: "B";
     words: readonly ["+attack", "+roll"];
     text: "Attack roll.";
-} | {
     startSample: number;
+} | {
     id: "advantage";
     seat: "A";
     words: readonly ["ik", "rol", "met", "+advantage"];
     text: "Ik rol met advantage.";
-} | {
     startSample: number;
+} | {
     id: "result";
     seat: "A";
     words: readonly ["achttien"];
     text: "Achttien.";
+    startSample: number;
 })[];
 export declare function tabletop(variant: Variant, clips: Record<string, Float32Array>): Track[];
 /** Add repeatable background noise at the requested whole-clip signal/noise ratio. */
