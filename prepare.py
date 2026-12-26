@@ -181,6 +181,27 @@ def render(name, cache):
                 answer.encode(),
                 dict(language="nl"),
             )
+    elif name == "brand-actions":
+        raw = (cache / "corpus.json").read_bytes()
+        check(sha(raw) == spec, name)
+        for j, actions in enumerate(json.loads(raw)):
+            yield f"trace-{j}", [json.dumps(actions).encode()], None, {}
+    elif name == "clock-pair":
+        waves = [
+            wav(
+                array(
+                    "h",
+                    (abs(i % p - p // 2) * (32768 // p) - 8192 for i in range(2560)),
+                )
+            )
+            for p in spec
+        ]
+        yield (
+            "cycles",
+            waves,
+            None,
+            dict(language="en", nonSpeech=True, ppm=[-100, 100], packetSamples=320),
+        )
     elif name == "placement":
         for j, (tokens, devices, expected) in enumerate(spec["events"]):
             scenario = dict(
@@ -263,8 +284,8 @@ def render(name, cache):
 
 def prepare(name, version, local=None):
     check(
-        (local is not None) == (name == "nl-scenes"),
-        "Only nl-scenes needs a local lab directory",
+        (local is not None) == (name in ("nl-scenes", "brand-actions")),
+        "Supply a local directory only for nl-scenes or brand-actions",
     )
     if (
         name == "fleurs-balanced"

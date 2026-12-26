@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "clock-pair",
+  "version": "1.0.0",
+  "task": "audio-fusion",
+  "external": false,
+  "cases": [
+    {
+      "id": "cycles",
+      "split": "smoke",
+      "inputs": [
+        {
+          "path": "cycles-0.wav",
+          "sha256": "9da498137fa8a8bfa5f588601d8363c5ef5895d2cabd40771d2b6f0e0c833b77",
+          "bytes": 5164,
+          "samples": 2560,
+          "startSample": 0,
+          "sampleRateHz": 16000
+        },
+        {
+          "path": "cycles-1.wav",
+          "sha256": "b6a1f04f4101b8d89a725c8a05b8fde21a98fead431471c9cfa22ff41ada19c9",
+          "bytes": 5164,
+          "samples": 2560,
+          "startSample": 0,
+          "sampleRateHz": 16000
+        }
+      ],
+      "reference": null,
+      "origins": [
+        "clock-pair-cycles"
+      ],
+      "language": "en",
+      "nonSpeech": true,
+      "ppm": [
+        -100,
+        100
+      ],
+      "packetSamples": 320
+    }
+  ],
+  "source": "https://github.com/hydra-mesh/audio-fusion/blob/6daa4dc4feeca9144a597feb6b330b07e4ca9e2f/diagnostics/long.mjs",
+  "revision": "6daa4dc4feeca9144a597feb6b330b07e4ca9e2f",
+  "license": "Independently generated triangle waves. No code copied.",
+  "synthetic": true
+}

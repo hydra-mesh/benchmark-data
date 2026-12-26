@@ -57,7 +57,7 @@ def validate(root=Path("."), target=None):
     seen = set()
     splits = {}
     found = False
-    entries = load(root / "catalog.json")["datasets"]
+    entries = load(safe(root, "catalog.json"))["datasets"]
     check(entries, "empty catalog")
     for item in entries:
         key = item["id"], item["version"]
@@ -114,7 +114,7 @@ def validate(root=Path("."), target=None):
             for origin in c["origins"] + [f["sha256"] for f in c["inputs"]]:
                 used = splits.setdefault(origin, set())
                 used.add(split)
-                check("evaluation" not in used or len(used) == 1, origin)
+                check(len(used) == 1, origin)
             end = []
             for f in c["inputs"]:
                 metadata(p.parent, f)
@@ -125,13 +125,20 @@ def validate(root=Path("."), target=None):
                         and type(f["sampleRateHz"]) is int
                         and f["sampleRateHz"] == rate
                         and type(f["samples"]) is int
-                        and f["samples"] > 0,
+                        and f["samples"] > 0
+                        and f.get("bits", 16) == 16
+                        and f.get("channels", 1) == 1,
                         k,
                     )
                     end.append(f["samples"] + f["startSample"])
                 if verify:
                     b = read(p.parent, f)
                     if audio:
+                        check(
+                            len(b) >= 44
+                            and int.from_bytes(b[4:8], "little") == len(b) - 8,
+                            k,
+                        )
                         with wave.open(io.BytesIO(b), "rb") as w:
                             check(
                                 w.getparams()[:4] == (1, 2, rate, f["samples"])

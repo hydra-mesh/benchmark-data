@@ -70,6 +70,16 @@
       "id": "fleurs-balanced",
       "version": "1.0.0",
       "manifest": "data/fleurs-balanced/1.0.0/manifest.json"
+    },
+    {
+      "id": "brand-actions",
+      "version": "1.0.0",
+      "manifest": "data/brand-actions/1.0.0/manifest.json"
+    },
+    {
+      "id": "clock-pair",
+      "version": "1.0.0",
+      "manifest": "data/clock-pair/1.0.0/manifest.json"
     }
   ]
 }

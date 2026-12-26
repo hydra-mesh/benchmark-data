@@ -11,3 +11,5 @@ __pycache__/
 !/data/nl-scenes/1.0.0/manifest.json
 /data/fleurs-balanced/1.0.0/*
 !/data/fleurs-balanced/1.0.0/manifest.json
+/data/brand-actions/1.0.0/*
+!/data/brand-actions/1.0.0/manifest.json

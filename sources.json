@@ -397,5 +397,10 @@
   "fleurs-balanced": {
     "parent": "fleurs-paired",
     "targetRms": 0.02
-  }
+  },
+  "brand-actions": "7170cb2ffe53244d44ff4d5cfff3d78cf712c9b520a3c14b179e786a70f8c691",
+  "clock-pair": [
+    256,
+    512
+  ]
 }
