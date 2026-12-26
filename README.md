@@ -12,7 +12,7 @@ own the models, measurements and scores.
 Use Node.js 22.18+ and install the library as a development dependency.
 
 ```sh
-npm install -D git+https://github.com/hydra-mesh/benchmark-data.git
+npm install -D git+https://github.com/hydra-mesh/benchmark-data.git#v1.0.0
 ```
 
 ```ts

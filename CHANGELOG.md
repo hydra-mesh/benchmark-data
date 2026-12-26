@@ -2,12 +2,17 @@
 
 ## Unreleased
 
-- Added Node cache inspection, budget-based cleanup and bounded WAV replay.
-- Coalesce concurrent source downloads and enforce cancellable per-attempt deadlines.
-- Gate API compatibility, test coverage, large-file replay and versioned GitHub releases in CI.
+## 1.0.0
 
-- Added an MIT license for the library and original documentation. Dataset terms remain unchanged.
-- Grouped Node preparation recipes and reorganized tests. Public imports and dataset paths are unchanged.
-- Reject conflicting hashes or byte counts for a shared file path within a manifest.
-- Updated fflate to 0.8.4 to address [GHSA-px8p-9vwx-vf98](https://github.com/advisories/GHSA-px8p-9vwx-vf98).
-- Added package installation, catalog consistency and build checks to CI.
+First stable GitHub release of `@hydra-mesh/benchmark-data` for Node.js 22.18+ and browsers.
+
+- Load versioned inputs and references from 40 dataset versions, including an offline Dutch and English FLEURS set.
+- Replay synchronized microphones and simulate laptop and phone recordings with room impulse responses.
+- Stream long prepared WAVs with `iterateSpeechBlocks` and inspect or trim the Node cache with `cacheInfo` and `pruneCache`.
+- Verify source hashes, reject conflicting manifest paths and retry transient network failures with per-attempt deadlines.
+- Check TypeScript compatibility, package installation, coverage and memory budgets in CI.
+
+Install the attached tarball as a development dependency or pin Git tag `v1.0.0`.
+The [library license](https://github.com/hydra-mesh/benchmark-data/blob/v1.0.0/LICENSE)
+covers original software and documentation. [Dataset terms and attribution](https://github.com/hydra-mesh/benchmark-data/blob/v1.0.0/data/README.md)
+apply separately. External recordings are prepared on demand. No runtime dependency on Hydra production libraries is required.

@@ -5,7 +5,7 @@
 Installeer met Git en Node.js 24. Het pakket bevat de gebouwde ES-modules en TypeScript-declaraties.
 
 ```sh
-npm install -D git+https://github.com/hydra-mesh/benchmark-data.git
+npm install -D git+https://github.com/hydra-mesh/benchmark-data.git#v1.0.0
 ```
 
 ```ts
