@@ -160,4 +160,4 @@ De laatste tien gevallen staan als lokale import in de catalogus. De eerste zeve
 alleen in de inventaris. Deze aantallen gaan over geïdentificeerde invoergevallen.
 Optionele muziek, modellen, toekomstige corpora en combinaties van akoestische parameters
 zijn niet als afzonderlijke geblokkeerde gevallen meegeteld.
-Zie ook [lokale aanlevering en voorwaarden](protocol.md).
+Zie ook [lokale aanlevering en voorwaarden](../README.md#grenzen-en-toevoegen).
