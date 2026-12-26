@@ -402,5 +402,693 @@
   "clock-pair": [
     256,
     512
-  ]
+  ],
+  "crd3-sessions": {
+    "C1E001": "148d080e1746e2592e1b23f7087b4ef1fd2e7676a79c9e8cc92a30b65a574a37",
+    "C1E002": "9e85339711f0c20303b54760948bcc1f51c48d3defa178dc20833f6eac7a55da",
+    "C1E003": "f7af97ca33e21afad7a723454383ac38777e3e21b26973b1d04e2eed6bd02a7c",
+    "C1E004": "69ea4cf0bedcb48f9e2b491e160442fd2dbfae62cd7f64941dab5a40a8b1b81c",
+    "C1E005": "033d76d2a145121b436962854f46c98c54c734a4e01232232418b21088a1484c",
+    "C1E006": "f61363142d9d0c30a97b584fec156981be44960f10295d7571c75eef025c5710",
+    "C1E007": "4efda22b4f10af5abd34178a41069218c80a8a1fb3e37ca3a706ede9a293603d",
+    "C1E008": "bd02aa2f735227b7ee85cd266b05e3855da525bda2593d1a7061951be69a2320",
+    "C1E009": "ef3f413320c92e87965dc1fcf1d90e0667822403f117e769124c7de4087c3fbf",
+    "C1E010": "b114255bc04d76979790bdfdc36544ee0539f43b562cf7d5ac4a3a607fa593aa",
+    "C1E011": "2f94b03bba25ba4dc225205f68d140dea5f9e14028bde78a0287a0a837a9d852",
+    "C1E013": "718de89a8033686bc3df0f2cf0095ae3195f83ef6f5c7088fb392c01a3f76bad",
+    "C1E014": "387f2d2f0c948836b755f62accc24c7cb9d5947ffb9cd5edaa5e0413dc06fcd9",
+    "C1E015": "6195ee3dc782b912eb9ee6ae016d2ca4df926232f04b513f05139f6a1bb904a6",
+    "C1E016": "b947128c5853ce2b80d19f727889f345a6ef61fc9567ea2683853d749e347db2",
+    "C1E017": "f2649e4f8ea4c0b2c64382037fe8412f65066ffcbb5f2df7654175962f52bb65",
+    "C1E018": "a41ddbd2649377b9769bcb113bd008a4a54b4966d4e5ef8081c2d715c7faf09f",
+    "C1E019": "7c857d89ee3b9d7bd602541e5e88f7a273ae87bbcfed5da74a7ef4316f350d0d",
+    "C1E020": "44cbf41b78d25fa3867107be6b16d9d2ed849c3568a393a9a546314e7479e494",
+    "C1E021": "698951f8199220af6cb7adf2889e3a42c45905d36a413beb4a8f3cdc265c2252",
+    "C1E022": "67e1e95166f26b5c46e5f76dcae399c65e1cd86fbb95833958723a042694d27b",
+    "C1E023": "13402dbc67360f4ae795268a3758c75fcb3d59e4d9678143c2dc7d47021fd81a",
+    "C1E024": "75966b91066853e892a28e828f02470a118532130cc5bbd227834edd14b4b685",
+    "C1E025": "7ff31e8a1a08d254f08f3fd9b94d98143ad472d6bfc8a4fe6045cf54de2b8254",
+    "C1E026": "c291b86765788adb4671cb87c98a13c2b141f258392ec3a4df5b768c0432d749",
+    "C1E027": "615905115e2cb64798005c1d2362cb620708180f776880537653c0e03be12914",
+    "C1E028": "3dc2ace1aea7d85c76c204dbcb54525143c267ffcc83331f28a8adebea226de9",
+    "C1E029": "362c07cb275a2474d49ae9c9a34813c5b27e2ac189d23d27568c46625086c29a",
+    "C1E030": "0835331affe33126b691df16e3fb90c6bcfd050281497370249932826795734c",
+    "C1E031": "360172f80b70722859642a81b20195d12a15aae235c35796eac7b6ccf5c439c8",
+    "C1E032": "755d50dc16902faa649dc342ea84e7f3e63f8c58786af0beb6679ab67d5a57a9",
+    "C1E033": "811cdc4d6f291c42f9fc999070825d11c155cebf5d67d15d5dceee7be01b1d0f",
+    "C1E034": "45329fa84d150cf5a7cdf74c1ccc91824efe839f3cf68790c35e14542afd3f23",
+    "C1E035": "93ed4e6b020d3cbe4ca8cf3f9d15d7fc77daa256168c65324cac546ef8cd884d",
+    "C1E036": "09a9826952700ad55cc1756d5858f26af768854e47f044e579bc1743c85a9382",
+    "C1E037": "1b6763dd65ebe8b9573286dcee91ab55e8e4baebad2c86cd406a1edc5b29e4b4",
+    "C1E038": "7c5ae6a6ddc42fe500857f7564a187da428126d7c38246d9dabd7a319465eec3",
+    "C1E039": "5969300ade799b645b8a841702f8dbdddfba6c0fddd76119824f5a543d61cc72",
+    "C1E040": "a357d7680cdf2c522f9107a084579dabceccf27da040066c92048538be4e1da4",
+    "C1E041": "d99fcaa4c399d6fa388338c1e9f94f22a6f181c9bf6c63221107de6952faa87f",
+    "C1E042": "d09d00995372d35b85be9d0917b34e7bb782c64c257b919bc71265be7ac30b16",
+    "C1E043": "0e546c896231836e773877769c16c6a8132fabcc37ace4bc714c7746e47f574b",
+    "C1E044": "22b03c79d17f6a7de6a759fd588811162ea804577c687e7d6701fd7b74e95601",
+    "C1E045": "3b3ab74d436079ecad6b03de6dd81c1d0c30891843e48f0bb9940c6a15a2c8c2",
+    "C1E046": "1d43c45b394a0720029a9ad703ae8fb53f989ce926ec4fbc7d3a40b2c797e2a6",
+    "C1E047": "6af78284e5c8be71ed7541a93fb2acf3bd70e2af834b2229f23c5c94d3c6276a",
+    "C1E048": "01ceb712a78f5b5e2e540877ebd588413142b5a3d9285c65bfae8ff94a4d06f6",
+    "C1E049": "fea42648ba778ebebfe3623bd4a5f96a944fd06680f19d92bb36aa251de359fb",
+    "C1E050": "46bd27fda3efd08bb86d646183622ed9ca248bf47e7a53f3c6df9395d032cb04",
+    "C1E052": "00146d6eda8a95c95910a7be8ffa2d7051721ff25d5360e136ca2895d4d91d14",
+    "C1E053": "d99d7ce92dc935ea7d4bddf5b8cd06d843e2e585489dea4661281bab0aa7ee25",
+    "C1E054": "c63e285f40a0e76dddb2c55f9dbf6b62d660bd3b83c63e266935af3c4c7eec15",
+    "C1E055": "603d95786cea0dbfc19b3d1b51b8522d3bfe13ab898a48daaa5b686b7b5dd9ba",
+    "C1E056": "0df03bfff307b23fb9f76ef0b8968622a94c3c8c13e4972645885af1a4450784",
+    "C1E057": "7b4753333aa7add8a16c4ba59b0bc1160eacfcb36af591bbdf300581dcbcdff1",
+    "C1E058": "aa200484e802aa67a5c17774d8fcbd20d9d2eba8a2a1e02d18908bb2fc23d110",
+    "C1E059": "779f3a06f13a0011831b7fd801cfc60ad6cfbcf7d278cdf849282f0823d06220",
+    "C1E060": "f6e2cd9cc7ca18c4a8cfd1eb59d29f4b7bbe0b257de703445af0f6c5dd99611f",
+    "C1E061": "74861ff7513f44d12a39c0dfd8d5697da588d366eeb7840879cad6aabb8dfbae",
+    "C1E062": "e14bb2c57afbac30da301b100c5b6a8783537bf9ccb542f37841f3bbe32a9103",
+    "C1E063": "3dc41878a884248935f9cc7712f3e12556e533a259ab9e6ff820e051643e7389",
+    "C1E064": "4fd60bf48c3b5762b7af0c94038ec755a1ec7af9119057ee1d39efbf5d117012",
+    "C1E065": "4750042d65c72bc002a7b765a600a92410eb963ffd1c1e7ef6f9a780d78b7c3b",
+    "C1E066": "b8e4a7237884d6438cb0b6758c4ea65538dd96e4d039e6f2ca2f2d85adf96dc1",
+    "C1E067": "8aaeef14e7122be2693d6e0a0ea4cddbbffcc216ef9796f268f2e680b55067b2",
+    "C1E068": "61df4aee91293f386d42874a0ff4688bb51c6450b3cda5ce00a6c6305c458417",
+    "C1E069": "a55fc7f1eb22dcedfb7acf433bb971002a3e7881b6345bb0baa53e15bcfe0bfb",
+    "C1E070": "2da898cbc8194aadeed185e5138d16ba8cd42ee8bc487b1c5014aae66e79a4ef",
+    "C1E071": "1bd4e9f5fb6dba27623f122a3c933426c338a399729c4f216a2e0cee92a1d0ef",
+    "C1E072": "b04b57c182c5e1d15d17c164ee1238cda39019eef723bd25ef09b377ef54e035",
+    "C1E073": "0759090b61ee244bd2dbaec1a6744c6ea791215fd3f3b35bd802c48c9a65e036",
+    "C1E074": "9ac44494a85c1a5f645604abcc079fe792223fc662e692d47c557088daac6bc5",
+    "C1E075": "0b88826b333162d1d7aaeafc89e013a6a38356aacfa0ef18b0a18e03f7aa9753",
+    "C1E076": "29df1e4147f18f6245fbf98ffceb127f5c6f016594fff89dfc77d38e7a72c36d",
+    "C1E077": "70153a83bae517a5f9366def9c3c6935e9aec604e18f54b1ba2a8824e7059819",
+    "C1E078": "431c896cf30a78b92ddc3368079ddf7993d8efafab2dda3a49ba90208a5a9161",
+    "C1E079": "049144d8947a800d565294e54635be6726c861c62edb5ded71c4dfa6f5a0bafd",
+    "C1E080": "08064be68d4c07555c4510aa05f1ca97f965d833a5d0509f699f2f7efcd5c458",
+    "C1E081": "0eac3b8606a3e3b6be5215ca5a44518d1038825f59eda63fc05b5a359803629c",
+    "C1E082": "d2e73ec7fd99d3048f000498c3d70601f30b5e536778b38e2da0abebf9f832d5",
+    "C1E083": "76594a7b584ed13db60229fb560a709f87e254b127f463f0f58c74a135c54d8e",
+    "C1E084": "785022b6a6ecc09c2759e2936ea1cce44978406d0cd805c0426bfee7814f4d80",
+    "C1E085": "8bbbae96498de6144cb98e295c956924dd780c32caa841cba34c0970f5f5c8cb",
+    "C1E086": "fa4a37da844b3438fea2cccfcca993653ee6fd3a737c4f7b7ad236f8cd6db59a",
+    "C1E087": "a7f797bb06ac878d66817408f251582fd32d46c5b4c9742e7692380dc3f3c824",
+    "C1E088": "b125e060c71833ecef9023f12099697efbcff125e165002b82954b5a1783b106",
+    "C1E089": "7a767755208b88db53751356d0d5444cbceb330fde4b1dcff4967eee00724938",
+    "C1E090": "463fa23c8646a69b1b7094317f5b372fda9d5f1eca1f6d7a0c0ae758b92260aa",
+    "C1E091": "74a943cdf4b44a42ba1411cde6e3e7e7a6e30379fe6880e84077a224eca1ab73",
+    "C1E092": "85a06a92f200c008607b8e7545524867f5e4bb99b25b6d24cd3796844e57cc53",
+    "C1E093": "62c81b9662e5c798fec9a7d7515e6a87be4c5da1047e2729fc177708625cb509",
+    "C1E094": "b62197f8671e52ed0069e2e885f019910a3b0d18294fe0a7db1a29d3f9ebbb5e",
+    "C1E095": "99e561c539a94dedd5761f31a5728f9cfebf36c2abb47dff2d34f8bdc79a0ff5",
+    "C1E096": "0d6f904121fa48fb0f8cac4910f2d432257ab31502c877fc88862ee633fa6d1f",
+    "C1E097": "d826be1012a39701a3548517c14c216d9710f99f251b339869a49e5c6a5595ce",
+    "C1E098": "d2baed7e3d0939c991fcbd0e3012417ffe05c517a780892618474f25e172ffdd",
+    "C1E099": "80e1201de6ccff429af0af4c3215c403116377dc0279f52a146309bb6b997ee1",
+    "C1E100": "7af5d2a30badae038d70db3bb10997990f1d760717cc4874cbea260dd44c77df",
+    "C1E101": "c0ecc317840a2b3b6c7fa24ce98cc0afbe1ad35c4bc321cf664b7e19157fd7f9",
+    "C1E102": "aefad69858f554f2b421e420bba7b45f00a26f9e6f48906f25d7c27d957eaadd",
+    "C1E103": "140b49c985a765040df7598b8b02b7f047f0569ed4c40cc65cfa8b6aafc1eef7",
+    "C1E104": "c4df5860a68f8aaa03704959e4be0e52451edb2195cbf54a4744ab8df7e238cf",
+    "C1E105": "5b18d8f04b6c372b68c7ffa0fe34b3acf5c9b16483f1386cb60be79f8aa997bd",
+    "C1E106": "6dcf5dcbc457baf87bb2cd94c928d0fc555d817dcf0e126318c6159641acd6dc",
+    "C1E107": "cd9a2f52feb5906374941383a8d3b19e93242380944f34164d69cfb2d53b3231",
+    "C1E108": "bfa6f2daab446d023ea3a46ba9ec97edbd5e749f6523c2a5d3c09c7f127829d2",
+    "C1E109": "3b0e0a484045937685c17bd5a3af1010df23716bfd07e7a720a7768c7c95f868",
+    "C1E110": "313185946f01e7a2ecebf3ff22a524b1e0328ab84722fef9e06622387618823b",
+    "C1E111": "e7fd71633810e8f0e77c47bf0e885a68f71860333204655a3bf0187788854917",
+    "C1E112": "27b830ef333acbcbf7884949822889330acef24a8d0481339cb040cd87b032ad",
+    "C1E113": "f529afa7be74d850ed80ca7d79dc7063a20c0cc030a12e8b2ab32bcc664454ba",
+    "C1E114": "5d32deae3df6b932df2fa5be17620d60abee6991a2e1ffb647b614b8feebed98",
+    "C1E115": "f49743f3208e55de18bbc504ef25e58f3fa8a120f850c1ddd5d1f4f9d715f581",
+    "C2E001": "7c6d17d99afc314f6e35bdb20d90b665da0b3267336489d9047d7361f9863860",
+    "C2E002": "b40521440f2736da58b1401176f978bbf76c1c3978122a2230bde3a4539486a3",
+    "C2E003": "8d071d341d4e2228b1244e95550012b02360b5eb6571db28cbb56c4e82e74f82",
+    "C2E004": "ec2a2d5b58de58078eee7b3ad42becd59aea77691475202013346ec72a2a5b44",
+    "C2E005": "54ba5ffc0d01ee0d4f99688bb2c29666a988f522536d51ddc474406c4cbd5258",
+    "C2E006": "ea9870cd7952b409d413b9089b4d4f8c728174760dcb6444777bcb64dbb12f7d",
+    "C2E007": "cc97cde82c2eaaf7b73f834ed962db6df1ef5df3835070e89af95f23fb996a7e",
+    "C2E008": "dcce9cbbf94929f99d3e74ec2607d2181eccd79775aa69e773fe3e1188ee0b4a",
+    "C2E009": "c5e0877839b7a1c34ab350f906787962d2beae68ce96a6ded8193081588f5ef3",
+    "C2E010": "e68b6c42beade7861ff917f8ea11ca23ac91f4cf1d326a07634345026edafaa9",
+    "C2E011": "f1dc127925b2c7c02561136e40aa5897464c9d9d987707e28bd6843eb07bdad8",
+    "C2E012": "5ca519cfa24240b7766e280cbf89c4265a325ce67ffe3ffff93b76ad862f6fc6",
+    "C2E013": "61d92ce2337e490f7203b896a3d20cd26d8155f308f4b49ef83877c434440a78",
+    "C2E014": "d2c26ec06edea23ff9c50685b344baf3e6d708e44e9f32177ef1351bfc95b3a0",
+    "C2E015": "5816825deb5450bc8f742363add7d893dfe1482927ad34b7c343d4ba57a4db01",
+    "C2E016": "9c3f47f496e85f980071febd825fee9621fb0db4a47514b05dcadf2e3eee3289",
+    "C2E017": "65571fed8d4f638364aea285b058e80526f814ed9e75c5187f2f91cd64ba0980",
+    "C2E018": "e0ed6f79635283231304ca45d8c8db7d55afe9aa06f658ba674b756cb6618f0f",
+    "C2E019": "2d67264163149c8fbc063643eac4ab0b8a76f78c07373a27645f730e25804c6b",
+    "C2E020": "7c93c4790e36a89d8ddaa9c23e934b49becf4143a4068e44253b75bfe24f124c",
+    "C2E021": "69071b4898e9bb04f2bc003b830d50f905ad377de4e13f9732b0cedd2d2a07b6",
+    "C2E022": "b53fee406fbc592096b289e02dbfe71e962dd2d972829a7a0ed6dba9df2a2348",
+    "C2E023": "d9ebf181e3ec3f3f03ce60700eab6bbac039a7c1d0a170ae87e0f24d17c60674",
+    "C2E024": "ed014c6c39cb6e14c12b193442f029cef34a6f85b1473405fc3e83edbedd7772",
+    "C2E025": "b1b4f5878ef25c1552c6878d6391aa777de836ea6876f9464c3ae61170cad877",
+    "C2E026": "9df6ecc87c704f52bc69e70727182e8386d41c1827ca32c84daa32e106b5fec9",
+    "C2E027": "b19ddcbabcfd756ca18356fd8e6dc2d64db582bd4c9bb0f3a38e52d7f9e1095d",
+    "C2E028": "b5b09e65980b7ce2c3619950a2ac6bf25cd8a86a240cd09cd94a583e383b6313",
+    "C2E029": "8d2bcb5d118e96a1738ea5556661c7e666fcfc02bf030d4bc85e183fa406e742",
+    "C2E030": "9765aa56ddc6513b65bf1a5e9cd9e524f021bd0a11ad90e83d4b9b65ad266a09",
+    "C2E031": "4269aa67235c66a186481fd4b5d1ca7d834bc1f6a1545d8e88a2b90fa06acdec",
+    "C2E032": "9e35cacab23b75cde99f3d85f11ae9c5b39a10e3eb102c6f87aaed5291fbe734",
+    "C2E033": "85d9b4e8d802bacd07c7067452264826cb7617c2da99028a4a21ef283041e267",
+    "C2E034": "e8cf02e04123fd6f2900b5d8f5551719c86f9141d4bc3cfe214e82f34ff1402f",
+    "C2E035": "d911470504f0d9e700dd4b13049cede7b8d02be77627614e0f9c226058a87f6f",
+    "C2E036": "bd7321c852cc5ef7eb4b57cc25f1cab3a0dd9388f46599367bfb5a8e2fb9c776",
+    "C2E037": "01e1eee0554ebbbf717a3b3f0abb5a0712629b66665cc145e137ffbf803e1158",
+    "C2E038": "64060ede7cb895c3ba261c64f542bf78b52152ce5f52481d33b7c4e271cf5db7",
+    "C2E039": "0c8ee22ebe52e1cfbb5e3e0190dc867e543501713d66a32f0856939dba790563",
+    "C2E040": "d59e278b548937e8533ac2413a9e1652bef441ed2b26c5dae95404520831d58b",
+    "C2E041": "1782e43d9820022101573d1c0ab431af8238f50c82b8118b4831cecfeef30bb8",
+    "C2E042": "96cf100fd1de2a38177dffb9fc8d2f98a3b2c66e65737b35d0c0105f91d27605",
+    "C2E043": "e478482457f577e6e51494f3af05fbdde30ba622b2e22bec6ff4871da447aa80",
+    "C2E044": "af5593dc32c2e40f508224d76899d8df90e7ebc7909f8e6de26e744f69d8bf3c",
+    "C2E045": "151accfdd25761d4a3bb76926c3b38713425aba0e1b3288176d2330927d18ebf",
+    "C2E046": "0efaec98174fa689df0899fd5cf965dd1af1c2a442a6672f0e4544cabeee914e"
+  },
+  "dnd-live": {
+    "keep2-01": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part2/DnD4e_part2.mp3",
+      "start": 21019494,
+      "bytes": 2000000,
+      "sourceBytes": 422469885,
+      "sha": "16acd513743ed73673f40926957170fbe0ca79a750a57b439c3e667d8dcd8eea"
+    },
+    "keep2-02": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part2/DnD4e_part2.mp3",
+      "start": 63058482,
+      "bytes": 2000000,
+      "sourceBytes": 422469885,
+      "sha": "82f17dd19270cb082738012d3157c930f5a4ff5ca945e3844b41201c19605709"
+    },
+    "keep2-03": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part2/DnD4e_part2.mp3",
+      "start": 105097471,
+      "bytes": 2000000,
+      "sourceBytes": 422469885,
+      "sha": "bb83f2bee184fc7c3899f27c0d77972a22a4703f31346c70b4d4e4660b7c7be8"
+    },
+    "keep2-04": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part2/DnD4e_part2.mp3",
+      "start": 147136459,
+      "bytes": 2000000,
+      "sourceBytes": 422469885,
+      "sha": "291ea3fb317c1a3fdb7379c1bd24c653cbac9d90caaf686140f4d6c2384ef567"
+    },
+    "keep2-05": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part2/DnD4e_part2.mp3",
+      "start": 189175448,
+      "bytes": 2000000,
+      "sourceBytes": 422469885,
+      "sha": "c89eed540a1f40a3daf0bfc87865324c911777d7a23839fc3c60172e7df4cc32"
+    },
+    "keep2-06": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part2/DnD4e_part2.mp3",
+      "start": 231214436,
+      "bytes": 2000000,
+      "sourceBytes": 422469885,
+      "sha": "7d8e1c25dbb1f258d36a53347ca5cba0d1314f352d485cd30d439dc67ae98205"
+    },
+    "keep2-07": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part2/DnD4e_part2.mp3",
+      "start": 273253425,
+      "bytes": 2000000,
+      "sourceBytes": 422469885,
+      "sha": "a3f7d1ad98e770e2e0ebb8a1ada0289fd45ef8dbf7b4a0e5d9b01cbe9906b921"
+    },
+    "keep2-08": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part2/DnD4e_part2.mp3",
+      "start": 315292413,
+      "bytes": 2000000,
+      "sourceBytes": 422469885,
+      "sha": "334c6ee2094960fb243ba38ea3153fc29781f798d483991a7931d340bd5f213e"
+    },
+    "keep2-09": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part2/DnD4e_part2.mp3",
+      "start": 357331402,
+      "bytes": 2000000,
+      "sourceBytes": 422469885,
+      "sha": "f4673d19640e4787c32087ad5b6ba8692dca13b532ec549017218e0432323af7"
+    },
+    "keep2-10": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part2/DnD4e_part2.mp3",
+      "start": 399370390,
+      "bytes": 2000000,
+      "sourceBytes": 422469885,
+      "sha": "7ac52c4dd07c3a1e6931ade30f1db40f359c59e3c1bfd070ac279d0787057ee5"
+    },
+    "keep3-01": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part3/DnD4e_part3.mp3",
+      "start": 18687472,
+      "bytes": 2000000,
+      "sourceBytes": 375829446,
+      "sha": "7e895687567800b9cd83c5315f067c336a0bfcc9d5561a0ead45f78d62a7915a"
+    },
+    "keep3-02": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part3/DnD4e_part3.mp3",
+      "start": 56062416,
+      "bytes": 2000000,
+      "sourceBytes": 375829446,
+      "sha": "3052794c60d7a6d3d11cde5a250268f0476eaab0df30ec085fa7663e31616854"
+    },
+    "keep3-03": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part3/DnD4e_part3.mp3",
+      "start": 93437361,
+      "bytes": 2000000,
+      "sourceBytes": 375829446,
+      "sha": "70b77a58f77369b9a4e2d29224ead00b3f2be5f14f46007de3c9ae0d57c3b838"
+    },
+    "keep3-04": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part3/DnD4e_part3.mp3",
+      "start": 130812306,
+      "bytes": 2000000,
+      "sourceBytes": 375829446,
+      "sha": "9f53a6764c9c25fd207bd4717c0fb71dc2d69e68c15cd891e7bbf89d12f63d3c"
+    },
+    "keep3-05": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part3/DnD4e_part3.mp3",
+      "start": 168187250,
+      "bytes": 2000000,
+      "sourceBytes": 375829446,
+      "sha": "ae68d09936b7adaef973c3f2ba64e9076bfb86d2d63f808d8d5eb7a2d0c704f6"
+    },
+    "keep3-06": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part3/DnD4e_part3.mp3",
+      "start": 205562195,
+      "bytes": 2000000,
+      "sourceBytes": 375829446,
+      "sha": "2d9c6e74d4c43b762c358042c6321c3763596e280fe2053284b873c3ef85e393"
+    },
+    "keep3-07": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part3/DnD4e_part3.mp3",
+      "start": 242937139,
+      "bytes": 2000000,
+      "sourceBytes": 375829446,
+      "sha": "b9bca230af6e4af1304dd4e5ae70bf77e9244b1ea714ddf8dfd10b4f35283d58"
+    },
+    "keep3-08": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part3/DnD4e_part3.mp3",
+      "start": 280312084,
+      "bytes": 2000000,
+      "sourceBytes": 375829446,
+      "sha": "cc2244a860b9c0e2e00c1b4cd325a57336acea9d2314faa0d99f2f2e7bd23ef2"
+    },
+    "keep3-09": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part3/DnD4e_part3.mp3",
+      "start": 317687029,
+      "bytes": 2000000,
+      "sourceBytes": 375829446,
+      "sha": "2ee28e5a7a95d105b757289ee20574b8d966f26f73b5c42536895b8538e55db7"
+    },
+    "keep3-10": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part3/DnD4e_part3.mp3",
+      "start": 355061973,
+      "bytes": 2000000,
+      "sourceBytes": 375829446,
+      "sha": "8446881592d9580488cac4308e36d8e26575c71ef9636c33d0e11900ba3a2c55"
+    },
+    "keep4-01": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part4/DnD4e_part4.mp3",
+      "start": 10881620,
+      "bytes": 2000000,
+      "sourceBytes": 219712410,
+      "sha": "9f7fcdabe62c5654bbeae35bb268d8df1794e4d5e6aada909aa2a0ef501f546d"
+    },
+    "keep4-02": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part4/DnD4e_part4.mp3",
+      "start": 32644861,
+      "bytes": 2000000,
+      "sourceBytes": 219712410,
+      "sha": "2e2c8484cc8c6b9c95f0fc27a0016afc270a40d7fee6838c5ce56b37c4d3c798"
+    },
+    "keep4-03": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part4/DnD4e_part4.mp3",
+      "start": 54408102,
+      "bytes": 2000000,
+      "sourceBytes": 219712410,
+      "sha": "a680b4df21f9f962ac9cc737236771570eea50982604ca744a7f3557ed99762d"
+    },
+    "keep4-04": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part4/DnD4e_part4.mp3",
+      "start": 76171343,
+      "bytes": 2000000,
+      "sourceBytes": 219712410,
+      "sha": "9e97a442bc7c8bb2db7d9e47113d7b203717b54ea175ab1266f0cae669ba38d3"
+    },
+    "keep4-05": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part4/DnD4e_part4.mp3",
+      "start": 97934584,
+      "bytes": 2000000,
+      "sourceBytes": 219712410,
+      "sha": "d6fc916daf00a8ca74993ea823e8fa6f56056f92fbadf4fe0772b094efd8dd93"
+    },
+    "keep4-06": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part4/DnD4e_part4.mp3",
+      "start": 119697825,
+      "bytes": 2000000,
+      "sourceBytes": 219712410,
+      "sha": "f90dd744fc778aafe36a0bd70db7498d35f9d655790b5e1e7ac63cb00bfdda41"
+    },
+    "keep4-07": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part4/DnD4e_part4.mp3",
+      "start": 141461066,
+      "bytes": 2000000,
+      "sourceBytes": 219712410,
+      "sha": "b0e18545cd2f2f1dd6b2d1212d4f16c951f4dd5bfbcffd502727ab814d7c45fc"
+    },
+    "keep4-08": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part4/DnD4e_part4.mp3",
+      "start": 163224307,
+      "bytes": 2000000,
+      "sourceBytes": 219712410,
+      "sha": "b1d23e02611ca30a83aaa0647b9dfddf76add1a51a7b05ff0b0b3e79d26d7430"
+    },
+    "keep4-09": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part4/DnD4e_part4.mp3",
+      "start": 184987548,
+      "bytes": 2000000,
+      "sourceBytes": 219712410,
+      "sha": "d3f3abb713c31efa3f3c642528b065f81538d6e376c8f3fa21b690c31b567ae2"
+    },
+    "keep4-10": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part4/DnD4e_part4.mp3",
+      "start": 206750789,
+      "bytes": 2000000,
+      "sourceBytes": 219712410,
+      "sha": "b62cf74a04679a118af388e51e64b2724c3b7e661e6cb1f761d486be17dfee0d"
+    },
+    "keep5-01": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part5/DnD4e_part5.mp3",
+      "start": 14362050,
+      "bytes": 2000000,
+      "sourceBytes": 289321004,
+      "sha": "9bd6322cd0016f94fc1c8f46ecfab56784d63f350c3472a8ea32f0a7e2e02243"
+    },
+    "keep5-02": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part5/DnD4e_part5.mp3",
+      "start": 43086150,
+      "bytes": 2000000,
+      "sourceBytes": 289321004,
+      "sha": "7199cc5edf9f30a75233ae07c8975e8d9b16d79c4be13884be88904eecba820a"
+    },
+    "keep5-03": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part5/DnD4e_part5.mp3",
+      "start": 71810251,
+      "bytes": 2000000,
+      "sourceBytes": 289321004,
+      "sha": "6f44771489ad7f80080134e1945d512b4e23ceb446aceda1aa3158c0454c0a0a"
+    },
+    "keep5-04": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part5/DnD4e_part5.mp3",
+      "start": 100534351,
+      "bytes": 2000000,
+      "sourceBytes": 289321004,
+      "sha": "85de62b9c7dbcc299a483a6ca10dc3cc4329129f19b9da1d2e376e6d7c7f9bc1"
+    },
+    "keep5-05": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part5/DnD4e_part5.mp3",
+      "start": 129258451,
+      "bytes": 2000000,
+      "sourceBytes": 289321004,
+      "sha": "dc88bb940b5770367cccd5f990d28df32ebdb020f6c96ee41e3ef87edc9d0bae"
+    },
+    "keep5-06": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part5/DnD4e_part5.mp3",
+      "start": 157982552,
+      "bytes": 2000000,
+      "sourceBytes": 289321004,
+      "sha": "93f7e576de7df50aa0f1d90504fea7a4c1e06119aaaf6f91cb4eebb6badbd2fb"
+    },
+    "keep5-07": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part5/DnD4e_part5.mp3",
+      "start": 186706652,
+      "bytes": 2000000,
+      "sourceBytes": 289321004,
+      "sha": "86335a18316863a812c8c9b5601d1b352a6506c5a9688f2f62f5ca4082e21ab4"
+    },
+    "keep5-08": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part5/DnD4e_part5.mp3",
+      "start": 215430753,
+      "bytes": 2000000,
+      "sourceBytes": 289321004,
+      "sha": "e3b8c51c717fd1fbffa97a3ee0059f06dbcb640c0e7ce063211027dc91cecb9b"
+    },
+    "keep5-09": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part5/DnD4e_part5.mp3",
+      "start": 244154853,
+      "bytes": 2000000,
+      "sourceBytes": 289321004,
+      "sha": "7d371d37c1804dc7d8b7013f1d0220bfe164bc66bb77ca125b1f79b0019b8f99"
+    },
+    "keep5-10": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part5/DnD4e_part5.mp3",
+      "start": 272878953,
+      "bytes": 2000000,
+      "sourceBytes": 289321004,
+      "sha": "88f4398296204665d3f329c3bf693a768bf8f31874bc3f630b245e157b04261a"
+    },
+    "keep6-01": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part6/DnD4e_part6.mp3",
+      "start": 11486658,
+      "bytes": 2000000,
+      "sourceBytes": 231813164,
+      "sha": "90010c6dfd1caa8751e14c0581b96784605778b3586a5a92cd1393c66e2c4a11"
+    },
+    "keep6-02": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part6/DnD4e_part6.mp3",
+      "start": 34459974,
+      "bytes": 2000000,
+      "sourceBytes": 231813164,
+      "sha": "91c408d708b2b41bcce3a5d4d03e23d63bd4a3effb84fd2c5500eed91686fe8a"
+    },
+    "keep6-03": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part6/DnD4e_part6.mp3",
+      "start": 57433291,
+      "bytes": 2000000,
+      "sourceBytes": 231813164,
+      "sha": "663d6fdf725ca00c91a79f22a8f8ad641b09be5a878b333cadfac80ab52c1bb0"
+    },
+    "keep6-04": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part6/DnD4e_part6.mp3",
+      "start": 80406607,
+      "bytes": 2000000,
+      "sourceBytes": 231813164,
+      "sha": "3c6a1bba2a05a082dfe5d664990254631e0c82d447cc88b8bd9c2040d0072d32"
+    },
+    "keep6-05": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part6/DnD4e_part6.mp3",
+      "start": 103379923,
+      "bytes": 2000000,
+      "sourceBytes": 231813164,
+      "sha": "ddbfdc9d38b303246a286cae526d8ab12c8eccdd2bb94bdd78acb5269f232da2"
+    },
+    "keep6-06": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part6/DnD4e_part6.mp3",
+      "start": 126353240,
+      "bytes": 2000000,
+      "sourceBytes": 231813164,
+      "sha": "4a74be0b8dbe02a965d087823193386f73e72b74ce3efad660c0b65e81129b7d"
+    },
+    "keep6-07": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part6/DnD4e_part6.mp3",
+      "start": 149326556,
+      "bytes": 2000000,
+      "sourceBytes": 231813164,
+      "sha": "e99c00c81def103e2b3e0d758abffc90f0e9658c0203f0438e3bf6130c71945f"
+    },
+    "keep6-08": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part6/DnD4e_part6.mp3",
+      "start": 172299873,
+      "bytes": 2000000,
+      "sourceBytes": 231813164,
+      "sha": "3b0f607ab269e2fbc01e6095daf73c24d0c99234a35a2164c5f81575adf62988"
+    },
+    "keep6-09": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part6/DnD4e_part6.mp3",
+      "start": 195273189,
+      "bytes": 2000000,
+      "sourceBytes": 231813164,
+      "sha": "a542a6f1bfbbe142f7e26a340d0ab23d946a4e1bdb54e947eaf5e80736ae190a"
+    },
+    "keep6-10": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part6/DnD4e_part6.mp3",
+      "start": 218246505,
+      "bytes": 2000000,
+      "sourceBytes": 231813164,
+      "sha": "2a70cdf8929bed7292828a0d3f0647bb7da3ee7eb9a6984ce812434d3161d1e0"
+    },
+    "monday-01": {
+      "url": "https://archive.org/download/cyberninja20xxMondaynightD_D/DnDgoblinroom.mp3",
+      "start": 2999349,
+      "bytes": 2000000,
+      "sourceBytes": 62066990,
+      "sha": "488fea51479b09e2a8c70be4e92f304d5d62b9654e60af6c5f51f79529714579"
+    },
+    "monday-02": {
+      "url": "https://archive.org/download/cyberninja20xxMondaynightD_D/DnDgoblinroom.mp3",
+      "start": 8998048,
+      "bytes": 2000000,
+      "sourceBytes": 62066990,
+      "sha": "30fde8668a994136a2bb09b944efbedb7dc2ebe4fb30f5b28f13598521c9f214"
+    },
+    "monday-03": {
+      "url": "https://archive.org/download/cyberninja20xxMondaynightD_D/DnDgoblinroom.mp3",
+      "start": 14996747,
+      "bytes": 2000000,
+      "sourceBytes": 62066990,
+      "sha": "8b544c29fe0898add708fad459d40c829309057061d5ac4dc1711cb423b73a7e"
+    },
+    "monday-04": {
+      "url": "https://archive.org/download/cyberninja20xxMondaynightD_D/DnDgoblinroom.mp3",
+      "start": 20995446,
+      "bytes": 2000000,
+      "sourceBytes": 62066990,
+      "sha": "065210b184752cbaf2aff7fac9e6eb8a0e536222cbfdb8ef0b616f0ac754c300"
+    },
+    "monday-05": {
+      "url": "https://archive.org/download/cyberninja20xxMondaynightD_D/DnDgoblinroom.mp3",
+      "start": 26994145,
+      "bytes": 2000000,
+      "sourceBytes": 62066990,
+      "sha": "ce60d1637b040c53812f97fad732eaed652d43428c198588501c7dbfed460e87"
+    },
+    "monday-06": {
+      "url": "https://archive.org/download/cyberninja20xxMondaynightD_D/DnDgoblinroom.mp3",
+      "start": 32992844,
+      "bytes": 2000000,
+      "sourceBytes": 62066990,
+      "sha": "c0df1f1117d01c8919de663928940dd1040f94368309b6b2edcec1f7e1d1aabd"
+    },
+    "monday-07": {
+      "url": "https://archive.org/download/cyberninja20xxMondaynightD_D/DnDgoblinroom.mp3",
+      "start": 38991543,
+      "bytes": 2000000,
+      "sourceBytes": 62066990,
+      "sha": "9f338ff335504f494618c181975bc89082da36f84e4e3977f5b56ebca0624d7d"
+    },
+    "monday-08": {
+      "url": "https://archive.org/download/cyberninja20xxMondaynightD_D/DnDgoblinroom.mp3",
+      "start": 44990242,
+      "bytes": 2000000,
+      "sourceBytes": 62066990,
+      "sha": "862c61ec8a713f838c5d4fe9e70311820d36d145ba179420bd5db8dcf4e1955e"
+    },
+    "monday-09": {
+      "url": "https://archive.org/download/cyberninja20xxMondaynightD_D/DnDgoblinroom.mp3",
+      "start": 50988941,
+      "bytes": 2000000,
+      "sourceBytes": 62066990,
+      "sha": "fde701f30d065ab132befec475790017e582c4abe245943223e6ed188718a242"
+    },
+    "monday-10": {
+      "url": "https://archive.org/download/cyberninja20xxMondaynightD_D/DnDgoblinroom.mp3",
+      "start": 56987640,
+      "bytes": 2000000,
+      "sourceBytes": 62066990,
+      "sha": "0120480c882f62c115e7d0f2e031245c71f687cbbc6c55b8a61497ba663d09c6"
+    },
+    "tko-01": {
+      "url": "https://archive.org/download/tkodnd3/MyRecording3.mp3",
+      "start": 16273786,
+      "bytes": 5000000,
+      "sourceBytes": 330675723,
+      "sha": "26f522d4e3b0ff6cc3a1a64131b07616f9428f7de631726abf74dc95df24eeed"
+    },
+    "tko-02": {
+      "url": "https://archive.org/download/tkodnd3/MyRecording3.mp3",
+      "start": 48821358,
+      "bytes": 5000000,
+      "sourceBytes": 330675723,
+      "sha": "763ba6ed16808d2e74dd68903bfe48671bcdfac71b46c1fefc49ad1b6435f4fa"
+    },
+    "tko-03": {
+      "url": "https://archive.org/download/tkodnd3/MyRecording3.mp3",
+      "start": 81368930,
+      "bytes": 5000000,
+      "sourceBytes": 330675723,
+      "sha": "48c76d7437775f6c5f7f5510ece18c161122b8c62b03630aa3283bc692a7d784"
+    },
+    "tko-04": {
+      "url": "https://archive.org/download/tkodnd3/MyRecording3.mp3",
+      "start": 113916503,
+      "bytes": 5000000,
+      "sourceBytes": 330675723,
+      "sha": "16ecc6bed4f8a435235743c4c09ad04a18e2065f6c4c90bf2e40df19b7ff164f"
+    },
+    "tko-05": {
+      "url": "https://archive.org/download/tkodnd3/MyRecording3.mp3",
+      "start": 146464075,
+      "bytes": 5000000,
+      "sourceBytes": 330675723,
+      "sha": "eeefbcd2ca5929db4868b86da810a90a7c68f923c31739e68f018f451cf1d0b1"
+    },
+    "tko-06": {
+      "url": "https://archive.org/download/tkodnd3/MyRecording3.mp3",
+      "start": 179011647,
+      "bytes": 5000000,
+      "sourceBytes": 330675723,
+      "sha": "71f1e13f1461dca3581aa91d42991c1d818a5b843c2af87e9c3d9a9633cad869"
+    },
+    "tko-07": {
+      "url": "https://archive.org/download/tkodnd3/MyRecording3.mp3",
+      "start": 211559219,
+      "bytes": 5000000,
+      "sourceBytes": 330675723,
+      "sha": "a44b01f10998c9a622c03895c98e154f23ef070a6ecacaa2c9b77fc3938753f4"
+    },
+    "tko-08": {
+      "url": "https://archive.org/download/tkodnd3/MyRecording3.mp3",
+      "start": 244106792,
+      "bytes": 5000000,
+      "sourceBytes": 330675723,
+      "sha": "1ad9d9f69b3c46816914de8653051184ac28bb7b7e98772cd8ae753c6e54aa41"
+    },
+    "tko-09": {
+      "url": "https://archive.org/download/tkodnd3/MyRecording3.mp3",
+      "start": 276654364,
+      "bytes": 5000000,
+      "sourceBytes": 330675723,
+      "sha": "f4cc7707cf761d3882bdd460cb63df77c9970db77b67de385a9bb6d4183aa708"
+    },
+    "tko-10": {
+      "url": "https://archive.org/download/tkodnd3/MyRecording3.mp3",
+      "start": 309201936,
+      "bytes": 5000000,
+      "sourceBytes": 330675723,
+      "sha": "094a09bf493f577c442e0cbd0762cea6a0b5d4c9d31f20ef624389218a6aede0"
+    },
+    "keep2-long": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part2/DnD4e_part2.mp3",
+      "start": 28800271,
+      "bytes": 28879729,
+      "sourceBytes": 422469885,
+      "sha": "3503d628976e641f9c88f31fa796521127fc658d76824eaa47588b0f77798d9b"
+    },
+    "keep3-long": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part3/DnD4e_part3.mp3",
+      "start": 28800026,
+      "bytes": 28879974,
+      "sourceBytes": 375829446,
+      "sha": "bc7bb0d467ca201f552145a13a9e20ed46a24a18020be13a10c2acd1892aa387"
+    },
+    "keep4-long": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part4/DnD4e_part4.mp3",
+      "start": 28800229,
+      "bytes": 28879771,
+      "sourceBytes": 219712410,
+      "sha": "471f1e8c0c23e0fc48df9bebd754d646f07927a29f645ee4c4c627d346d2365a"
+    },
+    "keep5-long": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part5/DnD4e_part5.mp3",
+      "start": 28800229,
+      "bytes": 28879771,
+      "sourceBytes": 289321004,
+      "sha": "1346a7b6903bce122f4e720bffaebb200cc3f194f389f431365257d7c3addd80"
+    },
+    "keep6-long": {
+      "url": "https://archive.org/download/UABAnimeKeepontheShadowfell-part6/DnD4e_part6.mp3",
+      "start": 28800229,
+      "bytes": 28879771,
+      "sourceBytes": 231813164,
+      "sha": "667e1ec15dd2a17c332e4befb4064c01d68be31ed83ff7acbd71fde2ddab0d8a"
+    }
+  }
 }

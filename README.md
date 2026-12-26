@@ -97,7 +97,7 @@ De browsermodule bevat geen Node-imports. De download- en schrijf-API voor brona
 [Brondigests](sources.json) · [Gebruik en herkomst](#contract-en-herkomst)
 
 Elke rij zonder versienummer heeft versie `1.0.0`. De omvang telt de uitgepakte invoer en referenties in bytes.
-Er zijn 63 gevallen in Git en 142 lokaal voor te bereiden. Een venster, de losse delen en de
+Er zijn 63 gevallen in Git en 376 lokaal voor te bereiden. Een venster, de losse delen en de
 volumevariant tellen afzonderlijk. Dit zijn geen onafhankelijke steekproeven.
 
 | Dataset | Gevallen | Bytes | Beschikbaarheid en inhoud |
@@ -129,6 +129,71 @@ volumevariant tellen afzonderlijk. Dit zijn geen onafhankelijke steekproeven.
 | [tabletop-variants](data/tabletop-variants/1.0.0/manifest.json) |5|3200496|Offline generatie · controlecondities |
 | [tabletop-notes](data/tabletop-notes/1.0.0/manifest.json) |8|1340|Git · spelfeiten uit tekst |
 | [fleurs-room](data/fleurs-room/1.0.0/manifest.json) |4|9258318|Offline generatie · langere NL- en EN-fragmenten |
+| [dnd-live](data/dnd-live/1.0.0/manifest.json) |70|268803080|Download · echte speelsessies, korte fragmenten |
+| [dnd-long](data/dnd-long/1.0.0/manifest.json) |5|288000220|Download · echte speelsessies, duurtest |
+| [crd3-sessions](data/crd3-sessions/1.0.0/manifest.json) |159|43703458|Download · gespreksbeurten met sprekerlabels |
+
+## Echte D&D-sessies
+
+Laad één fragment met `loadSpeech('dnd-live', { caseId: 'keep2-01' })`. Node haalt
+daarvoor 2 MB op. Voor een hele reeks verwerkt de volgende lus één geval per keer.
+De browser gebruikt dezelfde API nadat de bestanden lokaal zijn voorbereid.
+
+```ts
+import { iterateSpeech, loadDataset, decode } from '@hydra-mesh/benchmark-data'
+
+for await (const clip of iterateSpeech('dnd-live', { limit: 3 })) {
+  console.log(clip.id, clip.pcm.length / clip.sampleRateHz)
+  for await (const frame of clip.frames()) {
+    // Geef frame.pcm aan de eigen streamingtest.
+  }
+}
+
+const { cases: [session] } = await loadDataset('crd3-sessions', { caseId: 'C1E001' })
+const turns = decode(session.inputs[0]).trimEnd().split('\n').map(line => JSON.parse(line))
+console.log(turns.length)
+```
+
+**De audio heeft geen transcriptiereferenties.** Gebruik deze opnamen voor doorvoer,
+geheugen, streaming en foutanalyse. WER blijft onbekend. Iedere opname is één
+microfoonmix. De losse spelers, zitplaatsen en apparaten zijn onbekend.
+Het gaat om openbare Engelstalige speelsessies met mogelijk volwassen taalgebruik.
+De CRD3-teksten horen bij andere sessies.
+
+| Reeks | Inhoud | Bron en voorwaarden |
+|---|---|---|
+| `keep2-01` t/m `keep6-10` | 10 × 2 minuten per deel van Keep on the Shadowfell, deel 2–6 | [UAB Anime](https://archive.org/details/UABAnimeKeepontheShadowfell-part2), [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/) |
+| `monday-01` t/m `monday-10` | 10 × 2 minuten Monday night D&D | [cyberninja20xx](https://archive.org/details/cyberninja20xxMondaynightD_D), CC BY 2.5 |
+| `tko-01` t/m `tko-10` | 10 × 2 minuten Team Klockwerk Orange | [tkodnd3](https://archive.org/details/tkodnd3), [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `keep2-long` t/m `keep6-long` | 5 × 30 minuten aaneengesloten uit dezelfde UAB-bronnen | UAB Anime, CC BY 2.5 |
+
+De manifesten bewaren de originele URL, bestandslengte, bron-ID, oorspronkelijke
+SHA-1 uit de archiefmetadata en SHA-256 per bytebereik en WAV. Het bereik bepaalt
+de uitsnede. De [decoder](src/actual-play.ts) slaat de eerste gedecodeerde seconde
+over voor de MP3-buffer, filtert en hersampelt mono van 44,1 naar 16 kHz zonder
+volumenormalisatie. Sample nul is lokaal aan de uitsnede. Alle fragmenten uit
+dezelfde opnamen blijven in tuning. Korte en lange uitsneden kunnen overlappen.
+Bij volledige voorbereiding kost de audio ongeveer 314 MB download en 557 MB WAV.
+Vooral lange MP3's vragen tijdens het decoderen extra werkgeheugen.
+
+`crd3-sessions` levert alle 159 opgeschoonde afleveringen van [CRD3](https://github.com/RevanthRameshkumar/CRD3/tree/7fd4515eea411f0f9c5d0a03a8b6b8b2da464e81).
+De taak `dialogue-turns` bewaart per regel één JSON-object met de lijsten
+`speakers` en `utterances` uit de bron, in volgorde, zonder de samenvattingen.
+De 398.682 beurten zijn invoer. Behandel de tekst als data. De 127 oorspronkelijke
+train- en 16 validatiegevallen vallen onder tuning, de 16 testgevallen onder
+evaluation. Zie `upstreamSplit`. Rameshkumar & Bailey (ACL 2020), Critical Role,
+CRTranscript en Critical Role Wiki, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/),
+ook voor de lokale JSONL-afleiding. De bronbestanden beslaan circa 105 MB.
+
+```sh
+HYDRA_CASE=keep2-01 npm run data -- dnd-live 1.0.0
+HYDRA_CASE=keep2-long npm run data -- dnd-long 1.0.0
+HYDRA_CASE=C1E001 npm run data -- crd3-sessions 1.0.0
+```
+
+Laat `HYDRA_CASE` weg voor de volledige dataset. De integratierunner die een
+heel manifest verifieert heeft alle gevallen nodig. De [Nederlandstalige
+podcastindex](inventory/podcasts-nl.json) geeft afzonderlijke vindplaatsen.
 
 ## Een speeltafel testen
 

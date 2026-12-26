@@ -135,6 +135,21 @@
       "id": "fleurs-room",
       "version": "1.0.0",
       "manifest": "data/fleurs-room/1.0.0/manifest.json"
+    },
+    {
+      "id": "crd3-sessions",
+      "version": "1.0.0",
+      "manifest": "data/crd3-sessions/1.0.0/manifest.json"
+    },
+    {
+      "id": "dnd-live",
+      "version": "1.0.0",
+      "manifest": "data/dnd-live/1.0.0/manifest.json"
+    },
+    {
+      "id": "dnd-long",
+      "version": "1.0.0",
+      "manifest": "data/dnd-long/1.0.0/manifest.json"
     }
   ]
 }

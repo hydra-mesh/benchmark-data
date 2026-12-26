@@ -23,3 +23,7 @@ __pycache__/
 /data/tabletop-variants/1.0.0/*.txt
 /data/fleurs-room/1.0.0/*.wav
 /data/fleurs-room/1.0.0/*.txt
+
+/data/dnd-live/1.0.0/*.wav
+/data/crd3-sessions/1.0.0/*.jsonl
+/data/dnd-long/1.0.0/*.wav

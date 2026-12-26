@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 1,
+  "id": "dnd-long",
+  "version": "1.0.0",
+  "external": true,
+  "task": "speech-transcription",
+  "source": "https://archive.org/",
+  "revision": "SHA-256 per byte range, original file SHA-1 from Internet Archive metadata",
+  "simulation": false,
+  "license": "CC-BY-2.5",
+  "attribution": "UAB Anime via Internet Archive",
+  "transformation": "mpg123-decoder 1.0.3, first decoded second skipped, 1800 s mono resampled to 16000 Hz PCM16 using 64-tap Hann sinc, no gain change",
+  "cases": [
+    {
+      "id": "keep2-long",
+      "language": "en",
+      "split": "tuning",
+      "origins": [
+        "UABAnimeKeepontheShadowfell-part2"
+      ],
+      "recordingId": "UABAnimeKeepontheShadowfell-part2",
+      "source": "https://archive.org/download/UABAnimeKeepontheShadowfell-part2/DnD4e_part2.mp3",
+      "license": "https://creativecommons.org/licenses/by/2.5/",
+      "attribution": "UAB Anime",
+      "sourceSha1": "ad87bed0a1fc5179c782ebf7f7d86d12e8195092",
+      "sourceBytes": 422469885,
+      "sourceBitrate": 128000,
+      "sourceSampleRateHz": 44100,
+      "sourceChannels": 1,
+      "sourceRange": {
+        "start": 28800271,
+        "bytes": 28879729,
+        "sha256": "3503d628976e641f9c88f31fa796521127fc658d76824eaa47588b0f77798d9b"
+      },
+      "durationSeconds": 1800,
+      "inputs": [
+        {
+          "path": "keep2-long.wav",
+          "sha256": "641a46ab191b3f82777ed91717419455f00cd37cb3ee236d7f3d098ae7ab3422",
+          "bytes": 57600044,
+          "samples": 28800000,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "bits": 16,
+          "channels": 1
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "keep3-long",
+      "language": "en",
+      "split": "tuning",
+      "origins": [
+        "UABAnimeKeepontheShadowfell-part3"
+      ],
+      "recordingId": "UABAnimeKeepontheShadowfell-part3",
+      "source": "https://archive.org/download/UABAnimeKeepontheShadowfell-part3/DnD4e_part3.mp3",
+      "license": "https://creativecommons.org/licenses/by/2.5/",
+      "attribution": "UAB Anime",
+      "sourceSha1": "ca5204982a39c128ddd803f4fada525b75abfe0d",
+      "sourceBytes": 375829446,
+      "sourceBitrate": 128000,
+      "sourceSampleRateHz": 44100,
+      "sourceChannels": 1,
+      "sourceRange": {
+        "start": 28800026,
+        "bytes": 28879974,
+        "sha256": "bc7bb0d467ca201f552145a13a9e20ed46a24a18020be13a10c2acd1892aa387"
+      },
+      "durationSeconds": 1800,
+      "inputs": [
+        {
+          "path": "keep3-long.wav",
+          "sha256": "c6545d14b88d3a982d7d56c6251016cb9ec36dee072fa61ebde4744a2b88791f",
+          "bytes": 57600044,
+          "samples": 28800000,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "bits": 16,
+          "channels": 1
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "keep4-long",
+      "language": "en",
+      "split": "tuning",
+      "origins": [
+        "UABAnimeKeepontheShadowfell-part4"
+      ],
+      "recordingId": "UABAnimeKeepontheShadowfell-part4",
+      "source": "https://archive.org/download/UABAnimeKeepontheShadowfell-part4/DnD4e_part4.mp3",
+      "license": "https://creativecommons.org/licenses/by/2.5/",
+      "attribution": "UAB Anime",
+      "sourceSha1": "edd4ced1aba73417f358f0410b45664e40a10889",
+      "sourceBytes": 219712410,
+      "sourceBitrate": 128000,
+      "sourceSampleRateHz": 44100,
+      "sourceChannels": 1,
+      "sourceRange": {
+        "start": 28800229,
+        "bytes": 28879771,
+        "sha256": "471f1e8c0c23e0fc48df9bebd754d646f07927a29f645ee4c4c627d346d2365a"
+      },
+      "durationSeconds": 1800,
+      "inputs": [
+        {
+          "path": "keep4-long.wav",
+          "sha256": "1a7533f1753a06da88fd564caa9dc98aab4b75b1e126d52be3f42d606d7d8f2a",
+          "bytes": 57600044,
+          "samples": 28800000,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "bits": 16,
+          "channels": 1
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "keep5-long",
+      "language": "en",
+      "split": "tuning",
+      "origins": [
+        "UABAnimeKeepontheShadowfell-part5"
+      ],
+      "recordingId": "UABAnimeKeepontheShadowfell-part5",
+      "source": "https://archive.org/download/UABAnimeKeepontheShadowfell-part5/DnD4e_part5.mp3",
+      "license": "https://creativecommons.org/licenses/by/2.5/",
+      "attribution": "UAB Anime",
+      "sourceSha1": "1594817a9ee3128bd1b489e61ed7d3f939abfe4b",
+      "sourceBytes": 289321004,
+      "sourceBitrate": 128000,
+      "sourceSampleRateHz": 44100,
+      "sourceChannels": 1,
+      "sourceRange": {
+        "start": 28800229,
+        "bytes": 28879771,
+        "sha256": "1346a7b6903bce122f4e720bffaebb200cc3f194f389f431365257d7c3addd80"
+      },
+      "durationSeconds": 1800,
+      "inputs": [
+        {
+          "path": "keep5-long.wav",
+          "sha256": "58685f187d42411244b61288af3ab38c34065c22cea6b9569b58275b80fedff9",
+          "bytes": 57600044,
+          "samples": 28800000,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "bits": 16,
+          "channels": 1
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "keep6-long",
+      "language": "en",
+      "split": "tuning",
+      "origins": [
+        "UABAnimeKeepontheShadowfell-part6"
+      ],
+      "recordingId": "UABAnimeKeepontheShadowfell-part6",
+      "source": "https://archive.org/download/UABAnimeKeepontheShadowfell-part6/DnD4e_part6.mp3",
+      "license": "https://creativecommons.org/licenses/by/2.5/",
+      "attribution": "UAB Anime",
+      "sourceSha1": "734c46d9c308410f55798317b100b1dd0302dca1",
+      "sourceBytes": 231813164,
+      "sourceBitrate": 128000,
+      "sourceSampleRateHz": 44100,
+      "sourceChannels": 1,
+      "sourceRange": {
+        "start": 28800229,
+        "bytes": 28879771,
+        "sha256": "667e1ec15dd2a17c332e4befb4064c01d68be31ed83ff7acbd71fde2ddab0d8a"
+      },
+      "durationSeconds": 1800,
+      "inputs": [
+        {
+          "path": "keep6-long.wav",
+          "sha256": "0e408fa5041a2477bde7164292bf9d3c294843dab973813277debf9f3e053caf",
+          "bytes": 57600044,
+          "samples": 28800000,
+          "sampleRateHz": 16000,
+          "startSample": 0,
+          "bits": 16,
+          "channels": 1
+        }
+      ],
+      "reference": null
+    }
+  ]
+}

@@ -5,6 +5,7 @@ const [cmd, id, version = "1.0.0", sourceDir] = process.argv
 const options = {
     root: process.cwd(),
     version,
+    caseId: process.env.HYDRA_CASE,
     sourceDir,
     nonCommercial: process.argv.includes("--non-commercial"),
     cacheDir: process.env.HYDRA_DATA_CACHE,

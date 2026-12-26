@@ -301,6 +301,23 @@ export async function render(id, cases, o, parent, version) {
                 results.push({ inputs: [b] });
                 break;
             }
+            case "dnd-long":
+            case "dnd-live": {
+                const spec = s["dnd-live"][c.id];
+                const { playWav } = await import("./actual-play.js");
+                const input = await readFile(await download(spec.url, spec.sha, o, spec));
+                results.push({
+                    inputs: [await playWav(input, id === "dnd-long" ? 1800 : 120)],
+                });
+                break;
+            }
+            case "crd3-sessions": {
+                const { transcript } = await import("./actual-play.js");
+                check(/^C[12]E[0-9]{3}$/.test(c.id), "Invalid CRD3 session");
+                const input = await readFile(await download(CRD + c.id + ".json", s[id][c.id], o));
+                results.push({ inputs: [transcript(input)] });
+                break;
+            }
             case "crd3-sizing": {
                 const path = await download(CRD + c.id + ".json", s[id][c.id], o);
                 const turns = JSON.parse(await readFile(path, "utf8")).TURNS;

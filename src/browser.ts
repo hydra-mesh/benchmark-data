@@ -90,3 +90,17 @@ export {
   variants,
 } from "./table.js";
 export type { TableSource, Position, Variant } from "./table.js";
+
+/** Iterate over prepared recordings without retaining previously decoded cases. */
+export async function* iterateSpeech(id: string, options: Options = {}) {
+  const read = reader(options);
+  const { record, cases } = select(await inspect(read), id, options);
+  check(
+    record.manifest.task === "speech-transcription",
+    "Expected a speech-transcription dataset",
+  );
+  for (const c of cases) {
+    options.signal?.throwIfAborted();
+    yield speech(await load(record, [c], read, options.signal))[0];
+  }
+}

@@ -6,6 +6,8 @@ export declare function listDatasets(options?: Options): Promise<import("./core.
 export declare function loadDataset(id: string, options?: Options): Promise<import("./core.js").Dataset>;
 /** Return mono speech with literal references and replayable frames. */
 export declare function loadSpeech(idOrOptions?: string | Options, options?: Options): Promise<import("./core.js").SpeechCase[]>;
+/** Fetch and release one case at a time for long benchmarks. */
+export declare function iterateSpeech(id: string, options?: Options): AsyncGenerator<import("./core.js").SpeechCase, void, unknown>;
 /** Materialize selected files beside their manifest in a checkout. */
 export declare function prepareDataset(id: string, options?: Options & {
     rebuild?: boolean;

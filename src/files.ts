@@ -99,7 +99,17 @@ async function digest(path: string, signal?: AbortSignal) {
     hash.update(chunk);
   return hash.digest("hex");
 }
-export async function download(url: string, sha: string, o: Options) {
+export interface ByteRange {
+  start: number;
+  bytes: number;
+  sourceBytes: number;
+}
+export async function download(
+  url: string,
+  sha: string,
+  o: Options,
+  range?: ByteRange,
+) {
   check(/^[a-f0-9]{64}$/.test(sha), "Invalid source digest");
   const dir = cacheRoot(o),
     name = "sources/" + sha;
@@ -119,7 +129,24 @@ export async function download(url: string, sha: string, o: Options) {
     o.signal?.throwIfAborted();
     try {
       const path = await atomic(dir, name, async (tmp) => {
-        const response = await fetch(url, { signal: o.signal });
+        const bounds = range
+          ? range.start + "-" + (range.start + range.bytes - 1)
+          : "";
+        const response = await fetch(url, {
+          signal: o.signal,
+          headers: range
+            ? { Range: "bytes=" + bounds, "Accept-Encoding": "identity" }
+            : undefined,
+        });
+        if (
+          range &&
+          (response.status !== 206 ||
+            response.headers.get("content-range") !==
+              "bytes " + bounds + "/" + range.sourceBytes)
+        ) {
+          await response.body?.cancel();
+          throw Error("Unexpected byte range: " + response.status + " " + url);
+        }
         check(
           response.ok && response.body,
           "Download failed: " + response.status + " " + url,
@@ -127,10 +154,13 @@ export async function download(url: string, sha: string, o: Options) {
         const body = response.body;
         async function* chunks() {
           const stream = body.getReader();
+          let received = 0;
           try {
             while (true) {
               const { done, value } = await stream.read();
               if (done) break;
+              received += value.length;
+              check(!range || received <= range.bytes, "Oversized range");
               yield value;
             }
           } finally {
@@ -155,7 +185,12 @@ export async function download(url: string, sha: string, o: Options) {
     } catch (e) {
       o.signal?.throwIfAborted();
       lastError = e;
-      if (String(e).includes("hash mismatch")) throw e;
+      if (
+        String(e).includes("hash mismatch") ||
+        String(e).includes("Unexpected byte range: 200") ||
+        String(e).includes("Unexpected byte range: 206")
+      )
+        throw e;
       if (retry < 2) await new Promise((r) => setTimeout(r, 500 * (retry + 1)));
     }
   }

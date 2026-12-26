@@ -1,0 +1,993 @@
+{
+  "language": "nl",
+  "status": "discovery-only",
+  "license": "No general benchmark or redistribution license identified",
+  "podcasts": [
+    {
+      "title": "DND Vlaanderen",
+      "feed": "https://anchor.fm/s/b5a9ff28/podcast/rss",
+      "feedSha256": "871f5e73b6081a99c1cccfa5c0359a6856c6c557b3ac2a62b7b1291af3ada2c6",
+      "episodes": [
+        {
+          "guid": "23711521-2d05-42de-9d0b-b1ea0246f227",
+          "url": "https://podcasters.spotify.com/pod/show/dndvlaanderen/episodes/Ambrosia-S01E01-Kroniek-1---De-opgezette-vriend----deel-1-e257ki0",
+          "seconds": 4780
+        }
+      ]
+    },
+    {
+      "title": "Pack of Dice",
+      "feed": "https://anchor.fm/s/7b2c54f4/podcast/rss",
+      "feedSha256": "a0ef62f78d8757ff04e1418df0431877bdf846bd212f8aea4874d89b217a6f18",
+      "episodes": [
+        {
+          "guid": "a2efe917-00b4-4934-b3e1-04454fc36ca2",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S04E22---Walter-met-een-mijter-e2auiqv",
+          "seconds": 2607
+        },
+        {
+          "guid": "524a0d68-79a3-4482-b75c-47c315e96948",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S04E21---Ei--ei--ei-e2akoma",
+          "seconds": 5000
+        },
+        {
+          "guid": "0a702cb9-6362-4f13-9231-a026971ed5ea",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S04E20---Roast-van-de-verraders-e2aaogd",
+          "seconds": 3371
+        },
+        {
+          "guid": "ed7bb270-2522-45e9-9719-060af527ed49",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S04E19---Weglopen-is-voor-watjes-e29oo2t",
+          "seconds": 3133
+        },
+        {
+          "guid": "6c09b3eb-60a1-441f-9079-36ec1321aec3",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S04E18---Een-druipend-paard-e29oiq5",
+          "seconds": 4043
+        },
+        {
+          "guid": "5d419cba-3158-4f2a-96b4-93f3a76f59b4",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S04E17---Set-Fire-To-The-Plane-e29f1jm",
+          "seconds": 3696
+        },
+        {
+          "guid": "8f76c143-e553-4aa6-a552-cd5ecb6e0997",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S04E16---Glitterend-en-Glinsterend-e2965oq",
+          "seconds": 4161
+        },
+        {
+          "guid": "95d24804-7085-48a2-85dc-e79d990ad0e3",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S04E15---Hey-now-e26p351",
+          "seconds": 3993
+        },
+        {
+          "guid": "fe3d93cb-dbc0-4742-a7fa-cdc1b48dfa04",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S04E14---Rockeys-brief-e263jan",
+          "seconds": 3867
+        },
+        {
+          "guid": "16be565f-53ca-4d71-8713-384e5356eda6",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S04E13---BRAND-e266017",
+          "seconds": 3736
+        },
+        {
+          "guid": "70ab5ffd-18a6-4fcd-8bb6-8d7fdfc86fbf",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S04E12---Een-vorkje-me-prikken-e25q2te",
+          "seconds": 3793
+        },
+        {
+          "guid": "619a8cd1-21d4-48e0-bdea-ab4606642e9f",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/One-Shot-Verdwenen-bij-het-Graf---Deel-2-van-de-2-e25ohmv",
+          "seconds": 5750
+        },
+        {
+          "guid": "e5812243-14fc-4273-b518-277c046272c7",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S04E11---Perfect-moment-voor-een-dutje-e25jkgm",
+          "seconds": 3831
+        },
+        {
+          "guid": "c4deabf9-549b-4f1a-b30b-7690370e3e29",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/One-Shot-Verdwenen-bij-het-Graf---Deel-1-van-de-2-e24lgbn",
+          "seconds": 5776
+        },
+        {
+          "guid": "bae723ad-051d-47a2-9744-674758067e49",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S04E10---Een-vorkje-meeprikken-e23uch1",
+          "seconds": 3740
+        },
+        {
+          "guid": "9800a6f5-680f-49a5-8c6e-7922e50858c0",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/One-Shot-Special---DnD-Murder-Mystery---Murder-at-the-Old-Wolf-Inn---Deel-2-van-2-e24rrc4",
+          "seconds": 5037
+        },
+        {
+          "guid": "39778053-d2a7-4668-b0f4-22e1426436a6",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/One-Shot-Special---DnD-Murder-Mystery---Murder-at-the-Old-Wolf-Inn---Deel-1-van-2-e244vh6",
+          "seconds": 5015
+        },
+        {
+          "guid": "0cefb0b8-7e26-4b58-8a56-d2eb7a77a4d1",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S04E09---Waar-is-je-pitchvork-e242o1h",
+          "seconds": 5179
+        },
+        {
+          "guid": "5bbdf072-dc55-4352-aa6f-0e5faaf13696",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S04E08---Alle-handen-op-Tibsy-e22pfbs",
+          "seconds": 3662
+        },
+        {
+          "guid": "6d9e8430-e11e-4fdd-8c0b-f9b5cd1b6e00",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S04E07---IJskoud-gescheiden-e2399ii",
+          "seconds": 5033
+        },
+        {
+          "guid": "176ade4a-0d90-4d8f-924d-1d21d4ab4f6f",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S04E06---Het-avontuur-van-een-wolk-e22bsbe",
+          "seconds": 4314
+        },
+        {
+          "guid": "877a4a59-6b70-487a-9b6d-5e90de1d09e2",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S04E05---Begin-de-dag-met-een-drogering-e22h50c",
+          "seconds": 4139
+        },
+        {
+          "guid": "3b5a1674-6291-4d22-b760-e5ae24ce93b3",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S04E04---Over-het-meer-en-door-het-bos-e21epmr",
+          "seconds": 3465
+        },
+        {
+          "guid": "206d2eb4-bf01-4468-9488-d662cab3d067",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S04E03---What-happens-in-Vas-Legas-e21k16p",
+          "seconds": 4661
+        },
+        {
+          "guid": "45fa0a83-6eb4-469b-b750-0cdb10e053f4",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S04E02---Pannenkoeken-met-Cola-Light-e2046rl",
+          "seconds": 3411
+        },
+        {
+          "guid": "ec59cd87-3567-47f7-8fbf-206512f1d72f",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S04E01---Een-verhaaltje-op-schoot-e20ott8",
+          "seconds": 3276
+        },
+        {
+          "guid": "444f71c4-6578-492c-b5a0-57eecf5f3108",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/One-Shot--Ondertussen-in-Rhithos-Part-2-of-2---Naar-binnen-zonder-kloppen-e203q4s",
+          "seconds": 5768
+        },
+        {
+          "guid": "af3aa83b-8737-4f22-9066-7270d275a384",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/One-Shot--Ondertussen-in-Rhithos-Part-1-of-2-e1vq359",
+          "seconds": 4769
+        },
+        {
+          "guid": "facbb00f-1475-4d6c-afd9-376ac43f06b9",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S03E30---Wil-je-een-schep-kopen-e1vf4dr",
+          "seconds": 3426
+        },
+        {
+          "guid": "b4f47879-d626-47fe-8cfa-0c272cbca3f6",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S03E29---MARCO------polo-e1v8dme",
+          "seconds": 3267
+        },
+        {
+          "guid": "fa9a44b7-ed1a-4160-aa95-011f7b2c7978",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S03E28---Verbrand-en-getoast-e1uoli3",
+          "seconds": 5495
+        },
+        {
+          "guid": "7a966b20-b6d3-414e-bd64-7469066355d7",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S03E27---Een-slange-reis-begint-e1ug0os",
+          "seconds": 4164
+        },
+        {
+          "guid": "64db0006-69e0-43e3-866f-0f8a11e9ddf2",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S03E26---De-eerste-stap-naar-het-portaal-e1u30mp",
+          "seconds": 3594
+        },
+        {
+          "guid": "bf866aba-1a9b-4c30-8997-1471e4fd4696",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S01-Samenvatting----Onze-start-e1troea",
+          "seconds": 839
+        },
+        {
+          "guid": "da9ee443-43bc-4071-9a78-41386fd373a8",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S03E25---To-loot-or-not-to-loot-e1tetm9",
+          "seconds": 4466
+        },
+        {
+          "guid": "8bb396fd-761a-41a4-bfd0-c8b9164b8b84",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S03E24---Ariel-met-een-D-e1sm55m",
+          "seconds": 4681
+        },
+        {
+          "guid": "0f8d3617-7cf5-4263-83e8-e8071bcaa539",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S03E23---Niet-droog-te-fhnen-e1srjjs",
+          "seconds": 4341
+        },
+        {
+          "guid": "321e75da-840d-45d9-82b2-1386f79d21b3",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S03E22---Zeg--ken-jij-Jan-Mosselman-e1sndsd",
+          "seconds": 3978
+        },
+        {
+          "guid": "cee953f7-d6a2-4afe-b3ff-5a2eef3274a3",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S03E21---De-prijs-van-een-schorpioen-e1sbekr",
+          "seconds": 4356
+        },
+        {
+          "guid": "0b263143-a84d-42d5-a3de-85e4bd379115",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S03E20---Van-schorpioentjes-weeskindjes-maken-e1s48fu",
+          "seconds": 4491
+        },
+        {
+          "guid": "3bf664fa-5b5a-48ac-ad55-006324b5100e",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S03E19---Over-de-duinen-en-door-het-zand-gaan-wij-naar-Tacayut-e1r9th4",
+          "seconds": 5212
+        },
+        {
+          "guid": "56643128-c939-4b3d-a889-9a17096527dd",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/One-Shot-Special---Haizieas-Taverne-Huis---Deel-3-van-3-e1r1nvl",
+          "seconds": 3470
+        },
+        {
+          "guid": "0aa31d72-52cf-46ec-9fbd-536f1f5c9f84",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/One-Shot-Special---Haizieas-Taverne-Huis---Deel-2-van-3-e1r1ns9",
+          "seconds": 4033
+        },
+        {
+          "guid": "16c54071-7d0f-42ea-93b1-d2e972844622",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/One-Shot-Special---Haizieas-Taverne-Huis---Deel-1-van-3-e1qe5up",
+          "seconds": 3259
+        },
+        {
+          "guid": "e15b69f1-ca4c-443d-9bb2-bc93624027bb",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S03E18---Alle-karren-van-Alcarry-Slee-e1poner",
+          "seconds": 3083
+        },
+        {
+          "guid": "3be80448-fddc-43d2-b911-570764cfe7e1",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S03E17---STOK-e1pilkf",
+          "seconds": 3952
+        },
+        {
+          "guid": "d6197292-5888-4f85-bc7e-b8d66ac640a4",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S03E16---HALLOOO-e1pjlrd",
+          "seconds": 4474
+        },
+        {
+          "guid": "6204220e-1998-42ea-ab5a-814f872beada",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S03E15---Freek-is-Foetsie-e1p8d29",
+          "seconds": 3610
+        },
+        {
+          "guid": "49ef893f-8c12-44d3-ab5d-222ae14df0ae",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S03E14---Wat-nerds-in-de-bieb-e1ovav5",
+          "seconds": 4381
+        },
+        {
+          "guid": "46fc4f6b-a9da-48e7-bca9-c2a6e88658e7",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S03E13---Ingewikkeld-e1ojji0",
+          "seconds": 3148
+        },
+        {
+          "guid": "d53653d3-a69d-4e8f-bdf7-83d12cb2f447",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S03E12---Tijd-voor-een-Scythe-e1o8pms",
+          "seconds": 3695
+        },
+        {
+          "guid": "24bdc2e2-066f-4b58-b365-b95777684e03",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/One-Shot-Special---The-Tale-of-Crooked-Castle---Deel-2-van-2-e1o7bta",
+          "seconds": 6770
+        },
+        {
+          "guid": "cf1d1dc3-8a94-4e4f-8271-db709a85c08a",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S03E11---Groeien-uit-as-e1nvhnc",
+          "seconds": 3768
+        },
+        {
+          "guid": "68eae194-0a06-4be5-b67b-a091a2a15828",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/One-Shot-Special---The-Tale-of-Crooked-Castle---Deel-1-van-2-e1nhu1b",
+          "seconds": 3464
+        },
+        {
+          "guid": "c13cd533-34e7-4ca6-b74e-bd2109c0275f",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S03E10---Alles-verbrand-e1nk7bg",
+          "seconds": 2361
+        },
+        {
+          "guid": "8bcae4cb-f1ab-42f1-81d2-907b9ffacc1e",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S03E09---Een-Rots-in-de-Branding-e1n9t7e",
+          "seconds": 4522
+        },
+        {
+          "guid": "1824051b-20ef-4116-a889-00287159242e",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S03E08---Het-groeiende-vuur-e1mlh4h",
+          "seconds": 4450
+        },
+        {
+          "guid": "73d28e05-4d10-4dbd-9e6a-c4172027d939",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S03E07---Alle-hulp-nodig-e1mj264",
+          "seconds": 4490
+        },
+        {
+          "guid": "d2d85de3-bc39-4ba2-9dd1-d56753c1df66",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S03E06---Een-ingewikkelde-verrassing-e1mdul7",
+          "seconds": 4484
+        },
+        {
+          "guid": "6aff170f-7ff0-424c-add7-5e4bff997ea0",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S03E05---De-hand-in-het-zand-e1m4su1",
+          "seconds": 3803
+        },
+        {
+          "guid": "2b59850a-0345-4447-ae19-5556499a2c42",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S03E04---Een-potje-kaarten-e1lrhih",
+          "seconds": 4654
+        },
+        {
+          "guid": "8b9917c0-dcf7-4d6f-a964-7d4f5553ca23",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S03E03---2-Kameeleleleonen-een-Kameel-en-Flip-e1li4pu",
+          "seconds": 3667
+        },
+        {
+          "guid": "cd7642f0-4133-4352-b739-bd6c11655896",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S03E02---Acclimatiseren-e1l8qbt",
+          "seconds": 3800
+        },
+        {
+          "guid": "893ff1a5-38b8-4b15-abb4-f381584d1d5b",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S03E01---Een-warm-onthaal-e1kvbnp",
+          "seconds": 3869
+        },
+        {
+          "guid": "3df396c4-c05e-4d98-8b64-e0c68734e6a9",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S02E24---Grabbel-ik-bij-jou--grabbel-jij-bij-mij-e1kmcou",
+          "seconds": 3412
+        },
+        {
+          "guid": "dc6a7d80-c4e7-4994-b111-deb0a9eba422",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S02E23---Het-mirre-meermeerminnenmeer-e1ke3kq",
+          "seconds": 2834
+        },
+        {
+          "guid": "a6b72629-56b2-4e69-aa18-327106022713",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S02E22---Daar-heb-ik-wel-oren-naar-e1k35os",
+          "seconds": 4174
+        },
+        {
+          "guid": "14d939c5-9bd0-4a20-b88c-c33f80693003",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S02E21---De-case-van-de-verdwene-Kees-e1jsliv",
+          "seconds": 3278
+        },
+        {
+          "guid": "5775fd05-bd4d-4227-bc80-c60b633d26ca",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S02E20---Vuur-en-spektakel-e1ifqs8",
+          "seconds": 3676
+        },
+        {
+          "guid": "e0de450f-9474-4f58-9e08-f2540c578280",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S02E19---Als-gladiatoren-e1i5f3s",
+          "seconds": 4223
+        },
+        {
+          "guid": "99e948b9-e1d7-4fd1-9357-dc0a19d8779e",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S02E18---De-aftershow-e1hr9k4",
+          "seconds": 5089
+        },
+        {
+          "guid": "1d75ebb4-6eab-4a50-b7f7-83b7c9256e93",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S02E17---Het-feest-der-helden-e1hh2g7",
+          "seconds": 3813
+        },
+        {
+          "guid": "06031a7d-4555-400a-b134-221c1ba9d270",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S02E16---Een-heet-potje-balletje-balletje-e1gj4bg",
+          "seconds": 3562
+        },
+        {
+          "guid": "1ace9f5f-6b36-45a5-a235-63c1396b4a2c",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S02E15---Hete-kolen-e1givc0",
+          "seconds": 3469
+        },
+        {
+          "guid": "8569fbb2-3bbf-4039-9816-825986cbb013",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S02E14---Een-gokje-wagen-e1fte9a",
+          "seconds": 2659
+        },
+        {
+          "guid": "e34e324a-4f5d-499c-98a9-607dffb89ecd",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S02E13---Een-nachtelijke-wandeling-e1ft93u",
+          "seconds": 3282
+        },
+        {
+          "guid": "47866cc3-6f84-4e50-bac9-6d0ea1d74611",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S02E12---Sterke-thee-e1f8314",
+          "seconds": 3594
+        },
+        {
+          "guid": "badde0ce-d4bb-49cc-ab8b-e74cd7278f23",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S02E11---De-ijzige-storm-e1f7qfk",
+          "seconds": 3654
+        },
+        {
+          "guid": "bbdba21b-a7fb-4c35-85cd-9ec3dc0c76ee",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S02E10---Verkoopt-u-ook-wolfskruid-e1f7qeq",
+          "seconds": 3129
+        },
+        {
+          "guid": "66cddf75-1bc8-4e62-b324-6e438cebbd14",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S02E09---Van-je-buren-moet-je-het-hebben-e1f7qbp",
+          "seconds": 3412
+        },
+        {
+          "guid": "748171f7-1df9-438e-86cf-9a9429cc8eba",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S02E08---Een-goede-nachtrust-e1f7q9n",
+          "seconds": 3472
+        },
+        {
+          "guid": "879bc12b-320f-4727-847e-293c94b0a857",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S02E07---Het-wordt-nacht-in-Wakkerdam-e1f7q3j",
+          "seconds": 3802
+        },
+        {
+          "guid": "93648d7e-0f42-44a1-843e-afef17d87dc3",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S02E06---Een-prijs-voor-kennis-e1et958",
+          "seconds": 3420
+        },
+        {
+          "guid": "d25a2b01-db9a-43ba-96e3-9593fb009e97",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S02E05---Een-wereld-onder-de-stad-e1et861",
+          "seconds": 3680
+        },
+        {
+          "guid": "f1ccc4ec-beff-4610-9ebc-0ba8664cc7fd",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S02E04---Huisbezoek-e1et7qk",
+          "seconds": 3266
+        },
+        {
+          "guid": "f748fc0b-405b-46fd-a283-43e73d050506",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S02E03---Voor-wat-hoort-wat-e1et7if",
+          "seconds": 4160
+        },
+        {
+          "guid": "ec4a0ea7-803d-413e-abbc-322d59762f93",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S02E02---Rhithos-in-drievoud-e1et7db",
+          "seconds": 4115
+        },
+        {
+          "guid": "b5454fe6-a9b2-4678-99a5-8a52026969f4",
+          "url": "https://podcasters.spotify.com/pod/show/packofdice/episodes/S02E01---De-stad--de-bar--het-bier-e1dqlom",
+          "seconds": 3361
+        }
+      ]
+    },
+    {
+      "title": "DND met een zachte G",
+      "feed": "https://rss.buzzsprout.com/2317351.rss",
+      "feedSha256": "48c89b2cca0570ace754baebb518bb9d7e593e6daa7a87dcb1dedbcb7db89fc1",
+      "episodes": [
+        {
+          "guid": "Buzzsprout-20199401",
+          "url": "https://www.buzzsprout.com/2317351/episodes/20199401",
+          "seconds": 2077
+        },
+        {
+          "guid": "Buzzsprout-20199393",
+          "url": "https://www.buzzsprout.com/2317351/episodes/20199393",
+          "seconds": 2413
+        },
+        {
+          "guid": "Buzzsprout-20199379",
+          "url": "https://www.buzzsprout.com/2317351/episodes/20199379",
+          "seconds": 3070
+        },
+        {
+          "guid": "Buzzsprout-20049352",
+          "url": "https://www.buzzsprout.com/2317351/episodes/20049352",
+          "seconds": 2842
+        },
+        {
+          "guid": "Buzzsprout-19773949",
+          "url": "https://www.buzzsprout.com/2317351/episodes/19773949",
+          "seconds": 2470
+        },
+        {
+          "guid": "Buzzsprout-19557866",
+          "url": "https://www.buzzsprout.com/2317351/episodes/19557866",
+          "seconds": 4358
+        },
+        {
+          "guid": "Buzzsprout-19494073",
+          "url": "https://www.buzzsprout.com/2317351/episodes/19494073",
+          "seconds": 3947
+        },
+        {
+          "guid": "Buzzsprout-19419922",
+          "url": "https://www.buzzsprout.com/2317351/episodes/19419922",
+          "seconds": 3588
+        },
+        {
+          "guid": "Buzzsprout-19258455",
+          "url": "https://www.buzzsprout.com/2317351/episodes/19258455",
+          "seconds": 3251
+        },
+        {
+          "guid": "Buzzsprout-19104504",
+          "url": "https://www.buzzsprout.com/2317351/episodes/19104504",
+          "seconds": 4695
+        },
+        {
+          "guid": "Buzzsprout-18970539",
+          "url": "https://www.buzzsprout.com/2317351/episodes/18970539",
+          "seconds": 2065
+        },
+        {
+          "guid": "Buzzsprout-18970505",
+          "url": "https://www.buzzsprout.com/2317351/episodes/18970505",
+          "seconds": 2065
+        },
+        {
+          "guid": "Buzzsprout-18970494",
+          "url": "https://www.buzzsprout.com/2317351/episodes/18970494",
+          "seconds": 2208
+        },
+        {
+          "guid": "Buzzsprout-18922107",
+          "url": "https://www.buzzsprout.com/2317351/episodes/18922107",
+          "seconds": 4464
+        },
+        {
+          "guid": "Buzzsprout-18764945",
+          "url": "https://www.buzzsprout.com/2317351/episodes/18764945",
+          "seconds": 3555
+        },
+        {
+          "guid": "Buzzsprout-18596679",
+          "url": "https://www.buzzsprout.com/2317351/episodes/18596679",
+          "seconds": 1577
+        },
+        {
+          "guid": "Buzzsprout-18596663",
+          "url": "https://www.buzzsprout.com/2317351/episodes/18596663",
+          "seconds": 2020
+        },
+        {
+          "guid": "Buzzsprout-18596575",
+          "url": "https://www.buzzsprout.com/2317351/episodes/18596575",
+          "seconds": 1826
+        },
+        {
+          "guid": "Buzzsprout-18420861",
+          "url": "https://www.buzzsprout.com/2317351/episodes/18420861",
+          "seconds": 3122
+        },
+        {
+          "guid": "Buzzsprout-18199467",
+          "url": "https://www.buzzsprout.com/2317351/episodes/18199467",
+          "seconds": 3379
+        },
+        {
+          "guid": "Buzzsprout-18045275",
+          "url": "https://www.buzzsprout.com/2317351/episodes/18045275",
+          "seconds": 5257
+        },
+        {
+          "guid": "Buzzsprout-17880609",
+          "url": "https://www.buzzsprout.com/2317351/episodes/17880609",
+          "seconds": 4518
+        },
+        {
+          "guid": "Buzzsprout-17817533",
+          "url": "https://www.buzzsprout.com/2317351/episodes/17817533",
+          "seconds": 3821
+        },
+        {
+          "guid": "Buzzsprout-17802130",
+          "url": "https://www.buzzsprout.com/2317351/episodes/17802130",
+          "seconds": 1830
+        },
+        {
+          "guid": "Buzzsprout-17731418",
+          "url": "https://www.buzzsprout.com/2317351/episodes/17731418",
+          "seconds": 2926
+        },
+        {
+          "guid": "Buzzsprout-17498120",
+          "url": "https://www.buzzsprout.com/2317351/episodes/17498120",
+          "seconds": 3332
+        },
+        {
+          "guid": "Buzzsprout-17426280",
+          "url": "https://www.buzzsprout.com/2317351/episodes/17426280",
+          "seconds": 2517
+        },
+        {
+          "guid": "Buzzsprout-17392028",
+          "url": "https://www.buzzsprout.com/2317351/episodes/17392028",
+          "seconds": 3830
+        },
+        {
+          "guid": "Buzzsprout-17248984",
+          "url": "https://www.buzzsprout.com/2317351/episodes/17248984",
+          "seconds": 3728
+        },
+        {
+          "guid": "Buzzsprout-17216427",
+          "url": "https://www.buzzsprout.com/2317351/episodes/17216427",
+          "seconds": 2318
+        },
+        {
+          "guid": "Buzzsprout-17050317",
+          "url": "https://www.buzzsprout.com/2317351/episodes/17050317",
+          "seconds": 3693
+        },
+        {
+          "guid": "Buzzsprout-16957376",
+          "url": "https://www.buzzsprout.com/2317351/episodes/16957376",
+          "seconds": 3378
+        },
+        {
+          "guid": "Buzzsprout-16877948",
+          "url": "https://www.buzzsprout.com/2317351/episodes/16877948",
+          "seconds": 3254
+        },
+        {
+          "guid": "Buzzsprout-16750459",
+          "url": "https://www.buzzsprout.com/2317351/episodes/16750459",
+          "seconds": 2072
+        },
+        {
+          "guid": "Buzzsprout-16750390",
+          "url": "https://www.buzzsprout.com/2317351/episodes/16750390",
+          "seconds": 827
+        },
+        {
+          "guid": "Buzzsprout-16334526",
+          "url": "https://www.buzzsprout.com/2317351/episodes/16334526",
+          "seconds": 2308
+        },
+        {
+          "guid": "Buzzsprout-16297112",
+          "url": "https://www.buzzsprout.com/2317351/episodes/16297112",
+          "seconds": 2471
+        },
+        {
+          "guid": "Buzzsprout-16160249",
+          "url": "https://www.buzzsprout.com/2317351/episodes/16160249",
+          "seconds": 1916
+        },
+        {
+          "guid": "Buzzsprout-16073577",
+          "url": "https://www.buzzsprout.com/2317351/episodes/16073577",
+          "seconds": 3028
+        },
+        {
+          "guid": "Buzzsprout-15989934",
+          "url": "https://www.buzzsprout.com/2317351/episodes/15989934",
+          "seconds": 2358
+        },
+        {
+          "guid": "Buzzsprout-15892109",
+          "url": "https://www.buzzsprout.com/2317351/episodes/15892109",
+          "seconds": 3939
+        },
+        {
+          "guid": "Buzzsprout-15825906",
+          "url": "https://www.buzzsprout.com/2317351/episodes/15825906",
+          "seconds": 3583
+        },
+        {
+          "guid": "Buzzsprout-15751392",
+          "url": "https://www.buzzsprout.com/2317351/episodes/15751392",
+          "seconds": 2545
+        },
+        {
+          "guid": "Buzzsprout-15673041",
+          "url": "https://www.buzzsprout.com/2317351/episodes/15673041",
+          "seconds": 2518
+        },
+        {
+          "guid": "Buzzsprout-15592804",
+          "url": "https://www.buzzsprout.com/2317351/episodes/15592804",
+          "seconds": 2496
+        },
+        {
+          "guid": "Buzzsprout-15442720",
+          "url": "https://www.buzzsprout.com/2317351/episodes/15442720",
+          "seconds": 4400
+        },
+        {
+          "guid": "Buzzsprout-15366155",
+          "url": "https://www.buzzsprout.com/2317351/episodes/15366155",
+          "seconds": 2899
+        },
+        {
+          "guid": "Buzzsprout-15289017",
+          "url": "https://www.buzzsprout.com/2317351/episodes/15289017",
+          "seconds": 3300
+        },
+        {
+          "guid": "Buzzsprout-15213696",
+          "url": "https://www.buzzsprout.com/2317351/episodes/15213696",
+          "seconds": 2608
+        },
+        {
+          "guid": "Buzzsprout-15132252",
+          "url": "https://www.buzzsprout.com/2317351/episodes/15132252",
+          "seconds": 2703
+        },
+        {
+          "guid": "Buzzsprout-15038882",
+          "url": "https://www.buzzsprout.com/2317351/episodes/15038882",
+          "seconds": 4456
+        },
+        {
+          "guid": "Buzzsprout-14960818",
+          "url": "https://www.buzzsprout.com/2317351/episodes/14960818",
+          "seconds": 2635
+        },
+        {
+          "guid": "Buzzsprout-14881053",
+          "url": "https://www.buzzsprout.com/2317351/episodes/14881053",
+          "seconds": 2793
+        },
+        {
+          "guid": "Buzzsprout-14794658",
+          "url": "https://www.buzzsprout.com/2317351/episodes/14794658",
+          "seconds": 1900
+        },
+        {
+          "guid": "Buzzsprout-14671558",
+          "url": "https://www.buzzsprout.com/2317351/episodes/14671558",
+          "seconds": 2255
+        },
+        {
+          "guid": "Buzzsprout-14566228",
+          "url": "https://www.buzzsprout.com/2317351/episodes/14566228",
+          "seconds": 3202
+        },
+        {
+          "guid": "tag:soundcloud,2010:tracks/1716054483",
+          "url": "https://www.buzzsprout.com/2317351/episodes/undefined",
+          "seconds": 2805
+        },
+        {
+          "guid": "tag:soundcloud,2010:tracks/1704452379",
+          "url": "https://www.buzzsprout.com/2317351/episodes/undefined",
+          "seconds": 2709
+        },
+        {
+          "guid": "tag:soundcloud,2010:tracks/1688006214",
+          "url": "https://www.buzzsprout.com/2317351/episodes/undefined",
+          "seconds": 3153
+        },
+        {
+          "guid": "tag:soundcloud,2010:tracks/1680301395",
+          "url": "https://www.buzzsprout.com/2317351/episodes/undefined",
+          "seconds": 3393
+        },
+        {
+          "guid": "tag:soundcloud,2010:tracks/1668473478",
+          "url": "https://www.buzzsprout.com/2317351/episodes/undefined",
+          "seconds": 3934
+        },
+        {
+          "guid": "tag:soundcloud,2010:tracks/1646036568",
+          "url": "https://www.buzzsprout.com/2317351/episodes/undefined",
+          "seconds": 2264
+        },
+        {
+          "guid": "tag:soundcloud,2010:tracks/1634091906",
+          "url": "https://www.buzzsprout.com/2317351/episodes/undefined",
+          "seconds": 2545
+        },
+        {
+          "guid": "tag:soundcloud,2010:tracks/1623099654",
+          "url": "https://www.buzzsprout.com/2317351/episodes/undefined",
+          "seconds": 3018
+        },
+        {
+          "guid": "tag:soundcloud,2010:tracks/1612102407",
+          "url": "https://www.buzzsprout.com/2317351/episodes/undefined",
+          "seconds": 3014
+        },
+        {
+          "guid": "tag:soundcloud,2010:tracks/1599410919",
+          "url": "https://www.buzzsprout.com/2317351/episodes/undefined",
+          "seconds": 2337
+        },
+        {
+          "guid": "tag:soundcloud,2010:tracks/1587338383",
+          "url": "https://www.buzzsprout.com/2317351/episodes/undefined",
+          "seconds": 3730
+        },
+        {
+          "guid": "tag:soundcloud,2010:tracks/1577572626",
+          "url": "https://www.buzzsprout.com/2317351/episodes/undefined",
+          "seconds": 2879
+        },
+        {
+          "guid": "tag:soundcloud,2010:tracks/1553904817",
+          "url": "https://www.buzzsprout.com/2317351/episodes/undefined",
+          "seconds": 1885
+        },
+        {
+          "guid": "tag:soundcloud,2010:tracks/1541237068",
+          "url": "https://www.buzzsprout.com/2317351/episodes/undefined",
+          "seconds": 3213
+        },
+        {
+          "guid": "tag:soundcloud,2010:tracks/1529219221",
+          "url": "https://www.buzzsprout.com/2317351/episodes/undefined",
+          "seconds": 2935
+        },
+        {
+          "guid": "tag:soundcloud,2010:tracks/1517543953",
+          "url": "https://www.buzzsprout.com/2317351/episodes/undefined",
+          "seconds": 3538
+        },
+        {
+          "guid": "tag:soundcloud,2010:tracks/1507466938",
+          "url": "https://www.buzzsprout.com/2317351/episodes/undefined",
+          "seconds": 1794
+        },
+        {
+          "guid": "tag:soundcloud,2010:tracks/1497592684",
+          "url": "https://www.buzzsprout.com/2317351/episodes/undefined",
+          "seconds": 2566
+        },
+        {
+          "guid": "tag:soundcloud,2010:tracks/1487612992",
+          "url": "https://www.buzzsprout.com/2317351/episodes/undefined",
+          "seconds": 2541
+        },
+        {
+          "guid": "tag:soundcloud,2010:tracks/1476533485",
+          "url": "https://www.buzzsprout.com/2317351/episodes/undefined",
+          "seconds": 3210
+        },
+        {
+          "guid": "tag:soundcloud,2010:tracks/1466131051",
+          "url": "https://www.buzzsprout.com/2317351/episodes/undefined",
+          "seconds": 2890
+        },
+        {
+          "guid": "tag:soundcloud,2010:tracks/1455558688",
+          "url": "https://www.buzzsprout.com/2317351/episodes/undefined",
+          "seconds": 2790
+        },
+        {
+          "guid": "tag:soundcloud,2010:tracks/1423178767",
+          "url": "https://www.buzzsprout.com/2317351/episodes/undefined",
+          "seconds": 3117
+        },
+        {
+          "guid": "tag:soundcloud,2010:tracks/1413110689",
+          "url": "https://www.buzzsprout.com/2317351/episodes/undefined",
+          "seconds": 5137
+        },
+        {
+          "guid": "tag:soundcloud,2010:tracks/1404637849",
+          "url": "https://www.buzzsprout.com/2317351/episodes/undefined",
+          "seconds": 2960
+        },
+        {
+          "guid": "tag:soundcloud,2010:tracks/1394782174",
+          "url": "https://www.buzzsprout.com/2317351/episodes/undefined",
+          "seconds": 2572
+        },
+        {
+          "guid": "tag:soundcloud,2010:tracks/1375939510",
+          "url": "https://www.buzzsprout.com/2317351/episodes/undefined",
+          "seconds": 2746
+        },
+        {
+          "guid": "tag:soundcloud,2010:tracks/1367719438",
+          "url": "https://www.buzzsprout.com/2317351/episodes/undefined",
+          "seconds": 2729
+        },
+        {
+          "guid": "tag:soundcloud,2010:tracks/1359132058",
+          "url": "https://www.buzzsprout.com/2317351/episodes/undefined",
+          "seconds": 3274
+        },
+        {
+          "guid": "tag:soundcloud,2010:tracks/1349515894",
+          "url": "https://www.buzzsprout.com/2317351/episodes/undefined",
+          "seconds": 3553
+        },
+        {
+          "guid": "tag:soundcloud,2010:tracks/1341015430",
+          "url": "https://www.buzzsprout.com/2317351/episodes/undefined",
+          "seconds": 2525
+        },
+        {
+          "guid": "tag:soundcloud,2010:tracks/1332063844",
+          "url": "https://www.buzzsprout.com/2317351/episodes/undefined",
+          "seconds": 3659
+        },
+        {
+          "guid": "tag:soundcloud,2010:tracks/1323207292",
+          "url": "https://www.buzzsprout.com/2317351/episodes/undefined",
+          "seconds": 2429
+        },
+        {
+          "guid": "tag:soundcloud,2010:tracks/1314410440",
+          "url": "https://www.buzzsprout.com/2317351/episodes/undefined",
+          "seconds": 3945
+        },
+        {
+          "guid": "tag:soundcloud,2010:tracks/1305924640",
+          "url": "https://www.buzzsprout.com/2317351/episodes/undefined",
+          "seconds": 3158
+        },
+        {
+          "guid": "tag:soundcloud,2010:tracks/1298149366",
+          "url": "https://www.buzzsprout.com/2317351/episodes/undefined",
+          "seconds": 2859
+        },
+        {
+          "guid": "tag:soundcloud,2010:tracks/1289662666",
+          "url": "https://www.buzzsprout.com/2317351/episodes/undefined",
+          "seconds": 2477
+        },
+        {
+          "guid": "tag:soundcloud,2010:tracks/1276426186",
+          "url": "https://www.buzzsprout.com/2317351/episodes/undefined",
+          "seconds": 2052
+        },
+        {
+          "guid": "tag:soundcloud,2010:tracks/1272256159",
+          "url": "https://www.buzzsprout.com/2317351/episodes/undefined",
+          "seconds": 3366
+        },
+        {
+          "guid": "tag:soundcloud,2010:tracks/1263355381",
+          "url": "https://www.buzzsprout.com/2317351/episodes/undefined",
+          "seconds": 3114
+        },
+        {
+          "guid": "tag:soundcloud,2010:tracks/1255579348",
+          "url": "https://www.buzzsprout.com/2317351/episodes/undefined",
+          "seconds": 2659
+        },
+        {
+          "guid": "tag:soundcloud,2010:tracks/1246773358",
+          "url": "https://www.buzzsprout.com/2317351/episodes/undefined",
+          "seconds": 2425
+        },
+        {
+          "guid": "tag:soundcloud,2010:tracks/1239175003",
+          "url": "https://www.buzzsprout.com/2317351/episodes/undefined",
+          "seconds": 2484
+        },
+        {
+          "guid": "tag:soundcloud,2010:tracks/1224522319",
+          "url": "https://www.buzzsprout.com/2317351/episodes/undefined",
+          "seconds": 2517
+        },
+        {
+          "guid": "tag:soundcloud,2010:tracks/1214595874",
+          "url": "https://www.buzzsprout.com/2317351/episodes/undefined",
+          "seconds": 1524
+        },
+        {
+          "guid": "tag:soundcloud,2010:tracks/1214585812",
+          "url": "https://www.buzzsprout.com/2317351/episodes/undefined",
+          "seconds": 1834
+        },
+        {
+          "guid": "tag:soundcloud,2010:tracks/1276791868",
+          "url": "https://www.buzzsprout.com/2317351/episodes/undefined",
+          "seconds": 82
+        },
+        {
+          "guid": "tag:soundcloud,2010:tracks/1553908027",
+          "url": "https://www.buzzsprout.com/2317351/episodes/undefined",
+          "seconds": 1822
+        }
+      ]
+    }
+  ]
+}

@@ -47,12 +47,13 @@ try {
   await page.goto("https://test.invalid/");
   const result = await page.evaluate(async () => {
     const entry = "/dist/browser.js";
-    const { loadSpeech, loadDataset }: typeof import("../dist/browser.js") =
+    const { iterateSpeech, loadDataset }: typeof import("../dist/browser.js") =
       await import(entry);
-    const [clip] = await loadSpeech("fleurs-smoke", {
+    const { value: clip } = await iterateSpeech("fleurs-smoke", {
       language: "nl",
       limit: 1,
-    });
+    }).next();
+    if (!clip) throw Error("missing browser clip");
     let count = 0;
     for await (const frame of clip.frames()) count += frame.pcm.length;
     const room = await loadDataset("room-pair", { root: "/" });

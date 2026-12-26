@@ -101,6 +101,16 @@ export async function loadSpeech(idOrOptions = "fleurs-smoke", options = {}) {
     const o = typeof idOrOptions === "string" ? options : idOrOptions;
     return speech(await get(id, o, "load", true));
 }
+/** Fetch and release one case at a time for long benchmarks. */
+export async function* iterateSpeech(id, options = {}) {
+    const all = await records(options);
+    const { record, cases } = select(all, id, options);
+    check(record.manifest.task === "speech-transcription", "Expected a speech-transcription dataset");
+    for (const c of cases) {
+        options.signal?.throwIfAborted();
+        yield speech(await resolveCases(all, record, [c], options, "load"))[0];
+    }
+}
 /** Materialize selected files beside their manifest in a checkout. */
 export async function prepareDataset(id, options = {}) {
     return get(id, options, options.rebuild ? "rebuild" : "prepare");

@@ -1,5 +1,40 @@
 # Inventaris Hydra Mesh
 
+## Opnamen en transcripties van speelsessies
+
+De [collectie](../README.md#echte-dd-sessies) bevat twee selecties van zeven
+openbare opnamen. Internet Archive leverde MP3-bereiken voor alle zeven.
+De [korte](../data/dnd-live/1.0.0/manifest.json) en [lange](../data/dnd-long/1.0.0/manifest.json)
+manifesten koppelen iedere uitsnede aan het origineel. De rechtenvermelding komt
+van de uploader. Gebruik de audiomixen voor streaming en duurmetingen. Individuele
+microfoonsporen en gecontroleerde transcripties ontbreken. Een automatische
+taalsteekproef per opname diende alleen om de selectie te controleren.
+
+De [CRD3-import](../data/crd3-sessions/1.0.0/manifest.json) dekt de volledige
+map cleaned data van de gepinde revisie. De oorspronkelijke splits staan in
+[aligned data](https://github.com/RevanthRameshkumar/CRD3/tree/7fd4515eea411f0f9c5d0a03a8b6b8b2da464e81/data/aligned%20data).
+De twee reeds aanwezige lengteproeven behouden dezelfde herkomst en tuning-split.
+
+### Nederlandse en Vlaamse podcasts
+
+De [afleveringenindex](podcasts-nl.json) gebruikt de publieke RSS-feeds van de
+uitgevers. De GUID identificeert de aflevering binnen de feed. De duur komt uit
+itunes:duration. De index vermeldt ook extra afleveringen en andere spelsystemen.
+De links zijn luisterpagina’s en kunnen wijzigen. De controle betrof alle drie
+feeds en een voorbeeldpagina per feed.
+
+| Uitgever | Afleveringen | Beslissing |
+|---|---:|---|
+| [DND Vlaanderen](https://anchor.fm/s/b5a9ff28/podcast/rss) | 1 | Ambrosia, Vlaamse kandidaat |
+| [Pack of Dice](https://anchor.fm/s/7b2c54f4/podcast/rss) | 88 | Nederlandse reeks met meerdere seizoenen |
+| [DND met een zachte G](https://rss.buzzsprout.com/2317351.rss) | 104 | Inclusief bonusafleveringen. CC BY-vermeldingen betreffen muziek |
+
+Er is in deze feeds geen algemene toestemming gevonden voor de beoogde
+benchmarkimport. Daarom bevat deze index alleen vindplaatsen. De 193 vermeldingen
+tellen niet mee in de gevalideerde collectie. Voor een volgende opname zijn met
+toestemming gedeelde ruwe sporen en een tijdgecodeerde transcriptie per spreker
+het nuttigst, vooral bij wissels tussen Nederlands en Engels.
+
 ## Hercontrole bij de uitbreiding voor speelsessies
 
 De organisatie-API gaf twaalf publieke repositories op twee pagina’s. Geen daarvan is een fork of archief. De enige aangetroffen release is brand v1.1.0. File-storage is nu zichtbaar. Model-cache staat niet meer in de lijst en gaf HTTP 404. De reden is onbekend. [Hydra-issue 2](https://github.com/hydra-mesh/hydra/issues/2) beschrijft de proef met meersporengeluid. In [inventory.json](inventory.json) bevat `currentReview` de hercontrole en `repositories` de eerdere bronindex.
