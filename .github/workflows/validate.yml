@@ -8,7 +8,34 @@ on:
       dataset:
         type: choice
         description: Rebuild one source (ESC requires noncommercial use)
-        options: [fleurs-paired, fleurs-balanced, fleurs-smoke, fleurs-dutch, libri-readers, crd3-sizing, esc-room, words-nl, words-en, tabletop-variants, fleurs-room, dnd-live, dnd-long, dnd-originals, crd3-sessions, ami-array, ami-headsets, ami-meetings, mls-nl, mls-nl-4626, mls-nl-3991, living-room-ir, dnd-living-room, tabletop-living-room]
+        options:
+          [
+            fleurs-paired,
+            fleurs-balanced,
+            fleurs-smoke,
+            fleurs-dutch,
+            libri-readers,
+            crd3-sizing,
+            esc-room,
+            words-nl,
+            words-en,
+            tabletop-variants,
+            fleurs-room,
+            dnd-live,
+            dnd-long,
+            dnd-originals,
+            crd3-sessions,
+            ami-array,
+            ami-overlap,
+            ami-headsets,
+            ami-meetings,
+            mls-nl,
+            mls-nl-4626,
+            mls-nl-3991,
+            living-room-ir,
+            dnd-living-room,
+            tabletop-living-room,
+          ]
         required: true
 permissions:
   contents: read
@@ -36,6 +63,10 @@ jobs:
       - run: npm run validate
       - run: CHROMIUM="$(command -v google-chrome)" npm run test:browser
       - run: npm run check
+      - if: matrix.node == '24'
+        run: |
+          npx --no-install playwright-core install --with-deps firefox webkit
+          npm run test:extended
   package:
     timeout-minutes: 10
     runs-on: ubuntu-24.04
@@ -50,6 +81,8 @@ jobs:
       - run: npm ci
       - run: npm audit --audit-level=moderate
       - run: npm run test:consumer
+        env:
+          HYDRA_PACK_DIR: .
       - run: npm run check:api
       - name: Measure embedded and 2 GiB streaming budgets
         shell: bash
@@ -57,6 +90,21 @@ jobs:
           npm run test:performance | tee performance.txt
           echo '### Streaming performance' >> "$GITHUB_STEP_SUMMARY"
           sed 's/^/    /' performance.txt >> "$GITHUB_STEP_SUMMARY"
+      - name: Check release intent and version
+        if: github.event_name == 'push' && startsWith(github.event.head_commit.message, 'Release v')
+        run: npm run check:api -- --release
+      - name: Checksum the tested package and manifests
+        if: github.event_name == 'push'
+        run: sha256sum hydra-mesh-benchmark-data-*.tgz catalog.json sources.json data/*/*/manifest.json > SHA256SUMS
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        if: github.event_name == 'push'
+        with:
+          name: distribution
+          if-no-files-found: error
+          retention-days: 7
+          path: |
+            hydra-mesh-benchmark-data-*.tgz
+            SHA256SUMS
   external:
     timeout-minutes: 90
     if: github.event_name == 'workflow_dispatch'
@@ -72,6 +120,11 @@ jobs:
       - env:
           DATASET: ${{ inputs.dataset }}
         run: |
+          if [[ "$DATASET" == ami-overlap ]]; then
+            npm run rebuild:overlap -- "$RUNNER_TEMP/ami-overlap"
+            diff -r data/ami-overlap/1.0.0 "$RUNNER_TEMP/ami-overlap"
+            exit 0
+          fi
           flags=()
           if [[ "$DATASET" == esc-room ]]; then flags+=(--non-commercial); fi
           npm run rebuild -- "$DATASET" 1.0.0 "${flags[@]}"
@@ -86,23 +139,18 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          fetch-depth: 0
           persist-credentials: false
-      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
         with:
-          node-version: 24
-          package-manager-cache: false
-      - run: npm ci --ignore-scripts
-      - name: Check release version and prepare verified GitHub assets
+          name: distribution
+      - name: Verify the tested assets and release notes
         run: |
-          npm run check:api -- --release
+          sha256sum --check SHA256SUMS
           version=$(jq -er .version package.json)
           awk -v version="$version" '/^## / { if (capture) exit; capture = ($2 == version); next } capture' CHANGELOG.md > notes.md
           grep -q '[[:alnum:]]' notes.md
-          npm pack --ignore-scripts --silent
           tarball="hydra-mesh-benchmark-data-$version.tgz"
           test "$(tar -xOf "$tarball" package/package.json | jq -r .version)" = "$version"
-          sha256sum "$tarball" catalog.json sources.json data/*/*/manifest.json > SHA256SUMS
           echo "TAG=v$version" >> "$GITHUB_ENV"
       - name: Publish only the tested main commit
         env:

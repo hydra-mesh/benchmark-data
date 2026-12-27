@@ -1,7 +1,17 @@
+import { execFileSync } from "node:child_process";
 import assert from "node:assert/strict";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { dirname, resolve, relative } from "node:path";
 import { listDatasets, type Manifest } from "@hydra-mesh/benchmark-data";
+
+const python = execFileSync(
+  "git",
+  ["ls-files", "-z", "--", "*.py", "*.pyw", "*.pyi", "*.pyc"],
+  { encoding: "utf8" },
+)
+  .split("\0")
+  .filter((path) => path && !path.startsWith("data/"));
+assert.deepEqual(python, [], "Use TypeScript for project code and scripts.");
 
 const read = (file: string) => readFileSync(file, "utf8");
 const modules = readdirSync("src", {

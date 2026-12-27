@@ -1,5 +1,5 @@
 import { execFileSync } from "node:child_process";
-import { mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { copyFileSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 
@@ -62,6 +62,11 @@ import * as browser from "@hydra-mesh/benchmark-data/browser";
 if (api !== browser) throw Error("Wrong browser export");
 `,
   );
+  if (process.env.HYDRA_PACK_DIR)
+    copyFileSync(
+      join(cwd, filename),
+      join(process.env.HYDRA_PACK_DIR, filename),
+    );
 } finally {
   rmSync(cwd, { recursive: true, force: true });
 }

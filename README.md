@@ -1,11 +1,14 @@
-# @hydra-mesh/benchmark-data
+# Hydra Mesh Benchmark Data
 
 [![Collection](https://github.com/hydra-mesh/benchmark-data/actions/workflows/validate.yml/badge.svg)](https://github.com/hydra-mesh/benchmark-data/actions/workflows/validate.yml)
 
-Versioned test inputs for Hydra libraries in Node.js and browsers. Load speech,
-simulate microphones around a table, or replay fixtures for language models,
+**@hydra-mesh/benchmark-data is a TypeScript library** for reproducible tests
+in Node.js and browsers. Load speech, simulate microphones around a table,
+or replay fixtures for language models,
 device profiling, storage and networking. [Integration tests](https://github.com/hydra-mesh/integration-tests)
 own the models, measurements and scores.
+
+[Download v1.0.0](https://github.com/hydra-mesh/benchmark-data/releases/tag/v1.0.0) · [TypeScript API](src/README.md) · [MIT license](LICENSE)
 
 ## Try a Dutch recording
 
@@ -28,6 +31,10 @@ external dataset can download and cache verified files. Check its terms first.
 
 ## Explore the collection
 
+The release above pins 40 dataset versions. The catalog on `main` also
+includes [AMI overlap annotations](data/ami-overlap/1.0.0/manifest.json).
+Pin a [specific commit](schemas/README.md) to use additions since the release.
+
 | Goal | Start here |
 | --- | --- |
 | Stream PCM, use a browser or prepare files locally | [TypeScript API and CLI](src/README.md) |
@@ -40,6 +47,9 @@ For half-hour WAVs, use [block replay](src/README.md#lange-opnamen-met-beperkt-g
 Node callers can [inspect and trim the download cache](src/README.md#downloads-en-cachebeheer-in-nodejs).
 
 ## Develop
+
+Write code, tests and data generators in TypeScript. Use Node.js and npm for
+the entire workflow. No Python installation is required.
 
 ```sh
 npm ci

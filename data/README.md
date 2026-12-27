@@ -125,12 +125,13 @@ ondersteunt, zoals MIMO-WER.
 Bron en licentie zijn dezelfde als hierboven (AMI Consortium, Carletta et al.,
 CC BY 4.0). De omzetting selecteert de lexicale woorden uit de handmatige
 annotaties 1.6.2, slaat leestekentags over en rekent de tijden om naar lokale
-samples. [Het script](../scripts/ami-overlap.py) controleert de archiefhash en
+samples. [Het script](../scripts/ami-overlap.ts) controleert de archiefhash en
 alle 129 tijdsintervallen met beide audiomanifesten. Reproduceer vanuit de
-repository met Python 3 en de hierboven gelinkte zip, zonder audiobestanden.
+repository met Node.js. Het TypeScript-script haalt alleen de annotaties op.
+Geef desgewenst als tweede argument het pad naar de lokale ZIP mee.
 
 ```sh
-python3 scripts/ami-overlap.py ami_public_manual_1.6.2.zip rebuilt-ami
+npm run rebuild:overlap -- rebuilt-ami
 diff -r data/ami-overlap/1.0.0 rebuilt-ami
 ```
 

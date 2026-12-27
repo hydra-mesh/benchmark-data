@@ -1,22 +1,29 @@
 # Contributing to benchmark-data
 
+Use TypeScript for library code, examples, tests, generators and maintenance
+scripts. Keep the toolchain free of Python. Keep generated JavaScript and
+type declarations in dist. CI rejects Python files outside dataset payloads.
+
 Use English for code, tests and pull requests. Keep usage guidance in the README
 beside the relevant code or data. Add a regression test for every bug fix.
 
 ## Check a change
 
-Use Node.js 22.18 or 24 and npm. Run these commands from the repository root.
+Use a full Git checkout with tags, Node.js 22.18 or 24 and npm. Run these commands from the repository root.
 
 ```sh
 npm ci
 npm test
 npm run validate
 CHROMIUM=/usr/bin/chromium npm run test:browser
+npx --no-install playwright-core install --with-deps firefox webkit
+npm run test:extended
 npm run test:consumer
 npm run check
 ```
 
-Set CHROMIUM to a local Chrome or Chromium executable. The browser test serves
+Set CHROMIUM to a local Chrome or Chromium executable. The extended tests
+run the same scenarios in Firefox and WebKit. The browser test serves
 fixtures through an offline virtual origin. The consumer check installs a packed
 tarball in a temporary project and needs npm registry access.
 
@@ -46,6 +53,9 @@ Run it after committing. Update [the changelog](CHANGELOG.md) for user-facing ch
 
 Review lockfile changes and run `npm audit` when updating dependencies. Pin
 GitHub Actions to reviewed commit hashes and keep workflow permissions minimal.
+Run `actionlint` after changing [the workflow](.github/workflows/validate.yml).
+Use the manual ami-overlap check to reproduce all annotation files from the
+pinned ZIP and compare the directory byte for byte.
 
 ## Quality gates
 
@@ -74,8 +84,9 @@ update package.json and the lockfile together, and add notes under a
 `## X.Y.Z` heading in CHANGELOG.md. Use the exact main commit subject
 `Release vX.Y.Z` only when publication is intended.
 
-After the offline and package jobs pass, Actions checks the version, release
-notes and current main SHA. It creates a GitHub release at that commit with the
-npm tarball and SHA256SUMS for the tarball, catalog, source index and manifests.
+The package job saves the exact tarball installed by the consumer test.
+After all checks pass, the release job verifies the checksums, release notes
+and current main SHA. Only this job receives write access. It publishes the
+tested tarball and SHA256SUMS for the tarball, catalog, source index and manifests.
 Existing tags are never replaced. There is no npm registry publication.
 Dependabot proposes weekly npm and Actions updates for review.

@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "type": "module",
   "private": true,
-  "description": "Versioned Hydra benchmark inputs for tests in Node and browsers",
+  "description": "TypeScript library for versioned Hydra benchmark datasets in Node.js and browsers",
   "engines": {
     "node": ">=22.18.0"
   },
@@ -51,7 +51,9 @@
     "test:coverage": "node --experimental-test-coverage --test-coverage-include=\"dist/**/*.js\" --test-coverage-lines=75 --test-coverage-branches=88 --test-coverage-functions=82 --test \"tests/**/*.test.ts\"",
     "test:performance": "node tests/performance/stream.ts && node tests/performance/sparse.ts",
     "test:large": "node tests/performance/stream.ts --large",
-    "check:api": "node scripts/compatibility.ts"
+    "check:api": "node scripts/compatibility.ts",
+    "test:extended": "npm run test:browser -- firefox && npm run test:browser -- webkit",
+    "rebuild:overlap": "node scripts/ami-overlap.ts"
   },
   "dependencies": {
     "@wasm-audio-decoders/flac": "0.2.12",
@@ -62,6 +64,7 @@
   "devDependencies": {
     "@types/node": "26.6.12",
     "@types/tar-stream": "3.1.5",
+    "@xmldom/xmldom": "0.9.12",
     "ajv": "8.20.0",
     "playwright-core": "1.66.1",
     "prettier": "3.10.3",

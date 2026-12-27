@@ -1,4 +1,4 @@
-import { chromium } from "playwright-core";
+import { chromium, firefox, webkit } from "playwright-core";
 import { readFile } from "node:fs/promises";
 import assert from "node:assert/strict";
 import { validateCollection } from "@hydra-mesh/benchmark-data";
@@ -25,8 +25,13 @@ for (const item of await validateCollection()) {
         allowed.add(item.manifest.replace("manifest.json", f.path));
   }
 }
-const browser = await chromium.launch({
-  executablePath: process.env.CHROMIUM ?? "/usr/bin/chromium",
+const engine = process.argv[2] ?? "chromium";
+assert.ok(engine === "chromium" || engine === "firefox" || engine === "webkit");
+const browser = await { chromium, firefox, webkit }[engine].launch({
+  executablePath:
+    engine === "chromium"
+      ? (process.env.CHROMIUM ?? "/usr/bin/chromium")
+      : undefined,
 });
 try {
   const page = await browser.newPage();
@@ -85,7 +90,10 @@ try {
     2,
   ]);
   assert.equal(requests.filter((p) => p.endsWith(".wav")).length, 24);
-  console.log("Browser import, filtering, replay and two microphones passed");
+  console.log(
+    engine,
+    "Browser import, filtering, replay and two microphones passed",
+  );
 } finally {
   await browser.close();
 }

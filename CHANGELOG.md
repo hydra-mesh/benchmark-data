@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Rebuild AMI overlap annotations with TypeScript and verify the result in the manual workflow.
+- Test browser imports in Chromium, Firefox and WebKit. Preserve the tested package for release.
+- Upgrade the development toolchain to TypeScript 7 and GitHub Actions checkout and setup-node v7.
+
 - Add `ami-overlap` 1.0.0 with speaker, segment and word times for eight shared
   AMI evaluation excerpts. The existing audio manifests and references are unchanged.
 
