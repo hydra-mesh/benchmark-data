@@ -1,0 +1,13 @@
+[
+  {"speaker": "D", "segment": "TS3003a.sync.591", "startSample": 1600, "endSample": 4000, "text": "my"},
+  {"speaker": "D", "segment": "TS3003a.sync.591", "startSample": 4000, "endSample": 8640, "text": "remote"},
+  {"speaker": "D", "segment": "TS3003a.sync.591", "startSample": 8640, "endSample": 13920, "text": "control"},
+  {"speaker": "D", "segment": "TS3003a.sync.591", "startSample": 13920, "endSample": 17760, "text": "tends"},
+  {"speaker": "D", "segment": "TS3003a.sync.591", "startSample": 17760, "endSample": 24800, "text": "to"},
+  {"speaker": "B", "segment": "TS3003a.sync.356", "startSample": 23520, "endSample": 34080, "text": "Waterproof"},
+  {"speaker": "D", "segment": "TS3003a.sync.591", "startSample": 24800, "endSample": 30400, "text": "fall"},
+  {"speaker": "D", "segment": "TS3003a.sync.591", "startSample": 30400, "endSample": 31040, "text": "a"},
+  {"speaker": "D", "segment": "TS3003a.sync.591", "startSample": 31040, "endSample": 34400, "text": "lot"},
+  {"speaker": "B", "segment": "TS3003a.sync.356", "startSample": 34080, "endSample": 37920, "text": "or"},
+  {"speaker": "B", "segment": "TS3003a.sync.356", "startSample": 37920, "endSample": 40480, "text": "uh"}
+]

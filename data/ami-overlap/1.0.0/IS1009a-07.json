@@ -1,0 +1,23 @@
+[
+  {"speaker": "D", "segment": "IS1009a.sync.438", "startSample": 1600, "endSample": 3680, "text": "We"},
+  {"speaker": "D", "segment": "IS1009a.sync.438", "startSample": 3680, "endSample": 5760, "text": "have"},
+  {"speaker": "D", "segment": "IS1009a.sync.438", "startSample": 5760, "endSample": 7520, "text": "to"},
+  {"speaker": "D", "segment": "IS1009a.sync.438", "startSample": 7520, "endSample": 15520, "text": "justify"},
+  {"speaker": "D", "segment": "IS1009a.sync.438", "startSample": 15520, "endSample": 19040, "text": "that"},
+  {"speaker": "A", "segment": "IS1009a.sync.132", "startSample": 18880, "endSample": 23200, "text": "That's"},
+  {"speaker": "D", "segment": "IS1009a.sync.438", "startSample": 19040, "endSample": 25760, "text": "price"},
+  {"speaker": "A", "segment": "IS1009a.sync.132", "startSample": 23200, "endSample": 26240, "text": "right"},
+  {"speaker": "D", "segment": "IS1009a.sync.438", "startSample": 25760, "endSample": 32160, "text": "by"},
+  {"speaker": "D", "segment": "IS1009a.sync.438", "startSample": 32160, "endSample": 38560, "text": "having"},
+  {"speaker": "D", "segment": "IS1009a.sync.438", "startSample": 38560, "endSample": 46880, "text": "sufficient"},
+  {"speaker": "D", "segment": "IS1009a.sync.438", "startSample": 46880, "endSample": 54080, "text": "features"},
+  {"speaker": "D", "segment": "IS1009a.sync.438", "startSample": 54080, "endSample": 55520, "text": "to"},
+  {"speaker": "D", "segment": "IS1009a.sync.438", "startSample": 55520, "endSample": 58240, "text": "make"},
+  {"speaker": "D", "segment": "IS1009a.sync.438", "startSample": 58240, "endSample": 59840, "text": "it"},
+  {"speaker": "D", "segment": "IS1009a.sync.438", "startSample": 59840, "endSample": 63200, "text": "sell"},
+  {"speaker": "D", "segment": "IS1009a.sync.438", "startSample": 63200, "endSample": 64480, "text": "at"},
+  {"speaker": "D", "segment": "IS1009a.sync.438", "startSample": 64480, "endSample": 67680, "text": "that"},
+  {"speaker": "D", "segment": "IS1009a.sync.438", "startSample": 67680, "endSample": 75360, "text": "price"},
+  {"speaker": "A", "segment": "IS1009a.sync.134", "startSample": 68640, "endSample": 73120, "text": "That's"},
+  {"speaker": "A", "segment": "IS1009a.sync.134", "startSample": 73120, "endSample": 78880, "text": "right"}
+]

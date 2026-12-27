@@ -1,0 +1,8 @@
+[
+  {"speaker": "C", "segment": "ES2004a.sync.291", "startSample": 1600, "endSample": 10080, "text": "Yeah"},
+  {"speaker": "C", "segment": "ES2004a.sync.291", "startSample": 10080, "endSample": 12320, "text": "I'll"},
+  {"speaker": "A", "segment": "ES2004a.sync.41", "startSample": 11680, "endSample": 23040, "text": "Okay"},
+  {"speaker": "C", "segment": "ES2004a.sync.291", "startSample": 12320, "endSample": 14880, "text": "have"},
+  {"speaker": "C", "segment": "ES2004a.sync.291", "startSample": 14880, "endSample": 15680, "text": "a"},
+  {"speaker": "C", "segment": "ES2004a.sync.291", "startSample": 15680, "endSample": 34720, "text": "go"}
+]

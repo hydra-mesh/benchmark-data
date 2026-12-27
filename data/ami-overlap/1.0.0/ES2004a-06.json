@@ -1,0 +1,12 @@
+[
+  {"speaker": "D", "segment": "ES2004a.sync.445", "startSample": 1600, "endSample": 8160, "text": "Hopefully"},
+  {"speaker": "C", "segment": "ES2004a.sync.317", "startSample": 3200, "endSample": 11360, "text": "Hmm"},
+  {"speaker": "D", "segment": "ES2004a.sync.445", "startSample": 8160, "endSample": 13760, "text": "that'll"},
+  {"speaker": "D", "segment": "ES2004a.sync.445", "startSample": 13760, "endSample": 17920, "text": "stay"},
+  {"speaker": "D", "segment": "ES2004a.sync.445", "startSample": 17920, "endSample": 23200, "text": "on"},
+  {"speaker": "D", "segment": "ES2004a.sync.445", "startSample": 23200, "endSample": 32480, "text": "two-handed"},
+  {"speaker": "D", "segment": "ES2004a.sync.445", "startSample": 32480, "endSample": 51680, "text": "version"},
+  {"speaker": "C", "segment": "ES2004a.sync.319", "startSample": 42560, "endSample": 54720, "text": "Okay"},
+  {"speaker": "D", "segment": "ES2004a.sync.445", "startSample": 51680, "endSample": 68800, "text": "Okay"},
+  {"speaker": "D", "segment": "ES2004a.sync.445", "startSample": 68800, "endSample": 82240, "text": "uh"}
+]

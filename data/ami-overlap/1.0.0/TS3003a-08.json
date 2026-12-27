@@ -1,0 +1,23 @@
+[
+  {"speaker": "A", "segment": "TS3003a.sync.174", "startSample": 1600, "endSample": 5440, "text": "That's"},
+  {"speaker": "A", "segment": "TS3003a.sync.174", "startSample": 5440, "endSample": 8480, "text": "good"},
+  {"speaker": "A", "segment": "TS3003a.sync.174", "startSample": 8480, "endSample": 10240, "text": "to"},
+  {"speaker": "A", "segment": "TS3003a.sync.174", "startSample": 10240, "endSample": 19520, "text": "remember"},
+  {"speaker": "D", "segment": "TS3003a.sync.577", "startSample": 22400, "endSample": 24960, "text": "So"},
+  {"speaker": "D", "segment": "TS3003a.sync.577", "startSample": 24960, "endSample": 25600, "text": "I"},
+  {"speaker": "D", "segment": "TS3003a.sync.577", "startSample": 25600, "endSample": 29280, "text": "think"},
+  {"speaker": "D", "segment": "TS3003a.sync.577", "startSample": 29280, "endSample": 30560, "text": "you"},
+  {"speaker": "D", "segment": "TS3003a.sync.577", "startSample": 30560, "endSample": 41440, "text": "can"},
+  {"speaker": "D", "segment": "TS3003a.sync.577", "startSample": 41440, "endSample": 44640, "text": "take"},
+  {"speaker": "D", "segment": "TS3003a.sync.577", "startSample": 44640, "endSample": 48960, "text": "minutes"},
+  {"speaker": "D", "segment": "TS3003a.sync.577", "startSample": 48960, "endSample": 53120, "text": "again"},
+  {"speaker": "A", "segment": "TS3003a.sync.176", "startSample": 56640, "endSample": 66560, "text": "Yeah"},
+  {"speaker": "A", "segment": "TS3003a.sync.176", "startSample": 66560, "endSample": 69280, "text": "that's"},
+  {"speaker": "A", "segment": "TS3003a.sync.176", "startSample": 69280, "endSample": 75200, "text": "nice"},
+  {"speaker": "A", "segment": "TS3003a.sync.176", "startSample": 75200, "endSample": 76640, "text": "I"},
+  {"speaker": "A", "segment": "TS3003a.sync.176", "startSample": 76640, "endSample": 98400, "text": "think"},
+  {"speaker": "D", "segment": "TS3003a.sync.579", "startSample": 83200, "endSample": 87040, "text": "Since"},
+  {"speaker": "D", "segment": "TS3003a.sync.579", "startSample": 87040, "endSample": 89120, "text": "it's"},
+  {"speaker": "D", "segment": "TS3003a.sync.579", "startSample": 89120, "endSample": 91840, "text": "your"},
+  {"speaker": "D", "segment": "TS3003a.sync.579", "startSample": 91840, "endSample": 96800, "text": "job"}
+]

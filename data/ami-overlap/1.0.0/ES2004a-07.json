@@ -1,0 +1,13 @@
+[
+  {"speaker": "D", "segment": "ES2004a.sync.461", "startSample": 1600, "endSample": 4320, "text": "There"},
+  {"speaker": "D", "segment": "ES2004a.sync.461", "startSample": 4320, "endSample": 6400, "text": "we"},
+  {"speaker": "D", "segment": "ES2004a.sync.461", "startSample": 6400, "endSample": 17920, "text": "go"},
+  {"speaker": "B", "segment": "ES2004a.sync.189", "startSample": 14720, "endSample": 18880, "text": "That's"},
+  {"speaker": "D", "segment": "ES2004a.sync.461", "startSample": 17920, "endSample": 23360, "text": "hope"},
+  {"speaker": "B", "segment": "ES2004a.sync.189", "startSample": 18880, "endSample": 25440, "text": "lovely"},
+  {"speaker": "D", "segment": "ES2004a.sync.461", "startSample": 23360, "endSample": 26720, "text": "that"},
+  {"speaker": "D", "segment": "ES2004a.sync.461", "startSample": 26720, "endSample": 32320, "text": "pen's"},
+  {"speaker": "D", "segment": "ES2004a.sync.461", "startSample": 32320, "endSample": 35520, "text": "gonna"},
+  {"speaker": "D", "segment": "ES2004a.sync.461", "startSample": 35520, "endSample": 37600, "text": "be"},
+  {"speaker": "D", "segment": "ES2004a.sync.461", "startSample": 37600, "endSample": 51360, "text": "okay"}
+]

@@ -5,7 +5,7 @@
 [Brondigests](../sources.json) · [Gebruik en herkomst](../schemas/README.md)
 
 Elke rij zonder versienummer heeft versie `1.0.0`. De omvang telt de uitgepakte invoer en referenties in bytes.
-Er zijn 84 gevallen in Git en 3527 lokaal voor te bereiden. Een venster, de losse delen en de
+Er zijn 92 gevallen in Git en 3527 lokaal voor te bereiden. Een venster, de losse delen en de
 volumevariant tellen afzonderlijk. Dit zijn geen onafhankelijke steekproeven.
 
 | Dataset | Gevallen | Bytes | Beschikbaarheid en inhoud |
@@ -43,6 +43,7 @@ volumevariant tellen afzonderlijk. Dit zijn geen onafhankelijke steekproeven.
 | [crd3-sessions](./crd3-sessions/1.0.0/manifest.json) |159|43703458|Download · gespreksbeurten met sprekerlabels |
 | [ami-array](./ami-array/1.0.0/manifest.json) |24|9690665|Download · echte tafelopnamen met twee arraykanalen |
 | [ami-headsets](./ami-headsets/1.0.0/manifest.json) |24|9690665|Download · dezelfde momenten via twee headsets |
+| [ami-overlap](./ami-overlap/1.0.0/manifest.json) |8|14089|Git · woordannotaties voor de acht gedeelde overlapfragmenten |
 | [ami-meetings](./ami-meetings/1.0.0/manifest.json) |3|217215920|Download · volledige tweesporenopnamen |
 | [mls-nl](./mls-nl/1.0.0/manifest.json) |1152|551834686|Download · Nederlandse voorleesfragmenten, zes lezers |
 | [mls-nl-4626](./mls-nl-4626/1.0.0/manifest.json) |973|468524879|Download · vervolg, boek 4626 |
@@ -96,6 +97,42 @@ duren samen 56 minuten en 34 seconden. Het zijn geen D&D-sessies.
   [CC BY 4.0](https://groups.inf.ed.ac.uk/ami/corpus/license.shtml). De [annotaties 1.6.2](https://groups.inf.ed.ac.uk/ami/AMICorpusAnnotations/ami_public_manual_1.6.2.zip)
   en WAV-bronnen zijn op SHA-256 vastgelegd. De eerste aanvraag van een solofragment
   haalt de annotaties en de twee volledige bronkanalen op. Bronkanalen worden hergebruikt.
+
+#### Gedeelde woordannotaties voor overlap
+
+`ami-overlap` koppelt 129 woorden aan de acht bestaande overlappende fragmenten
+van `ami-array` en `ami-headsets` 1.0.0. Dit zijn acht unieke intervallen in
+`evaluation`. Vergelijk de opstellingen per case-ID. Gebruik deze annotaties
+alleen voor evaluatie en geef ze nooit mee als modelcontext.
+
+```js
+import { loadDataset, decode } from "@hydra-mesh/benchmark-data";
+const { cases: [clip] } = await loadDataset("ami-overlap", {
+  version: "1.0.0", caseId: "ES2004a-05", offline: true
+});
+const words = JSON.parse(decode(clip.inputs[0]));
+```
+
+Elk woord heeft `speaker`, `segment`, `text`, `startSample` en `endSample`.
+Gebruik binnen een fragment de combinatie van spreker en oorspronkelijk
+NITE-segment om uitingen te groeperen. Een fragment kan een deel van een
+segment bevatten. De tijd in samples bij 16 kHz begint op nul. Tel
+`clip.metadata.sourceStartSample` erbij voor de tijdas van de vergadering.
+De volgorde op begintijd bepaalt geen lineaire referentietekst. Daarom blijft
+`reference` null. Gebruik voor overlap een maat die gelijktijdige uitingen
+ondersteunt, zoals MIMO-WER.
+
+Bron en licentie zijn dezelfde als hierboven (AMI Consortium, Carletta et al.,
+CC BY 4.0). De omzetting selecteert de lexicale woorden uit de handmatige
+annotaties 1.6.2, slaat leestekentags over en rekent de tijden om naar lokale
+samples. [Het script](../scripts/ami-overlap.py) controleert de archiefhash en
+alle 129 tijdsintervallen met beide audiomanifesten. Reproduceer vanuit de
+repository met Python 3 en de hierboven gelinkte zip, zonder audiobestanden.
+
+```sh
+python3 scripts/ami-overlap.py ami_public_manual_1.6.2.zip rebuilt-ami
+diff -r data/ami-overlap/1.0.0 rebuilt-ami
+```
 
 ### Nederlandse MLS-testset
 

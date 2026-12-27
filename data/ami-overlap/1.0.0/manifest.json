@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "id": "ami-overlap",
+  "version": "1.0.0",
+  "task": "speech-annotations",
+  "external": false,
+  "sampleRateHz": 16000,
+  "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusAnnotations/ami_public_manual_1.6.2.zip",
+  "revision": "AMI public manual annotations 1.6.2",
+  "sourceSha256": "b56e5babb2496b8795deeeda7e71178d7fbc9963f94276cf2a3f4b56ebbc9f9d",
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://groups.inf.ed.ac.uk/ami/corpus/license.shtml",
+  "attribution": "AMI Consortium, AMI Meeting Corpus, Carletta et al. CC BY 4.0.",
+  "transformation": "Extract lexical tokens without punctuation tags. Retain NITE segment IDs. Round times to 16 kHz samples relative to each excerpt.",
+  "audioDatasets": {
+    "ami-array": {
+      "version": "1.0.0",
+      "manifestSha256": "95d2dc9a9a6ead53a14e5916ed194cdcc9e9cfa932458f53543621f070b51aaa"
+    },
+    "ami-headsets": {
+      "version": "1.0.0",
+      "manifestSha256": "2c0f340a9fa65c36244c49f79df28cc0c402eb850b0f5cdfcfa5b3417810a4a6"
+    }
+  },
+  "cases": [
+    {
+      "id": "ES2004a-05",
+      "language": "en",
+      "split": "evaluation",
+      "origins": [
+        "ami-ES2004a"
+      ],
+      "recordingId": "ES2004a",
+      "sourceStartSample": 4560800,
+      "samples": 177120,
+      "inputs": [
+        {
+          "path": "ES2004a-05.json",
+          "sha256": "ea12a8ac4a375b1cc54fd7834c0243ee7745f875616d4b5c47b4eda023b88b0f",
+          "bytes": 2934
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "ES2004a-06",
+      "language": "en",
+      "split": "evaluation",
+      "origins": [
+        "ami-ES2004a"
+      ],
+      "recordingId": "ES2004a",
+      "sourceStartSample": 7444480,
+      "samples": 83840,
+      "inputs": [
+        {
+          "path": "ES2004a-06.json",
+          "sha256": "bb78da3c439be0b1c0febe311d80bcfbbd9067721ed0ad369c1bce44b9d7e4a9",
+          "bytes": 1101
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "ES2004a-07",
+      "language": "en",
+      "split": "evaluation",
+      "origins": [
+        "ami-ES2004a"
+      ],
+      "recordingId": "ES2004a",
+      "sourceStartSample": 8856960,
+      "samples": 52960,
+      "inputs": [
+        {
+          "path": "ES2004a-07.json",
+          "sha256": "2fd4bc6b96dbac9c856810b917738b8c71e92171a94cd3f50785e915a7084479",
+          "bytes": 1198
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "ES2004a-08",
+      "language": "en",
+      "split": "evaluation",
+      "origins": [
+        "ami-ES2004a"
+      ],
+      "recordingId": "ES2004a",
+      "sourceStartSample": 5654080,
+      "samples": 36320,
+      "inputs": [
+        {
+          "path": "ES2004a-08.json",
+          "sha256": "e24db431756f8c3da16e87beab5a107a4e6d4f8f93ee050920196f18b06b9b2d",
+          "bytes": 650
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "IS1009a-06",
+      "language": "en",
+      "split": "evaluation",
+      "origins": [
+        "ami-IS1009a"
+      ],
+      "recordingId": "IS1009a",
+      "sourceStartSample": 3509440,
+      "samples": 128480,
+      "inputs": [
+        {
+          "path": "IS1009a-06.json",
+          "sha256": "cc13ce10dbafb08783e39f8939343cc1c851154b62df6e7fc2b0eac2568c4cc9",
+          "bytes": 2424
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "IS1009a-07",
+      "language": "en",
+      "split": "evaluation",
+      "origins": [
+        "ami-IS1009a"
+      ],
+      "recordingId": "IS1009a",
+      "sourceStartSample": 11922400,
+      "samples": 80480,
+      "inputs": [
+        {
+          "path": "IS1009a-07.json",
+          "sha256": "f1557c8883b0ff7cf86b47be7443d0f5aa60f190440f8adec28286a778050bf9",
+          "bytes": 2296
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "TS3003a-08",
+      "language": "en",
+      "split": "evaluation",
+      "origins": [
+        "ami-TS3003a"
+      ],
+      "recordingId": "TS3003a",
+      "sourceStartSample": 21381600,
+      "samples": 98400,
+      "inputs": [
+        {
+          "path": "TS3003a-08.json",
+          "sha256": "d09cb952b5e7c62652d9e67bd70da000d99faf4f71c2d31ac2d8980d6ae383eb",
+          "bytes": 2289
+        }
+      ],
+      "reference": null
+    },
+    {
+      "id": "TS3003a-09",
+      "language": "en",
+      "split": "evaluation",
+      "origins": [
+        "ami-TS3003a"
+      ],
+      "recordingId": "TS3003a",
+      "sourceStartSample": 22052800,
+      "samples": 42080,
+      "inputs": [
+        {
+          "path": "TS3003a-09.json",
+          "sha256": "fe6805273b0b35e4e89183f3eb0fdafa0ef9f831c522006c9a63e9671e9e83cf",
+          "bytes": 1197
+        }
+      ],
+      "reference": null
+    }
+  ]
+}

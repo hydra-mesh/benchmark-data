@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Add `ami-overlap` 1.0.0 with speaker, segment and word times for eight shared
+  AMI evaluation excerpts. The existing audio manifests and references are unchanged.
+
 ## 1.0.0
 
 First stable GitHub release of `@hydra-mesh/benchmark-data` for Node.js 22.18+ and browsers.
