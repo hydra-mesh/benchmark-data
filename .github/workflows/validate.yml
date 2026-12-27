@@ -105,6 +105,18 @@ jobs:
           path: |
             hydra-mesh-benchmark-data-*.tgz
             SHA256SUMS
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
+        if: github.event_name == 'push'
+        with:
+          name: distribution
+          path: downloaded
+      - name: Verify the uploaded distribution against the tested files
+        if: github.event_name == 'push'
+        run: |
+          cmp SHA256SUMS downloaded/SHA256SUMS
+          tarball="hydra-mesh-benchmark-data-$(jq -er .version package.json).tgz"
+          cmp "$tarball" "downloaded/$tarball"
+          sha256sum --check downloaded/SHA256SUMS
   external:
     timeout-minutes: 90
     if: github.event_name == 'workflow_dispatch'
